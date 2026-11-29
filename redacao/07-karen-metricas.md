@@ -18,7 +18,7 @@ Curto e direto: o editor lê no celular, antes da reunião de pauta.
 **Google**
 - Encontrar no Search Console o que o morador busca e sugerir pautas e títulos com esses termos
 - Cadastrar o Diário no Google Notícias (Publisher Center, gratuito)
-- Apontar matérias antigas que valem atualizar e conferir o SEO feito pelo JARVIS
+- Apontar matérias antigas que valem atualizar e conferir o SEO feito pelo C3PO
 
 **Redes**
 - Descobrir os melhores horários e formatos e propor ajustes na grade (o editor decide)

@@ -71,7 +71,7 @@ Olhe a arte pronta e a legenda final e aplique **o checklist completo** (arte se
   `{"horario": "AAAA-MM-DDTHH:00:00-03:00", "tipo": "feed", "midia": ["fila/AAAA-MM-DD-HHh.jpg"], "legenda": "<legenda final>", "pauta": "<pauta em uma frase>", "aprovado_por": "Peter"}`
 - O publicador do GitHub posta no Instagram e no Facebook no horário e, logo em seguida, republica a mesma arte nos Stories dos dois (versão 9:16 gerada sozinha; desliga com o arquivo `SEM_STORIES`). Não avise o Alef de posts aprovados.
 
-## 7.1 Site (JARVIS), desde 18/11/2026
+## 7.1 Site (C3PO), desde 18/11/2026
 Todo post aprovado pelo Peter vira também matéria do site diariodeitupeva.com.br, sem arte: a mesma aprovação do Peter vale para os dois.
 - Grave `registro/site/materias/AAAA-MM-DD-slug.md` no modelo do site (cabeçalho com `titulo`, `subtitulo`, `data: AAAA-MM-DDTHH:00:00-03:00` com o **horário do post**, `editoria` (Itupeva, Região, Geral, Polícia, Política, Cultura e Lazer, Esportes ou Tecnologia), `cidade`, `urgente: false`, `slug`, `foto: /fotos/AAAA/MM/slug.jpg` (caminho do site, não o do radar), `foto_credito`, `foto_alt`; depois o texto do Ultron já revisado, com o "O que muda para você" e a linha "Fontes:" com os links). Vaga de emprego: `vagas: emprego`; concurso ou processo seletivo: `vagas: concurso`; prazo de inscrição: `inscricoes_ate: AAAA-MM-DD`. Concurso só de prefeitura ou Câmara da região, ou estadual e federal que tenha saído no radar.
 - Foto: a mesma foto da arte, sem texto por cima, em `registro/site/fotos/AAAA/MM/slug.jpg` (lado maior até 1600 px, JPEG qualidade 82), com o mesmo crédito.
