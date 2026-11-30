@@ -1,32 +1,54 @@
 {
- "gerado": "29/11/2026 15:36",
- "desde": "29/11/2026 10:35",
+ "gerado": "29/11/2026 21:50",
+ "desde": "29/11/2026 16:35",
  "pautas": [
   {
-   "titulo": "Morre Alvino Batista, conhecido como Sombra do Programa do Ratinho, aos 69 anos - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXktQk5kS2NQQ0VEaWZ1bUNxeDRHamtTNEsxZU54VTJLcjJ0SHRJZElTbnctRTVQVnJtVWhHZjNjVmNoUjhycFNSb211czNTbzZlNVJwcTgwSEJ1Uk9mTVh1OGE5amF2bzJqMVhMU3NDV0FTX0Q3bVNtRjh6WV9PUmktOEZNQlgwNktEMEU3NVMxQWxLbzlLNHB3?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1795972577.0,
+   "titulo": "Polícia Militar prende homem por posse irregular de arma de fogo em Jundiaí - Policial Padrão",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFE2TlNMYmlLOGpvR3JRdTF5bkhWd3R6cjNKOWRBYjBGUU9IZ2xLS1B5dnBFb0tyWS0tR2EyYjc5UGh3Vko4LWpsVTdpQWNCLUpSMGkxcElnQ08tSE16ZHBfbUhQY29IbGszdWxFWkVRem16X0g2ZnpyUUhTUUQtT3RLNlNmV0pBelZSM3BsT0N6Q0JiOEI5eng2aEs1WlR2?oc=5",
+   "fonte": "Policial Padrão",
+   "quando": 1795997337.0,
    "categoria": "regiao",
    "fontes": [
-    "Tribuna de Jundiaí"
+    "Policial Padrão"
+   ],
+   "urgente": true,
+   "assuntos": [
+    "seguranca"
+   ],
+   "pontos": 12,
+   "hora": "29/11 21:08",
+   "foto": "3cdbd5977f86.jpg",
+   "credito": "Foto: Policial Padrão",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x960",
+   "foto_qualidade": "hd",
+   "materia_url": "https://policialpadrao.com.br/posse-irregular-de-arma-de-fogo-em-jundiai-pm-prende-homem-no-bairro/"
+  },
+  {
+   "titulo": "Mortes: Líder comunitária de Jundiaí atuou com Mazzaropi e levou missa afro para a cidade - Folha de S.Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdTRpWjc1ZFZkdGs3X1dFLUJaWm5BTm1OanJpa3FkZnJRVXF6cWxwUG4xNnZlSFp3MnpVR0JWRmJILWt0N0d5YUV5ajc3ZnF4cTlxc2dIOWdael9xMEJhQXRyLUlDX2xZdlM2Sy1lTHN1Z0VrdUF6Z24tb2xJeFYzREtwR3RUekQxM2V4YVBsdDhzMVZadVhqTUlKcnZQcVhwdE96MHBJTnd5QVBaQVlOaXRMRWQxYS1KeWk2TU1JbGNOaEhjbDZRdGE4NTBSTDlUd1YxTVBPcTJndw?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "quando": 1795982400.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Folha de S.Paulo"
    ],
    "urgente": true,
    "assuntos": [],
    "pontos": 10,
-   "hora": "29/11 14:16",
-   "foto": "105e50abc144.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
+   "hora": "29/11 17:00",
+   "foto": "3247fd2ba705.jpg",
+   "credito": "Foto: Folha de S.Paulo",
    "foto_tipo": "materia",
-   "foto_tamanho": "1400x930",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/noticias/morre-alvino-batista-sombra-programa-ratinho-69-anos/"
+   "foto_tamanho": "1024x683",
+   "foto_qualidade": "media",
+   "materia_url": "https://www1.folha.uol.com.br/cotidiano/2026/11/mortes-lider-comunitaria-de-jundiai-atuou-com-mazzaropi-e-levou-missa-afro-para-a-cidade.shtml"
   },
   {
-   "titulo": "Concurso público em Itu: 94 vagas e salários de até R$ 18 mil - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3RjVC1vb0gtOXNwUUZ1QU9VSWJYR1pwd2tlRFk4U3NCZGRZNVppaU9ZXzRxZWFKT3BKNTVPMk5GZ1VRdUpnMHdnVFRKVXRxQTRoVVhIeGJsSGhwb2xNcWg2WEJ6WExpQWN2MFB5UC1uN2g0SFdIczNDZGhXMXdpZGpEUUM2LWNqVXgzenRBM2k?oc=5",
+   "titulo": "Cerca de 16 mil cartinhas da campanha Papai Noel dos Correios aguardam adoção no interior de SP - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2U0RThROVF2ZmkyY29OdkpoZ3ItdG1JRXRKdnJHaVlVWVRZYXdtV3pfMkM1M1AxVGxjbC1oQ1I5bUhJSkFfWW0ySEdjNU9hZlhJaXFVYnpna2RFWk1TQVVYenZGc04zVXphTF96NHdVVE1tczQ2VkFCbnFXOWhVTS12QUhIRU9Cem9OWk12aVpaM2R5S3NQRlhqUTJrUEt5Z3loVzN6REVwa3NyQXZCZzg2VlloUG91ZFVTWXd2Rkk?oc=5",
    "fonte": "TVS+ SBT",
-   "quando": 1795964318.0,
+   "quando": 1795983269.0,
    "categoria": "itupeva",
    "fontes": [
     "TVS+ SBT"
@@ -36,210 +58,19 @@
     "servico"
    ],
    "pontos": 9,
-   "hora": "29/11 11:58",
-   "foto": "4a7bf5decf7d.jpg",
-   "credito": "Imagem ilustrativa: Ann Rosener / Wikimedia Commons (Public domain)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "844x1024"
-  },
-  {
-   "titulo": "Região têm mais de 640 vagas de emprego nesta segunda-feira - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzVkYzhGcnJiM2QzLUN5S1MwU2xrYlh6Uzh4a0tUTzFiQ1RrZHMtZmVHZGNvUVZPY2hoRWlaQmlkcW9LckZrWHRXQm90U3c4ektNaUVxeXRjdFhRamFBWk94dlRRQ0ZUUXVxNnpOZWdGeGdfRVpqcWpiNEdqVFJvRFlDWE1yLVNrc25KdWIyd0FQQkZnUzBEQThwOFNnd2pLREZ2LXFEbF84M1FJZ1E?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1795961160.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 9,
-   "hora": "29/11 11:06",
-   "foto": "5fecf2b0f4ef.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "700x500",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/sorocaba-e-itapetininga-somam-mais-de-640-vagas-de-emprego-nesta-segunda-feira-30/"
-  },
-  {
-   "titulo": "Fachin diz que não cabe a ele indicar nome para o STF e que Senado deve analisar escolha de Lula - Mais Goiás",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGtZa0VKMHFXNEU4MW44V1haZEQ2ZlF3UFk0SEtPUDRsZmozRUU1UEZkUVBxNXZXSVFoQ0lxZGVleEVudHlCUmZpWDNCTWlORnZkNTlfWFlsVnBsUGNDX196SDBaQ2l1R2pQWmlYLWk3dGh0aHNrQndkUTBFVFFnNDFhdVVjWjNRMG5wQUh5VV8yRHoxRDJkMmU1TXNzOXRid296VmR2NHJKdm1HRmpaSjFqYmliRWFNQlJHaTVSd2ttbzZQRlFQdW1fRVpiQVE0?oc=5",
-   "fonte": "Mais Goiás",
-   "quando": 1795969875.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Folha de S.Paulo",
-    "Mais Goiás"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 8,
-   "hora": "29/11 13:31",
-   "foto": "9d0a3bc02ec0.jpg",
-   "credito": "Imagem ilustrativa: Daniel Pavan e Silva / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x900"
-  },
-  {
-   "titulo": "Defesa Civil renova alerta de chuva persistente no Vale do Paraíba até terça-feira - G1",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVDlEVGJkNzd0M3hkRHk2NWFyZGZqOVlLbnlKZGpGMzhhLWw2eW9YMTBoZTc0NzZhUjE2RVJHWGpsXzZtbnp2U3phRHozZ2VPRnJ2V1ljaUczRUNOZ2E2OEZFODlkZDd1RlRVV20yaW5JODJ5Q3U0LVA2djZiRlBTbDBJd09sN2F6QnlDbkdlWmVaX19uRS0wVkhGbC0zVTUtbFV6SVRVYXZESm1nNHp4bDEybGZLZEF0M3dFMDlnTi1rWFhDcEdKYXkzanNqelNrclFpTFdyS1dGYzJUQmhIdC1PaUFIMjVJd1HSAfgBQVVfeXFMTXU3NGpMdWtERHlucTJocnZZSUp4aV80Z25PaFo3VWVzUDlLNm1sdWh4SVlUUHdJUWc5dUZvNnkxVmt4Zks0Wm43akJiX2lrVXFBYXNKMVMwYUg3X3JHb2lxeWRYSm5mY3NKbmRNY2FLR2ZkaVJqcnNIOGt0LUxlUTlrMzZyNzRxM0xuQXZiaEFXaDlvcmZ3NU5qcTVqeFVwSklCdHlIMFdKN3ItejhhN2lLTy1GekpJYUJUU1RnQTVwOWQ4aUZ0VF95ZzZfbTNOYW9sMnFXclp0ZXlRcjVuV1BLXy13QjhvbTFXaFZNNnpBcUdWQWZGRTc?oc=5",
-   "fonte": "G1",
-   "quando": 1795976868.0,
-   "categoria": "estado",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 7,
-   "hora": "29/11 15:27",
-   "foto": "dfc90bc3581d.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x833",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/29/defesa-civil-renova-alerta-de-chuva-persistente-no-vale-do-paraiba-ate-terca-feira.ghtml"
-  },
-  {
-   "titulo": "Aliados de Tarcísio projetam saída em massa de prefeitos do PSD de Kassab em São Paulo - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaUNfenRnQWdNbk5xWTQ2RmpSR3EwS2w1V3Rpcjk4QXB1d3BXcXkwSUcyYk5TZS1zWW52ZExaal91b2xkR0VuSDZJMXYyLU95bk9LUnRfcnI3QlE0dUluU2MzR1p6bU9vRlRFTzBvaGpOMEFXdG5GYXBHZ1ptQk1xNFlsczcxNzdwVFk0cjFGN2ZicGhIejdVbVkyendKYTJEUHZaNzR0VmY2RkFaZ3I0M3lCZ0dXNXBBbHpVQ0lsRTLSAcYBQVVfeXFMT1B2eW5QR3FTNkFzb1hnM2VlVVRlUmE5SG1WUGxyNEZhcHpTSnZrVDhiWFVrMkdEWGpiMEVfQXVJU0U2LVh6UVVhb2NmWFJoQ3JsR0x1b0xaMENlN3E2cm1qcm16Wm9pWktocHlORzVzOXEzU1VoZW1kTmpiSFFQUmtIVU5ScklEcWJ5ZXNYX080dHY1by04QXBDcVBjRDB6QWE0S3JYLS1wU0VTMTFXa0ZKc1Boc0phc0MxaFVCbjFVMFVJOFVR?oc=5",
-   "fonte": "Estadão",
-   "quando": 1795976729.0,
-   "categoria": "estado",
-   "fontes": [
-    "Estadão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "prefeitura",
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "29/11 15:25",
-   "foto": "0a3fe346a642.jpg",
-   "credito": "Foto: Estadão",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.estadao.com.br/politica/aliados-de-tarcisio-projetam-saida-em-massa-de-prefeitos-do-psd-de-kassab-em-sao-paulo/"
-  },
-  {
-   "titulo": "Fundec terá decoração de Natal pela primeira vez e programação gratuita em Sorocaba - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnpvN1F2X0RSME91SmFUSkFCNERBZkN3QllvbGhtQmhjX0hvZE5rYlJOakEtN3RIb3BSOFJuQUUtS1pNSnJYTHZieEh1dFpmb2hTWV9uUmRjeG5fRWc1bzZlbVdtbHM2LTQyUFZ5YXlXcDNyWm9iRk50VTlNajA3aEhhajJSY3FvWDl1V2lTejBXU2pMUURHN280MkFZUkxQOG5KUEJoaEw0U1RzejVERw?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1795975703.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 15:08",
-   "foto": "0cb00d5f2d9c.jpg",
+   "hora": "29/11 17:14",
+   "foto": "0f0fec93b9ab.jpg",
    "credito": "Foto: TVS+ SBT",
    "foto_tipo": "materia",
    "foto_tamanho": "800x600",
    "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/fundec-tera-decoracao-de-natal-pela-primeira-vez-e-programacao-gratuita-em-sorocaba/"
+   "materia_url": "https://www.tvsmais.com.br/cerca-de-16-mil-cartinhas-da-campanha-papai-noel-dos-correios-aguardam-adocao-no-interior-de-sp/"
   },
   {
-   "titulo": "PT rejeita anistia a golpistas após anúncio de reunião entre Lula e Valdemar Costa Neto - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUJYVkNLc0pqdV9odWJnMkpqSDRaWXlUZ0JzVzlLeDQzV2k4cDVFbkM5aUllRjBuZjk2MmRha3E2eUloYndjMGdkay1hWXBfOU54SklPU1lJVTNoRWV4NkFRX3U2dEdod05sYl96NzJ6dkJWVEh0WEJ2VXVCakVteXRvdzhxX2dnNkF0YV9pZHVSbER2eXdyc3h4MA?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1795974894.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Tribuna de Jundiaí"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "29/11 14:54",
-   "foto": "b46eab9af729.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/politica/pt-rejeita-anistia-8-de-janeiro-reuniao-lula-valdemar/"
-  },
-  {
-   "titulo": "JJ: Prefeitura realiza audiência pública sobre alterações nas leis - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2RsY015U0dnRGVUUDFwSUtFQmpvckwxMlZITzdlVlUxSE9SRzRwdHBRQnM4YUpNRFFiQ1RzeC1OcFpwRVJkU3lhTFgybHcxV0JWNEJZOUxLNFBFSzdnQkNwS3ZVSEVBZkNIUUdzY0tBS1o1N0hVYUoxclE2M3ZLR3VvMHVGTUJ0b2NmRHlTbmN3cGVieldHZ3NZM28wZEViY2JFVnZWcm1oNl92R3VUUHpoQU1qQzNRbHF0R19tb3dTQQ?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1795974870.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 14:54",
-   "foto": "88fb068e9626.jpg",
-   "credito": "Foto: sampi.net.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x800",
-   "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3021992/regiao/2026/11/prefeitura-realiza-audiencia-publica-sobre-alteracoes-nas-leis-"
-  },
-  {
-   "titulo": "Senado aprova projeto que prevê bafômetro obrigatório após acidentes de trânsito - Agência GBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeG5VQ3JxTDFGSkZnMXNFWUFwdHl6Q0VOemI3WXdXMVllbGVDUFNxUVRaOTR1bWF0REZsTUZCekNMbHJWd29fOUY0M3JkTXMxWXVPellDMXo3bjIwQ1NEcWFCRUlVOWRUOTAyd2s2UGp5TE5ORzlaN2J5dlJsTE9PVWxSVVdjdl81c1kySXdzVzViUkpzN0VEbWZDVC14djU5bzNvZXRQTUZmNVhCeldqczYzUkVTQQ?oc=5",
-   "fonte": "Agência GBC",
-   "quando": 1795970203.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Agência GBC"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito",
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "29/11 13:36",
-   "foto": "36708caa2bd6.jpg",
-   "credito": "Foto: Agência GBC",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x675",
-   "foto_qualidade": "media",
-   "materia_url": "https://agenciagbc.com/2026/11/29/senado-aprova-projeto-que-preve-bafometro-obrigatorio-apos-acidentes-de-transito/"
-  },
-  {
-   "titulo": "Natal Encantado de Itapetininga começa quinta com roda-gigante e shows gratuitos - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUQwUnBRSW9UbFpBNFUxdjRlLTBRU1hTM0hiVGNCN0RWVnlLWUMyRWM0cmczdmhad2ZkUnp1dmsxZ3hZNmY2WVExMUt2SUFqcHc4VHFTTnBpcTRTU1JhRmhGN0U4cDl0aWViazB3LUhvWW9oTFh2NHV5MTVIalpmTzVpaGJ4QWYxVUxNR0NEWXNOdDZfbncySW4ycXZ1R3BocDVlZ0dQTmhDWkxm?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1795968720.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 13:12",
-   "foto": "a306ec175260.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.tvsmais.com.br/natal-encantado-de-itapetininga-comeca-quinta-com-roda-gigante-e-shows-gratuitos/"
-  },
-  {
-   "titulo": "Cantor Leo Chaves pedala em Porto Feliz, é confundido com o irmão e conhece Parque das Monções: ‘É maravilhoso aqui’ - G1",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQN3k1WWlWUmVOdFBWM1VPcDAxNnJHMDYyVkJ2eTZtbWtjMldaQ1FXNjViWFBBOU9pX2JzaDRUTTVHU3RPVkx4MmJzNG55OFNVUlFCNjFCaFR2dmlKVUxuR3VsS0k1ZDhteFlSVG5icHJMQ3F3VV9ZM2NsaXRjdFNRMTk4cnlGLVBtUVlxbng3ZEVtU2dOa2R4WVpsZmdDN0hISFBvekJNUGRQSWpONmVXdFU2b00wakVHSGpueWROWVJncTZyNTk5SFo3SmZURzVScjJDUWI4REc1dTh6ZUphRWU5aVNKQzFDd2kxdkJ5R0t4V3dWOHlaZElDeGNrd0pBU1dVRHBRY2pMQdIBmAJBVV95cUxOOWZUMnMwQURGTFR6NFQyVk1VU3cwUW1Oc05SMlpqMkFJVXRwbk9SWlhpRnpfVkliaEVRemJzUS1lNndxNDNpeTZmN1FHZGtoUWdoMmN4Q1lYa0hhaGN1OGs4TGphcGs4MUZKNXpIVFd4Y0phQXd3OEJLcm9scWlxSGVVZjY0SkRfY2wyM2tiZDZQYnFJakJsc3hKb0hLMGRJNDdsQnFGb2xyR2dWZXZtNjFWSE5OY25IUzIwSjFockpsVFhnS1p0aC13T1Y1ZXYwV1lTV2FmNlZEa1pTOHZ3djY4U2hSSW0tU2RHNXBOckUwZFpfUzJzUnNQbXJzUHRlcGFqUm1BVmVWb2ZETlBESDNpREtZN0xx?oc=5",
+   "titulo": "Motociclista fica gravemente ferido após invadir contramão e bater em lateral de caminhão na SP-250 em Piedade - G1",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNX0NXMFhhRGx1N3cyTFJHT2IzUmFXaXRobXJhWThteUFfZjJPWElvREd1LU9ITzNCeW9ZQ0d2SGpmbDdKYUF0QXBqcmlzekU2QmQ1dDZsc1p2aWVvUDR2dFBfRVh1U092VEYwb0pqQ2ZlYXhzUWlzd2JBUWVRbGI1d21vam9rSTY5U1Z0eGtiY2hCdkx4UnByRV92c2JqZHJwRXlHUk1QMWxDZHd2UDNkUWdLMGV2ZTNrQkdIT1RHQ0hNNXdvX0xScHJ2TFEwdjRIRUdSYkh6WkU3Z19LaUVRSG1ERjlQSGptLWJaQmxGS1owbTVyUjVaX0xVekdsbFlmSmJOYzFONNIBlgJBVV95cUxOZVNZQTVkeXJ0T1k5b2VjY3RPTmdIMkRyYk0tUk1UalBuUmdDNXQxTThhbjMyeVN2Rks4cU5pMnZLZWVlVUFaUVVpaWt4TFpFYmxNYnhyWlVQMFRqNTBDaTZvdEZKd29mTWthd3BwekJyMjFOd2kwXzVRRF91MlVtemE3Q0JKWHNLbmUtTTByTXJKQzF1b1NtbTBhYzBwSzBld3NvODNYRjZnazNQajhLM1VNbDA1dGJiWURTNldSQ2JWbHY2NFMxazJFUjVHLXA1bUljZno0YTRJMGpQcG1XUFZ5VG9DTVRLb09rY25NQ2lNRzNReEhjTUdjZ1dsY3RDaWZpOXJndDlfa1JUczVGZGJMa2plZw?oc=5",
    "fonte": "G1",
-   "quando": 1795968474.0,
+   "quando": 1795988675.0,
    "categoria": "regiao",
    "fontes": [
     "G1"
@@ -247,119 +78,19 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "29/11 13:07",
-   "foto": "da117c25b6af.jpg",
+   "hora": "29/11 18:44",
+   "foto": "838c588f30dc.jpg",
    "credito": "Foto: G1",
    "foto_tipo": "materia",
    "foto_tamanho": "1270x700",
    "foto_qualidade": "media",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/29/cantor-leo-chaves-pedala-em-porto-feliz-e-confundido-com-o-irmao-e-conhece-parque-das-moncoes-e-maravilhoso-aqui.ghtml"
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/29/motociclista-fica-gravemente-ferido-apos-invadir-contramao-e-bater-em-lateral-de-caminhao-na-sp-250-em-piedade.ghtml"
   },
   {
-   "titulo": "LMB Categoria S15F ⚔️ Itupeva x Cordeirópolis - Final - Instagram",
-   "link": "https://www.instagram.com/p/DgVOAwqEUi7/",
-   "fonte": "instagram.com",
-   "quando": 1795968443.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "instagram.com"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 13:07",
-   "foto": "3d1783dd4735.jpg",
-   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x2142"
-  },
-  {
-   "titulo": "Leo Chaves pedala em Porto Feliz e é confundido com o irmão - G1",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzRQNGE1U1pQYzFuazJoUjA0RTkzUHFaLW9OLTJPWVZZenRwSUJ0Sk9tMldEcGhvV2ZZOFgtRGpsVTBzNXAwSUo5bk5KNjI1TnZfblByUVV3UnhKaF9oYml1dzBaTzVGdlRKTzRyMWxHN1F3SVBpQmVMMFRLWjh3dFJFXzR4XzNpaEs4c3NCYmdfZUlFX20yV0lvSEZralk4N2hGRFBRRGVXQ09fb1g4Z1NrUFhuVWZLRU9GMmhn0gHMAUFVX3lxTFBuNHRqZHU1cU9mUHlQMjg4enB2UkRfSnJxUERCc3BiYjBHak5DTDhDMGFsaFItdEhRdmFScS1BcVRodFBjQW9fNFAtZ2tMS2U0UXIwWURuX1g3YXFteHdLcXhvQVJuXzRFOGY2dlIxSHRjcGwtNVQ3VXRxUVJQLXM2U0ZBTzVoSkxGN1BDSi1TenhEbWdQcE9hUXkzZjJvcWZoS2J4NmZ0b0NYVURIRnBrTl9jMm1IUkV4ZXdmMXpHTHF5SVJUcG5QU3JSaA?oc=5",
-   "fonte": "G1",
-   "quando": 1795967463.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 12:51",
-   "foto": "e01579f372ad.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "405x720",
-   "foto_qualidade": "media",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/leo-chaves-pedala-em-porto-feliz-e-e-confundido-com-o-irmao-15291704.ghtml"
-  },
-  {
-   "titulo": "Flor-de-maio que cresce sem formar botões: 4 sinais para observar quando chega a época ...",
-   "link": "https://www.folhabv.com.br/comportamento/jardinagem/flor-de-maio-que-cresce-sem-formar-botoes-4-sinais-para-observar-quando-chega-a-epoca-de-floracao-e-o-que-conferir-na-luz-que-a-planta-recebe/",
-   "fonte": "folhabv.com.br",
-   "quando": 1795967091.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "folhabv.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 12:44",
-   "foto": "f637dc58cb51.jpg",
-   "credito": "Foto: folhabv.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.folhabv.com.br/comportamento/jardinagem/flor-de-maio-que-cresce-sem-formar-botoes-4-sinais-para-observar-quando-chega-a-epoca-de-floracao-e-o-que-conferir-na-luz-que-a-planta-recebe/"
-  },
-  {
-   "titulo": "Flor-de-maio que cresce sem formar botões: 4 sinais para observar quando chega a época de floração e o que conferir na luz que a planta recebe - Folha BV",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPR0VpSG1GaXJiVUxrWWtHSTktM2lOdWhxc0lDNzR5ckN6XzFOZjZWTkFaV2FDMEUtZG5YZXE5ZjF5X1poZzFxSS1IVWZiQXVRUzZDUmdQZFB1dmdYYUxoY050bFJsejNkeUwtUG1GbFVFbFhsYm9TT2MxcTdRWjhaZjNDcklkcWllMWxlTXY1Z0JZeW5zTWloV28tZ1R0LWo1WXRTTG1pdGtkcXFmY0dleENPV1RSR29qeUdqNjVvM0w4SzVnZkR2X3htS01feFpqdUxKbDR0dU9fMFk0djhfWHMxS1dlSktDQWNSdFp2U1hvdTBvZ2daOVgtSXh4dEh5cTNVS2ZTUHB5NlZYYmZXemdVQ1JHY0ZBUVJkZnpnVQ?oc=5",
-   "fonte": "Folha BV",
-   "quando": 1795966970.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "Folha BV"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 12:42",
-   "foto": "5da03bc4d8fb.jpg",
-   "credito": "Foto: Folha BV",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.folhabv.com.br/comportamento/jardinagem/flor-de-maio-que-cresce-sem-formar-botoes-4-sinais-para-observar-quando-chega-a-epoca-de-floracao-e-o-que-conferir-na-luz-que-a-planta-recebe/"
-  },
-  {
-   "titulo": "JJ: Suspeito de tráfico é preso no Jardim Sales - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQm9lY0RpWGNGbUNsOFZSRjdJNFk0Ty05X1FMQ29NdUx1cWtrTlRLeWVxQzFrUVY3M0xna2k5WC1yODRpMVJOOWNXOTF2QWo0bFRaVUdob09ZMXZaQTZvMjJyV0JQS3RtMHFyemJnaFVKdWVTWjNLODNUdFF2akRBbmlBNUJ0Yk03bFh6SjhIVVVtTk5lbDRTelRqXzV0bnh6SGNqTlN0SUM?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1795966826.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "29/11 12:40",
-   "foto": "8a75bc77b668.jpg",
-   "credito": "Foto: sampi.net.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x800",
-   "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3021982/policia/2026/11/suspeito-de-trafico-e-preso-no-jardim-sales"
-  },
-  {
-   "titulo": "Comércio de Jundiaí terá horário especial de funcionamento para as vendas de Natal - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWMtQ0sxaTktaUg5N1pkekg2NUUwQnJ3NnU2S0VfdTRHcHlvREY1OS1PNGFzTUhtZk9MdENTZmsycVo2S25NcGJDNmtqQ0xGSmxPSV9xeE0wSHVtaHNqQjVGdTRLRnRmTmxwcGZOQTdOTk9VUDVXaXp4VUJHQ1ZlMHdEMGdtZ2VEWUlKaU83RmlyVjZWUmRheXV3SVBMZ2RlQVotbkRXTTJCY0FVdjVJ?oc=5",
+   "titulo": "Guardas municipais em Sorocaba: 140 novos agentes - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03UUFmcEp5U09EWnNPX050d01GTEh3U0pQdVhwaWU3eEE4LUVwbjI1c0hWdTcyMzEzbExtTXNDeUFoZ0pQYjVyTzRJeE9TUDJNMVJXZHN5UUtZT3NLOUNrUkpuUWRORklTUnc?oc=5",
    "fonte": "TVS+ SBT",
-   "quando": 1795964760.0,
+   "quando": 1795986660.0,
    "categoria": "itupeva",
    "fontes": [
     "TVS+ SBT"
@@ -367,183 +98,248 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "29/11 12:06",
-   "foto": "a1a28e9c63e9.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.tvsmais.com.br/comercio-de-jundiai-tera-horario-especial-de-funcionamento-para-as-vendas-de-natal/"
+   "hora": "29/11 18:11",
+   "foto": "874247fefa1b.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
   },
   {
-   "titulo": "Garagens de hotéis ficam alagadas e carros de turistas são atingidos por temporal em Poços de Caldas, MG - G1",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQazJCaTdtWTFDcDhmd2dnZ2U4dkJlbi0tV2dMdzV5VlZGTzE3MEJseEF3Y0JfZjNnU3hCSHI1VWVVcGxrVHY3WkxxUkFqRXhfQlcxN181LXA2Tm1ybkxzZ2NlRlQ5X0FaMlNKak5mdEFaUGI1OVZSeGFpMVIwNWtNWlZFY3ozVEFoVUdTVEdiNVJaOWY5MmVhSzJPbFlPTkNVSmdpSHpBbWtHQmRkRFRrU200VDRzcFlCcUlpeER3ZWl0QlpHZ0xReWJuVDVHdi13VUhSTGRhWXpXRnVVWlRDYVd1WFZlcnJjVW1ERktUeFpVTnVaaWI2edIBhwJBVV95cUxOZW5obnpEei1GeHpTWU9iRXR5eS1TUmJhMU40T3FjWUQ0dUdXaUM5OW9rVWpCTXlWSXRQNWdnaVkxbVBoMWV2S21pclhTZmNhOGNmcHA1YUotcnFqMTMxQVRFSHdoR3NmcmJaczVFWEprZWlGQ3lNTkVfeDJSMzlTOEp6SVFBb0UxWlViYlJZUllDdTh2YXpocjBCQ1VRaUdscDVRVEFaaWszTjNQUE03dy13dzRqN2FBVWxrMTFGZENZTFJBeGp3ODhyOTdHSXZ1UlhRWUhGbWFZWFNTdnFWejNBQlRyZTMtbEJ5Qk9HcWZlSEh2ZHNQQ0J6WFpEZzJzR0Z4MHdqUQ?oc=5",
-   "fonte": "G1",
-   "quando": 1795962134.0,
-   "categoria": "brasil",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 7,
-   "hora": "29/11 11:22",
-   "foto": "6508eafb1afe.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1002",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/29/garagens-de-hoteis-ficam-alagadas-e-carros-de-turistas-sao-atingidos-por-temporal-em-pocos-de-caldas-mg.ghtml"
-  },
-  {
-   "titulo": "Prefeitura de Itu abre concurso público com 94 vagas e salários de até R$ 18,8 mil - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXBIZTc1YjZRQm9ONEttT05MQUprdUY3NlI0QnBET1FNRW5LMzFPZExVZ0tTclhYZk1JRFZFdWQ3dndoN2dBLWd6aHJ4UzV1cEVXNUE4akpxQi1NZlYzLXdncHZtTEtOUVNfbkZCR09PQ2NLX0xCckhROF9ZaVVxeENIUF9MYW5lLTZyTXBtQm5ERDE5Wi16R0JNX2xtdHVJbmc?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1795961316.0,
+   "titulo": "CADÊ O APOIO AOS COMERCIANTES E À POPULAÇÃO DE CAMPO LIMPO PAULISTA ...",
+   "link": "https://www.facebook.com/100064782334370/posts/cad%C3%AA-o-apoio-aos-comerciantes-e-%C3%A0-popula%C3%A7%C3%A3o-de-campo-limpo-paulista-depois-que-v/1625508412951888/",
+   "fonte": "facebook.com",
+   "quando": 1795988652.0,
    "categoria": "regiao",
    "fontes": [
-    "Tribuna de Jundiaí"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 7,
-   "hora": "29/11 11:08",
-   "foto": "8fcc42431152.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/economia/empregos/concurso-publico-itu-94-vagas-salarios-ate-18-mil/"
-  },
-  {
-   "titulo": "Fundec prepara programação especial de Natal com decoração inédita e apresentações gratuitas em Sorocaba - G1",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVnBRTHpUTHlxRHVZYXZiMHdQVFZPWVNsTy11QTZySEVReVVDdUVaUnlydXhoaHMteWZZbUo3eG9DSjZuUktTVTk1THJzdVFDdUtldktzdnA0YUxhNVhrVmEtbE5jVkUxZ0tfMlNoYzJidFVKOVNRQWJvM01xdC1rdk9QbkV1dWlhYlItaFRfNTdlRTA5YnFZaHNJTEU2TVYxdVlia0hLWWljd1VHSnhTZFZKakQ3cXUwT1BKdmJ3c0swRnpBdDRnS1ZWQ0c0dzcxU3pZcnZWZ2loWU1FTE5EU0huelFZeWJqRXVTNDNnSjVabXA4VTFkUlJXRW9xYUXSAY4CQVVfeXFMTTRvN09wcHJwNThSRFhDN0VrYUhWU3p4bGNVQzZ1Z3pLUWNnVzNhTlB6c3hmOVlsdnNtVHhwQk5BeEdFb19Ra0VvSkFOdTgydEFBWlZ0Z3phM3ZVY3dmNWJBMlNPRVhPZlp0UG9Va3hfN0owcDZMNmJNYnp2YnNldlZGcmZzbm1HZ3JRNTJ0OVg4aW1nRmJ5X1NDZWpJWUllaFdHSHpCNUIxdDV0SHJlZm12cWhhdnd0MGgwQmVrdzlHY1pkV00tZUhMVFd1RlB5YkNmb1RvMlJyMnBqT0xpeDQ2QXVBS3loUnRwRkVQbTdVOVVVeE5sR3BDRmFxUXdSRk5tLVlTYjBlVkxzc1FR?oc=5",
-   "fonte": "G1",
-   "quando": 1795961203.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
+    "facebook.com",
+    "instagram.com"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 11:06",
-   "foto": "a6fcf7a4a854.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1200",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/29/fundec-prepara-programacao-especial-de-natal-com-decoracao-inedita-e-apresentacoes-gratuitas-em-sorocaba.ghtml"
+   "pontos": 6,
+   "hora": "29/11 18:44",
+   "foto": "b3d11238dfb8.jpg",
+   "credito": "Imagem ilustrativa: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1200"
   },
   {
-   "titulo": "Jundiaí conclui etapa de definição das propostas que irão compor o Plano Municipal de ...",
-   "link": "https://tribunadejundiai.com.br/cidades/jundiai/plano-municipal-educacao-jundiai-2026-2036-2/",
-   "fonte": "tribunadejundiai.com.br",
-   "quando": 1795960590.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "tribunadejundiai.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 10:56",
-   "foto": "8895798bb79c.jpg",
-   "credito": "Foto: tribunadejundiai.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1400x930",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/plano-municipal-educacao-jundiai-2026-2036-2/"
-  },
-  {
-   "titulo": "Sul de Minas entra em estado de atenção para chuva forte neste fim de semana; veja previsão do tempo - G1",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdnJIQmhCa25YZHMtazlfYlR0ZzhSc2o5b3pBSllDUVBJd0ZNZFE4OUpWVHl3d0dobVR2N2V0ZVdrZlJ4clRWMFJya3pNSGxMTXQ4OGtaQk9Ud2VSWU9FWTdObUVLdmVDMk8yZVNKQnUxTVpNaGZTa3A5Sk1Ea2xlMi1mb2hXNHAxU0ZVNHpBekk0X0F4RUotV1lhbUlLLWtPdE94M085Y3lhRzRVQ1lBT2tybTNFYXJVSGdObkRCa0V0WUNfMlZodHJ6SWFFSXBkSDdvZmtNT3czaHpLNVU3SXVKLXA2Z0UweWUyUWFyUUlCMUU?oc=5",
-   "fonte": "G1",
-   "quando": 1795960527.0,
+   "titulo": "Contran encerra suspensão de multas do free flow em 16 de novembro - Mix Vale",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1M2aHVMenpmc1lDaDFTYkU2SkR0WFBRUkF2Rm1GcWNqcmxNQ28xTEFUUTVVM3Q4bGN2d201YkNHVXZEZVc5TUJIR3VnT2xqY29adnJjTHo4VFVlNEh3QW0yMEVPV0RidW90dmZCeXBhU2tTTFpNcC1Yb0tzckJMUWxUVDl3bzJncC1laEV3S2NwVjkwelpIRzNVUzh4WVN6Z00ycXlLdTY?oc=5",
+   "fonte": "Mix Vale",
+   "quando": 1795998799.0,
    "categoria": "estado",
    "fontes": [
-    "G1"
+    "Mix Vale"
    ],
    "urgente": false,
    "assuntos": [
-    "clima"
+    "transito"
    ],
-   "pontos": 7,
-   "hora": "29/11 10:55",
-   "foto": "b98dbf8948dd.jpg",
-   "credito": "Foto: G1",
+   "pontos": 5,
+   "hora": "29/11 21:33",
+   "foto": "9dfeefe8536e.jpg",
+   "credito": "Foto: Mix Vale",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x1002",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/29/sul-de-minas-entra-em-estado-de-atencao-para-chuva-forte-neste-fim-de-semana-veja-previsao-do-tempo.ghtml"
+   "foto_tamanho": "1253x720",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.mixvale.com.br/2026/11/29/contran-encerra-suspensao-de-multas-do-free-flow-em-16-de-novembro/"
   },
   {
-   "titulo": "Mulher é agredida e trancada para fora de casa após se recusar a ter relação sexual com o marido; ele acaba preso pela PM - poptvweb.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM3Y5bV9QOFdRUFIzTXlGQ3F0ZGMyYURmV3dWdVVXX0FOTjRlYlB4bDlKLTdyZHhZeDdhTXhKdXJLUFVxRy1DejhiSHp5U3FtbGtuMV9zaW5qcncxVGFORW5JT2kzelVTMjdfakNNNHl4eFREMEtlaUExN0xueHpBS3QxREZQcmRna3ZkdVZES1Y4Y0hEYU5LOGRVbndoYkVtQ3ZyZFBHUk5SSU1KRmJuMThsem0wRkNOM3lvOUs0VENieFZmT21IUndtZUR0Zm84V0lxdVByX051Q0t4NUE?oc=5",
-   "fonte": "poptvweb.com.br",
-   "quando": 1795960106.0,
+   "titulo": "Festa da Uva será inaugurada em 14 de janeiro - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSTVHYTR4Ml9yM0w0QTFneHhad0liNExPYi1RYm5ZNWlnblpneUxNbU1CSFFqdlFPdW5mN24wM3BHNnFqal9aSEpfZDAyakdfWkt5MWdDVWlVT3ZCSmU0aThOaEhqeTdxT1V3R01xY2lKVG1oNWt0SkYzQk8zeDU4Nw?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1795998783.0,
    "categoria": "regiao",
    "fontes": [
-    "poptvweb.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "29/11 10:48",
-   "foto": "f1edbf226cc9.jpg",
-   "credito": "Foto: poptvweb.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x840",
-   "foto_qualidade": "hd",
-   "materia_url": "https://poptvweb.com.br/mulher-e-agredida-e-trancada-para-fora-de-casa-apos-se-recusar-a-ter-relacao-sexual-com-o-marido-ele-acaba-preso-pela-pm/"
-  },
-  {
-   "titulo": "Jundiaí conclui etapa de definição das propostas que irão compor o Plano Municipal de Educação 2026-2036 - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGtjMmF3VF9FTV9qMHRaTUpJUWhrNWJYMzBvLWZONDNLSEF4TTJJMTF1THk1YXNsM3NYTUlsZ09wRXUyWWhkWnJBXzAxdklwSU5XODc1NVNOMmFpQURleHhLOE1xZUY4NHNYMGpjbjVZNEo5LW55clQ2d1Rtd1h2Q1VMVDY4SXJXd08xVUR2WHctU3V2S0UwZA?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1795960068.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "Tribuna de Jundiaí"
+    "JORNAL DA REGIÃO"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 7,
-   "hora": "29/11 10:47",
-   "foto": "327ca7e3deeb.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
+   "pontos": 5,
+   "hora": "29/11 21:33",
+   "foto": "27421e277c03.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
    "foto_tipo": "materia",
-   "foto_tamanho": "1400x930",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/plano-municipal-educacao-jundiai-2026-2036-2/"
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/11/29/festa-da-uva-sera-inaugurada-em-14-de-janeiro/"
   },
   {
-   "titulo": "Mais um homem que não aceitava o fim do relacionamento é preso após perseguir a ex em Várzea Paulista - poptvweb.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa1NTUWh3aU5vcUtwRmlXTVpwQjZNTVNENkE2QldNR2JVZnFfb1JBM3NBVmtWZEF4Slh5b3hVNlJyeU9Ua1ZEMzNBQXFnV3VfbGFZbnJMSld3RmNDbUFVUEMxWnRlVHJHRkNyY2ZGcndPMGwxTC15ckZLS1Q5YzBkcGE3Qk80clRhSFBOd1VjTk1ORkFnZHhsV0RVLVVhSDlSTzI0SXEtMk9xQ1BjSF9EclpXQVBGQ3RWRFBFTXFGbXhGZXlY?oc=5",
-   "fonte": "poptvweb.com.br",
-   "quando": 1795959552.0,
+   "titulo": "RUA DO ROSÁRIO VIRA CALÇADÃO EM DEZEMBRO - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Gcm1YNkplcnVlLVBnUl9MT0dXREdWOUFEYXlNRVVJTEFvVEVpQmF5YkctUVFZSU54T1pjb1F3dWROcFpBNlJWaVdlbG9mYTVkdzVwVm4wWU1nT05LZWlGNGUxbGFEMnJ4RmZLdDhXVG9tX3VjQlQ4WlpR?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1795998467.0,
    "categoria": "regiao",
    "fontes": [
-    "poptvweb.com.br"
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "29/11 21:27",
+   "foto": "232006aed9ef.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1195x627",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/11/29/rua-do-rosario-vira-calcadao-em-dezembro/"
+  },
+  {
+   "titulo": "Precedente no STF pode favorecer Van Hattem no caso Shor - Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmo4aVhBLThQaHpvYWg4MzNvS0VNWG5maEJ5Nk5KOFYxQ1dWOHZqeUxHVXl2VzU0aTl0ZTRWMmU3LVVXbE1pMEdqMnEyNHc0YWFzb1BMSmF6WEVkNF9CeV9KOTZOMmVNRVpjM3NoNU1CcHU5aWZWSnZkX1Q2c3lQMG9mWmZyN2ZUbVR0a0RVd21DWTRZNjZMVEY0WHlsNUtGMFNMYUp0QjRPQUp1V2d3MA?oc=5",
+   "fonte": "Gazeta do Povo",
+   "quando": 1795998060.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Gazeta do Povo"
    ],
    "urgente": false,
    "assuntos": [
-    "seguranca"
+    "politica"
    ],
-   "pontos": 7,
-   "hora": "29/11 10:39"
+   "pontos": 5,
+   "hora": "29/11 21:21",
+   "foto": "b7fd7f53dca3.jpg",
+   "credito": "Foto: Gazeta do Povo",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x1067",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.gazetadopovo.com.br/republica/precedente-zanin-cleitinho-pode-livrar-van-hattem-processo-caso-shor/"
   },
   {
-   "titulo": "100 dias do governo de São Paulo: Felício Ramuth fala dos desafios e acertos - Portal A12",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWRtV0dueW9sektYbHhPSVRDZWctd0ZzSi1VV2hnQzZZTjc4ZkZBcVBUVXhHWDlEY3VzWmhZQjY0RENPUkZSNF8tcDlGbG10cEV0V2ZHdk1EaDNMXzNwQVprcGpuUFpSX2NfSUFIWTNub3FFUWlxZ3N0MGxiS2tmaGxCTFlaeHR3eC1ZMWtZTUFzQzdXR3huV29ubHhxdUx0YWJYRmRubUVRLTBBSEdHWQ?oc=5",
+   "titulo": "Cadu Xavier anuncia novos secretários nesta semana e chegará a 10 nomes confirmados - Blog do Jasão",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDIyQ3Nla0RjcllDbnhtVFdwQm9qM3hzRVRMZkdORHA0THJNdFhMN0lNY0xmTGdWdUpQVmRxTHY0ZlN3YW1BSC1yRUJOOE4yMjZmVHZ2ZThkSmJyNnBqcG5NWWtyalpVX0RsZW9BOWwxQzd0R2wwY1FaZUdaRnZFdVFkYWlod0JD?oc=5",
+   "fonte": "Blog do Jasão",
+   "quando": 1795998000.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Blog do Jasão"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 21:20",
+   "foto": "5e25dabb3bee.jpg",
+   "credito": "Imagem ilustrativa: Ridiculopathy / Wikimedia Commons (CC0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1600"
+  },
+  {
+   "titulo": "Câmara aprova perda de herança para familiares que tentarem interditar idosos por fraude - Muita Informação",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjZfTHd4dEhJVnN4QVZTSnZHSkFsQmlYdXNuYUs3UEp0UkF0TDZWVzhHTTZPQUViVWFHMUhOY0VWbVVqRWpVMUtkSU5BNFNyemFVVDlnU0lVQ1ZuSHZhYm1sWm9HdDhjcTJQd1V0bTRYQmgxanB2VHozTFdBRlQzWG9LMkZDaXI3MFJ2bmEtcng0emNQa24yU0U1YVVaakFDTWo0MlVGcFl2aGxVWkdxcEtyNmJyczBfVmNwMGlQU0FjakVGTXVCZg?oc=5",
+   "fonte": "Muita Informação",
+   "quando": 1795996800.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Muita Informação"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 5,
+   "hora": "29/11 21:00",
+   "foto": "9089241a1df1.jpg",
+   "credito": "Foto: Muita Informação",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1320x768",
+   "foto_qualidade": "hd",
+   "materia_url": "https://muitainformacao.com.br/politica/camara-aprova-exclusao-de-heranca-e-aumento-de-pena-para-fraudes-em-interdicao-de-idosos/"
+  },
+  {
+   "titulo": "Lula e Cleitinho debatem negociação de dívida de Minas Gerais - tvlw.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWpNQi11QlR6MFpON0F1NURSZ2dBcDlPZTFYWVdQX1lVTkV4X3F2b0dHVWtKaWg5WEUzaEkwcVBCZ0ZselZ5Rk1nb0l3YUtYbW85ZmdCanZaVXh1Y0V2UVJPTU1GcUpZYzIzLWpqcEJfdUJIeHhiX3dVWGcxUHRNZ0tpaFVyTFp5ZEhDNzFzTHBOWE1Qa290X1hwcUVVa2gtamlZUjFUeHJBYmp4XzJPN1pPQQ?oc=5",
+   "fonte": "tvlw.com.br",
+   "quando": 1795994880.0,
+   "categoria": "brasil",
+   "fontes": [
+    "tvlw.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 20:28",
+   "foto": "d9e89374fb52.jpg",
+   "credito": "Foto: tvlw.com.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x800",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.tvlw.com.br/noticia/30012/politica/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais.html"
+  },
+  {
+   "titulo": "STF deve julgar lei que pode reduzir penas de Bolsonaro e condenados pelo 8 de janeiro - Click Xaxim",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmhXbUJKTy1tT1liSnlKcDNfd2ZYQTBfa3FJN0dGYWhNNmp0cjNJbmpLSVVkUzVoX2VrbG9jV21FVFFZM04yekVMWU41Y3FzWjFXbkM2N3loXzZQOGhGZTNTSDFldXg4dUl3OEZwOE9HQVZLVmZIbkhnM3FIdUIzY2V6Vk5TWWlDTlE0eFZzSE82RGM3VS1xYk1UeW9yNzlTY0cwNFE4STFvVy1NMDNUTTY2Yw?oc=5",
+   "fonte": "Click Xaxim",
+   "quando": 1795994738.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Click Xaxim"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 20:25",
+   "foto": "9fede67ef0e5.jpg",
+   "credito": "Foto: Click Xaxim",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://clickxaxim.com.br/stf-deve-julgar-lei-que-pode-reduzir-penas-de-bolsonaro-e-condenados-pelo-8-de-janeiro/"
+  },
+  {
+   "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHhhblFUS0NuaEtxRWNUOEdmdGJOVW9sbkIzZFh6dDhEcmRqX01iYlhIRXM1aTRWUm1ES1pyN3ktekcxS3dzXzVtcEJ4LUdSYnVlMlhVVWZ4YkMyaFZOOW16aVpzYnlfd21GZnA3RmhSMnVtTW1nZjlqaThpV3dSZ3lRY05Cc2lyZmw2UmRFQm1qVldBSkFUWE02T0txUVBVUWRvaHFEVXgxeVht?oc=5",
+   "fonte": "Poder360",
+   "quando": 1795994097.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Poder360"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 20:14",
+   "foto": "b71c762d8033.jpg",
+   "credito": "Foto: Poder360",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x1151",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/"
+  },
+  {
+   "titulo": "Cotia solicita apoio do Governo do Estado para obras emergenciais na Estrada de Caucaia - Prefeitura de Cotia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2l4ajdFd2xlSUY2YnBCbWtBZjhUV3R3LTB3Y2VUV2htRktsQzhxbmNfZzdiQmlUSjBJZEdlU1ViblNQN0VadzJHczRQcHA0bkpOZFZJaVdfNXNwdThTNk5YNFBJZXQ1ZWxnbE5EOS13VWt3blVDb3RFck1PRTZkM3pNRTZQTTJZNzRLdGN4Y1plSzdEVUZRUXBLd29ZS0Z4WjZLNjdxR0JXREprMjZrOGhn?oc=5",
+   "fonte": "Prefeitura de Cotia",
+   "quando": 1795993989.0,
+   "categoria": "estado",
+   "fontes": [
+    "Prefeitura de Cotia"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "29/11 20:13",
+   "foto": "8ad657b38884.jpg",
+   "credito": "Foto: Prefeitura de Cotia",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1007x524",
+   "foto_qualidade": "media",
+   "materia_url": "https://cotia.sp.gov.br/cotia-solicita-apoio-do-governo-do-estado-para-obras-emergenciais-na-estrada-de-caucaia/"
+  },
+  {
+   "titulo": "Eleições 2026: Haddad apresenta propostas para o Governo de SP - Portal A12",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWJzRzhnQWxxUTE5b0ZHMjRXT01YTXNhTGZhNlFsX0s1QXBqTDhPQTZlSHdKNUVaQ3BLdm1NXzNvbXBmcEtIZlNTOVlScWl0d3dHOU1ubnhzUkpVZmFWcUpwQWViNFlPVnY3VmphYW5qQm5TaTFac0FSVnVzVE01dDJPTzNpb1htaDR1Q2tRUGwzcmNvOGN3TWZVeXRJeUl0?oc=5",
    "fonte": "Portal A12",
-   "quando": 1795977090.0,
+   "quando": 1795993200.0,
    "categoria": "estado",
    "fontes": [
     "Portal A12"
@@ -553,29 +349,121 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 15:31"
+   "hora": "29/11 20:00",
+   "foto": "114c01594ea7.jpg",
+   "credito": "Imagem ilustrativa: Ridiculopathy / Wikimedia Commons (CC0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1600"
   },
   {
-   "titulo": "Fachin considera inadequado que Lula indique nomes para vaga no STF e defende papel do Senado nas avaliações de indicações para a Corte. - Repórter Maceió",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUC0yYWRMVjhVSzY1emJTWUpzbTc4LVNZQkp3dncxOWdSQ1JSZkxJQ2RfX0hFT0t4dXRtaWtUU3Y3WU5ST2NXR0hnczFDZmRrWkdwZHJ5a3N5aWRvNEVlT25xVmI3aXFLdVNJa1hXNjVYRnFZXzBXWEU1cnF1dUhUd2NkN3BuenozNTh3TWdyZTBUTmtmeFpLV1FwS3k1R1BnZU9yVTZDT0VmN1BWMnpka2R0ZTRnNHhpOXRDMkZDdm9QSXo5TmEwenZwbzFha1dUMlEtRjJueXA0ZlBNeGVYTU1OWVN2ZnRQUEZXV3lXLV9LMmhkTlRMd0Zn?oc=5",
-   "fonte": "Repórter Maceió",
-   "quando": 1795975920.0,
+   "titulo": "Força Tática prende evadido do sistema prisional e recupera veículo furtado - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3l1SmNkazI3SXctT1VDbkdBdlhHazhtUW10TEFKMlU4VFoySkozYWxuOHlibVMtenlPSkJiX2dhTmZjckk4eUNsX2UydE4xT2h2MURnMmZtZFFiMWpCZXF6ZVM0SzlOQ3l6QTVsTjkybjBPQ2NYaTZlemc0Z3k3SS1aajZFcWYxemNZcm5kX05DSHNHYmh2YnQ0MEhCME9vRThJbng2aGE?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1795993080.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "29/11 19:58",
+   "foto": "b16718713a47.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/11/29/forca-tatica-prende-evadido-do-sistema-prisional-e-recupera-veiculo-furtado/"
+  },
+  {
+   "titulo": "Cúpula do Congresso avalia que indicação de novo ministro para o Supremo deve ficar para 2027 - Jornal O Sul",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWW93WVhuWVVjUnlYNlhGXzltQXZWc1paT3ZiblBKVFJfNzVrVEpxWjBKbEx5N2E1dVRWeGxTV2hHdTJrbEg2VUhTMXpKM2F3UmNUZVhRUnJzQ3hWM2FqM0hmVnA2aFVmSFZSbFNKakZHOGNrVE5KMjg2ODJkb2xKQ0R0UzEyUUJTbFRUZlR4dmJmX0VfSEdXZVk1Ql9wOHhqUklTZGVCNWM2YUtvOTlQNG1pOE1FSUMtcjkyTzNyONIBvwFBVV95cUxPWW93WVhuWVVjUnlYNlhGXzltQXZWc1paT3ZiblBKVFJfNzVrVEpxWjBKbEx5N2E1dVRWeGxTV2hHdTJrbEg2VUhTMXpKM2F3UmNUZVhRUnJzQ3hWM2FqM0hmVnA2aFVmSFZSbFNKakZHOGNrVE5KMjg2ODJkb2xKQ0R0UzEyUUJTbFRUZlR4dmJmX0VfSEdXZVk1Ql9wOHhqUklTZGVCNWM2YUtvOTlQNG1pOE1FSUMtcjkyTzNyOA?oc=5",
+   "fonte": "Jornal O Sul",
+   "quando": 1795992283.0,
    "categoria": "brasil",
    "fontes": [
-    "Repórter Maceió"
+    "Jornal O Sul"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 15:12"
+   "hora": "29/11 19:44",
+   "foto": "d1366273a527.jpg",
+   "credito": "Foto: Jornal O Sul",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x1067",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.osul.com.br/cupula-do-congresso-avalia-que-indicacao-de-novo-ministro-para-o-supremo-deve-ficar-para-2027/"
   },
   {
-   "titulo": "Santos está definido para enfrentar o Vitória - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2prMm9vejk4MGlFRDZLamNmaE5iMVVoZGJ0M2d5eV9LdnFMUWhrM01yTVlkelU2VmZWdmNadkE4d0tMTUtta25jLW1UVHpaeTA3UFo3dFFPY1ZxUWpTYllMQTV4eEhmU2U4VjJXN3JrVU9MdzZ0SS1WWkJjcm41QmgwQS1NZWM4NVEzdF9HdS1NLUpPSXRV?oc=5",
+   "titulo": "Governo federal prorroga subvenção ao diesel por mais 30 dias - Jornal O Sul",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2VTdG9NcUlLb1RSaTBaS201cW5oZ09hT2dyRG50YXdDSGdFR2lBOFpYMElXbVZDWmVPMTAyNjBEWk80dmRGZWE5ZGo2TENEeUZfeTVMQzMyV042dzVDaHV2LTZQamtXcjFUU2NTU2xXNHJnekhGZ0VJd09fM28xOGJTT3lXMmlYUjZ1dG1HTGtWMWRz0gGUAUFVX3lxTFBLZVN0b01xSUtvVFJpMFpLbTVxbmhnT2FPZ3JEbnRhd0NIZ0VHaUE4WlgwSVdtVkNaZU8xMDI2MERaTzR2ZEZlYTlkajZMQ0R5Rl95NUxDMzJXTjZ3NUNodXYtNlBqa1dyMVRTY1NTbFc0cmd6SEZnRUl3T18zbzE4YlNPeVcyaVhSNnV0bUdMa1YxZHM?oc=5",
+   "fonte": "Jornal O Sul",
+   "quando": 1795992229.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jornal O Sul"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 19:43",
+   "foto": "df50ee3fbe38.jpg",
+   "credito": "Foto: Jornal O Sul",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1536x1029",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.osul.com.br/governo-federal-prorroga-subvencao-ao-diesel-por-mais-30-dias/"
+  },
+  {
+   "titulo": "Primeira ZCAS da temporada trará muita chuva; veja as áreas de risco e as projeções de volumes - MetSul Meteorologia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDdZdTBvaUk2V2FVbnFIMTI2dTFwcV84c1Y1Uy1fSkVJRmVwOTdYQVdEcm1CYWtoaXhJT2pid3F5b20yRXFFSzl0aFh4VkNjd29aZ1hLZmdNc0FLSWJ5TEJQVTY5aTZyR2c5WmY0LVliZUV2Z3ptcGV3T1NSNmhybHdoNzhuY25lLWc?oc=5",
+   "fonte": "MetSul Meteorologia",
+   "quando": 1795991669.0,
+   "categoria": "estado",
+   "fontes": [
+    "MetSul Meteorologia"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "29/11 19:34",
+   "foto": "b6c276db2ad7.jpg",
+   "credito": "Foto: MetSul Meteorologia",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1366x768",
+   "foto_qualidade": "hd",
+   "materia_url": "https://metsul.com/primeira-zcas-da-temporada-trara-muita-chuva-em-varios-estados/"
+  },
+  {
+   "titulo": "Antena 10 FM - Antena 10 FM",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYUZjYVF0dlZfVEs1eEFEUkdWWGRPSW0tYU9GeURIUkJjaUF4TUZnQlVHZ0xsUEZPaTJhbEw5ZkpCNUU3MnViOUlRMENWcXNKSjJnaWVVeGxxRFUzamRMVzZuMXlNVF9ILTV0Sm54Y0FiQUdzVkl6dmRjX21ibm5URFBzRi1QUlBPVEFad2NNNGw3ZlRlSnFiaEI4d054MG4ydTRxUkV1NmVVTGROZUNVOGt2MkRJeFotbENtY2M4eWRuc0d2dk82RzJBSV9aYjFLNjc3cDBVUDdsWnBjX2FQNk1Ub2tuT3p3Tkt6ZVNocw?oc=5",
+   "fonte": "Antena 10 FM",
+   "quando": 1795990644.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Antena 10 FM"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "29/11 19:17",
+   "foto": "00ab232d9a32.jpg",
+   "credito": "Imagem ilustrativa: Ridiculopathy / Wikimedia Commons (CC0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1600"
+  },
+  {
+   "titulo": "Bolão de 35 cotas ganhou 21 vezes na Quina Friday e soma R$ 39,8 milhões - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1YnVKbmZ5MXg2UmFWVG1CZUhBbUprdXZzUzFVcC1JRzI3VXgtUFRha0ZXWWZHSUNEUHhmd3ItYUZWUm1SaDdlZlZZMUVXZXl5RkF2LW1UOXdxaGZPYzFtclRRX0hrRXJMaDBmcXpTRThSQmpSQUlIbjdXQQ?oc=5",
    "fonte": "Tribuna de Jundiaí",
-   "quando": 1795975578.0,
+   "quando": 1795989931.0,
    "categoria": "regiao",
    "fontes": [
     "Tribuna de Jundiaí"
@@ -583,75 +471,107 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "29/11 15:06"
+   "hora": "29/11 19:05",
+   "foto": "a0f27fd75198.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://tribunadejundiai.com.br/loterias/quina-7173-aposta-serrinha-ba/"
   },
   {
-   "titulo": "Após 41 anos de espera, 49 famílias do Loteamento Antenor Azzoni recebem ... - Tribuna de Jundiaí",
-   "link": "https://tribunadejundiai.com.br/cidades/jundiai/49-familias-recebem-matriculas-imoveis-loteamento-antenor-azzoni-jundiai/",
-   "fonte": "tribunadejundiai.com.br",
-   "quando": 1795975432.0,
-   "categoria": "regiao",
+   "titulo": "PP vence na Espanha, e aliança com o Vox pode levar a extrema direita ao governo pela primeira vez desde Franco - G1",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQREFZclJZaDVvbExqRm5yYldJelNGS0g2LWFobjRkUlV2dzB6YmlZV3JYeU9DQzB1UUY3YXFTdk1INFpTNWctcGYxWjY4ZTdwX0ZubXpvNXhZdW5wM0FtSjRKZkd0S2xmbW5XSVJfMlZDcHBnS3YxOXlYdW5aU0pYdFdhb1V6Znh5STVLNFpMeDlTcmRDZlg3eGpiRUx0Mmw0bGNzSnZYSEdkS043Vld1YkRIdGxVRW1menNMV1hDRGFmYUx4dkhRMk9ldjJrVEpTLTVWeENXYXdQZHpiclV6T0ZMYkV4UFNaeWFSd3FHTVJJWVFjTktTaXg0U1hvRUtzYm5OQ0NEcnpkOUdzRmRhREdPdXNwUmRnV25XY9IBqwJBVV95cUxPTXhCZGhaamFvSXBYQ0NZLVQwUFp5Z0NQTnRnR2hLM1RsQ2g5X1NWQjdnRDlhOWtjMkwyU2JaRG14S2Y4YTRIZk43ZTJUajljRVVDZE9nM19HcW1zcko3VnBTcGM1c3VsU2UxZGdMeVY3eTNORmh0VkN0WEhvdlVlZ0o4NTV1bm9jeVAyNkNzTlFIaC1BY2VqNVY3R1g3VlVPWVNiWmFuNjRROUVrdm5vamJSNDRqQkY4c0xQa0p1a0xWRVBoX00tc3c2bVVCNGtIODJLdHhtS21iMVo3M1dVQzZIbW0yUHI5NWpObGU4Y0lRb1ZFWWRlRjg0N0RMbjUybGd3anNjQlVZRFU0Tm9sbm9SZGRzOHhfLW1wTVZYV3lRWFc1Uk1Ta3pFZw?oc=5",
+   "fonte": "G1",
+   "quando": 1795989727.0,
+   "categoria": "estado",
    "fontes": [
-    "tribunadejundiai.com.br"
+    "G1"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "29/11 15:03"
+   "hora": "29/11 19:02",
+   "foto": "788fa2419782.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml"
   },
   {
-   "titulo": "Lula anuncia meta de investimentos acima de 20% do PIB e promete Pé-de-Meia universitário - BNews RN",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQllQTm1ZaXAybFM3aXBmOG8xTm5sMnZIWDJLaGhYdldpTzE1YWRWUDRjOXpNeTl2ZWN2TW5EekItRjBhNFVvSlB1NldHR2JoUG9KRUVzaUt6WlA2bjF3TlBCUmI5OUpoQmhoOU9JNnFmQW1SZGFRTGNkbml3NHgzTkNHc1ZKNldjaHhoYmxoY1ZMSFlTUjI4bFRleFV1SmJIVmZjNU1LT3llbGxNdWxBZ3hwdjZqdTV1M2kzNERIelNZVksxMGpYNXUwQkdTOGxsN2pUM9IB2gFBVV95cUxPUUptWDZOZ21vcUdyRlp6ZXRMTmx4YXJPQ195SWdETTBvazhmN1o1X1U3VWVka01UMmtOcVhVZXlPNE9CMHJBNk10d3JHajJWVC1VOTB5d3RzZEp0ejBJdXhpZlA4ZkNCVG90TXBSdjF5aE9oMmNrb01DNFFLZ050YTdxTklBQmJxbGtMdXFnNTVUT09hYWxaX2tkem5EblVDYnd5SVB5QkRETGk4VWltRjVCSFU3SnVvUS1sSlpVU19JcWlvRW1jQl9PQlE2YTNmN1VOelJ6dTBWQQ?oc=5",
-   "fonte": "BNews RN",
-   "quando": 1795975292.0,
+   "titulo": "Serpro fará 2 data centers de R$ 3 bi para suportar a reforma tributária - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0ZRY0lEQ0dGYTluNmpuYU96U1Q2MnFzb3ZsWWVoV3c1V0xYZ1RjUzdrTldnbDVNcTY1c3NCdHU2MFpmcmxONHdLdzloZFRVTE9TU2g4SElyTHlhM1V3bUt3a1NSUXVMNjZMYmRiVmEtUGVpbThZYTRRNTc3dVZBV0E0ZkpqRmpWUVpsWExGX0dBT3lzQjFOMlZDMEtjX25mbGVrR21qVHExNjlJRjIyMA?oc=5",
+   "fonte": "Poder360",
+   "quando": 1795989685.0,
    "categoria": "brasil",
    "fontes": [
-    "BNews RN"
+    "Poder360"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 15:01"
+   "hora": "29/11 19:01",
+   "foto": "00808226208a.jpg",
+   "credito": "Foto: Poder360",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.poder360.com.br/poder-tech/serpro-fara-2-data-centers-de-r-3-bi-para-suportar-a-reforma-tributaria/"
   },
   {
-   "titulo": "Fachin critica articulação de ministros do STF para influenciar escolha de novo integrante da Corte - GYN Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2Fia0tMM0NtSTRnemp0ZmdoS2plZjJJUUtha3VhZU81VkFMWS1acDFzVk5hLVRCUnd5UlJSVjBTMjQ0dGZ1M1dPTTV2c3kybEhWRWlubVhlYmt2VVdXcGtTSkJick1mSWV4UHd0OE5MdFlrNmZQb0FRZ2NwejdXOWRtdFNnb2F4T2JrUmtBZGdhZkFUUFZjSFdVY1YxZW9ZbHZabERsLTlWbmFrNm5fOXUwbmJtQ1dDMjhCOFNtRlBBc0IybVRHWWNRbHRuMXEzZWl4bFlrbVJFaVdC?oc=5",
-   "fonte": "GYN Noticias",
-   "quando": 1795975200.0,
+   "titulo": "São Paulo jogará a Sul-Americana em 2027 - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck1jamlnQjNxaU5GeHRjYTlIVzBDSU5ZdGdKSk9HRXYzam1XdUpqRTNndWFFS2FUUkUyWEJnYVFqWGZrTkNBeWk0Z3Z5OWFOZExSbFBxZFh6VThTQ2duVTlXMHRwOXk0bVFONU5ySDY1SjdJODE2NVlDRUhNcU00MVBuQjBtV3ZHeWZXa2RqZkU?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1795989620.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "29/11 19:00"
+  },
+  {
+   "titulo": "Lula expõe bastidor com Dilma e diz que não traria Levy para a Fazenda - O Republicano",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUJRSEZOOGNmUjlQcWV2Q1BFN2VIRnBoRGttODRWTWxST2wwblV1QTV2VVluV3IycEpjdE1qQWdENHhHenpuWFdkUEY0LVhzS05JeW5VSHZ2NzRYVzgxX3dKOFpHNURTNjFEaFFybFVwTWtOd0NvQmYtV1l5SFFWX0xJdGtMcFg3RXlyWVlIeDI4NmlLWkNpYXFMZ3M3Z1BhNlp4QXhBbFROamVRSGdxZVdUZFF2MVnSAbwBQVVfeXFMT1k4R0VURUprX3hHV1FOZGZHbFk1M0lsMDU0MjViSWFtOUFqcFF4NWVoRFoxa1lJRUtLc3Zyb0FMX0VJeDhCOXV5ams0TEhJQzU4TmVBRHRldVY0elRsTXd3anVTVUdOVm01dERyVTFMZm9SWlhUc19aUW45ckQ1Qlk1cElOOW5iNWY2Xzh4OHJEeVZxWmt4WDZSRi1zTVo0YkdpdWxZdEczSm1aYTQ2aHJlSDU4dHpoV2tYbWQ?oc=5",
+   "fonte": "O Republicano",
+   "quando": 1795987800.0,
    "categoria": "brasil",
    "fontes": [
-    "GYN Noticias"
+    "O Republicano"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 15:00"
+   "hora": "29/11 18:30"
   },
   {
-   "titulo": "Ataque à ciência: Tarcísio quer confiscar verbas de institutos de pesquisa em São Paulo - Plantão Brasil",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV2J4YmtTVWtDSFBocDdmdHZJMW1FcjF1M1VMczg4VkxCZzdmN2o2THlWSjhGVS1YZV9uUl9aR1JvaEN1S3o4Q1FteXhWTzlxTmNpam0tQ25sM1hwSWVqQVVEMDU3Uno0M0FjRUtRX29RT28yN0JLOENqWmZVNGg2NzBDWEV5LUNUcktGTV9CdTI4OVRseTR3Qkp0TWtaQzdsUERzWUs3YUlJd2N6eEd3VTVXLTY3YkFseWtJSmpoaXBWUmdtQ0J3S0FDekI?oc=5",
-   "fonte": "Plantão Brasil",
-   "quando": 1795975193.0,
+   "titulo": "Trem descarrila dois dias após Tarcísio devolver linha à iniciativa privada - ICL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zNVdUQ2pUdVdkWVl0a1FXWEFVUjhETDRTQmNDMnV2cVZOQUU2S01Qd2N2NWJRQWVDM2J6SjNqQkU1c0RJbm1KSzJTcEVjQlEwZXM5OG14VmxwU0MyLTRoUzQtNE5Ba0VOcHd0THZtR2ZMbzVjRWJBMjVjOA?oc=5",
+   "fonte": "ICL Notícias",
+   "quando": 1795987707.0,
    "categoria": "estado",
    "fontes": [
-    "Plantão Brasil"
+    "ICL Notícias"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 14:59"
+   "hora": "29/11 18:28"
   },
   {
-   "titulo": "Tarcísio quer extinguir 15 fundos de pesquisa em SP, incluindo o do Butantan - Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tZ04xaFN6ZnJ0dUlXV3dVSlpPWFlCMEREcmk0R0pSMTc2R1ljSWh5UzlHS1VHNEJpbFdzLWwzMHlCcVh4RkxNUXBhVi1yQkh4QTk4Y082akJ3Q0hHMEJETlBsOE9DaHcyT19HN2E2cw?oc=5",
+   "titulo": "VÍDEO: Fora do Lula 4, por enquanto, Haddad faz retrospectiva política - Revista Fórum",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pS2paQWVMSF9VY2JuN3JRWmxJcEo5TjdSSk9QR2VSRXdhSlhBal9BcWNNRDFuSWdjS3lEbmtrQTZmQTlEOS1qUEkyUW1HRl85cF9pcndKLUszcXUyaTlWNXQ3YlhIV2xJZU9nMC02empTV0FjMkpEcDVCRnEtdw?oc=5",
    "fonte": "Revista Fórum",
-   "quando": 1795974844.0,
+   "quando": 1795987441.0,
    "categoria": "estado",
    "fontes": [
     "Revista Fórum"
@@ -661,387 +581,77 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 14:54"
+   "hora": "29/11 18:24"
   },
   {
-   "titulo": "Agenda Política: Lula vai à cúpula do Mercosul, e STF analisa Lei da Dosimetria - Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY1hjSHZkdjE4OURQNVFHRWlwa0dZZkxVamh0VEw3OTlhWVU5cm5oSllFS1J0T0dBd1RQcnJRekZLSFBuZXN6YmlaYjQxWndFd2NTdm11bzltdmhpd3gyZFBuY0lNZmNvUWNUeW8xZVpnclo4Q29LSE9fNUFkVVpMczJ0dWxVaDl5WHVtLS1QQjNmWDl3UjZBdU1oRUZqeFhoM2hCSml2aGwtcW5hV25zRVQ5a0QySGJUeHlsMlNaQnNWeHdQX3RiOVd6Y9IB2gFBVV95cUxONmZaX2hsQmNrLWtjamxzdjB6dWZjbVRKRnFMa1hCbE5tSGZWX1c2TXo0UlpNSWh4VlFoR2dGRmlQN3hqOXR1bXowN1QxaXBOcVd5YVZqTFhiVjNWOVVRQWNtdlZJalhqSThqcEJBcEZKVHZIaHA2OTBnems3Vjh5RGZWNFY1RWQwV1c0cnNhelRWNUtjNGxKUkNiOWFSUUtkX29TZXVvRjZVc2ZYWFBKZDJqRlhFQXY5OWpyM3U0cE04MGdTWVFMUHR5WGpHdE9xVDdLQ1Z6VDBldw?oc=5",
-   "fonte": "Valor Econômico",
-   "quando": 1795974635.0,
+   "titulo": "STF marca julgamento de proposta para barrar gastos públicos sem compensação financeira - força do vale",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1pHaEh1emNZMC1xRWpOVjd0cEJJRkk2S2Y5bGF4dWJKMzZjcVEwN2tyUXJHblR0M0daNTZlSWpZRDNsYnRMdFF0RU1zTE9RVkFycnZlRFd4aHhjSzlyRmNuOWVIM1ZSc0ZqX2QtZy03LVJJUThJSVg3NjZaNUlOaDdnangzVTk0cGtBNmdGSjNBaWk5SFh6LVdDNHY?oc=5",
+   "fonte": "força do vale",
+   "quando": 1795987357.0,
    "categoria": "brasil",
    "fontes": [
-    "Valor Econômico"
+    "força do vale"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 14:50"
+   "hora": "29/11 18:22"
   },
   {
-   "titulo": "Fachin rechaça interferência na escolha de novo ministro do STF e defende separação de Poderes - www.plantaobrasil.net",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEpZby1YR3U5NzVJUU9ybkhoUlgwdUlSQmFEc0w3cERxUGxVcTV5R1k2UzdhSDlrU0NkVlhhcW9ZbDBVM3BzWTJ5RTE2a2dwZER2N2VVTWpFQThYQ1BIRldydTVlREQ3WDBoTUJYZjlkS3JCZFFYTzhKZDlIRDF4V182bk1fTTkzTXYyMU5IUWpQcmRrcWppQ1pGNlMtRE5nR1FrNXlYV0R6dGtyUUpRQ3QtYWh5WWs2Zkpqb2ZBbGpydjFmMW9XSUx1d2pVckpIa3lFQzFhZw?oc=5",
-   "fonte": "www.plantaobrasil.net",
-   "quando": 1795974602.0,
-   "categoria": "brasil",
-   "fontes": [
-    "www.plantaobrasil.net"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:50"
-  },
-  {
-   "titulo": "Lula anuncia ampliação de programas estudantis e defende educação como motor da economia - BH 24 Horas",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTdTLThfZGVMR2hkLUQ1YXkzamlaTFZaN3dOdnV2SHlDUnFCNm1SUGJhTnBzT2x0WnNVV0pZS2Y2V09zZml2ZlVzQzVtVDJEQjdmaXRFc0hjN096ZFJMNUdINjZxQVFVOVNXSEdxdXNsN29oREo4dVNPNHJuN0RIYk5fVHNVRXFhV21yV0VvZ0dYcHBCMHRkNloxRHFjUWtDNGpvT0gwU2g1YWFEa2JBTG1aVXdZS2tZYnJjNVg5dFI?oc=5",
-   "fonte": "BH 24 Horas",
-   "quando": 1795974449.0,
-   "categoria": "brasil",
-   "fontes": [
-    "BH 24 Horas"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:47"
-  },
-  {
-   "titulo": "Governo define agenda para votar Orçamento de 2027 e medidas tributárias antes do recesso - BH 24 Horas",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakZYeUJSZUZlN2FpeVFBdF84aXJsUXNLTmNVU1BfTklEZllpZTFETlFMNWJjdjZVdDBXc25HaUotREg2aXRzdncyTzc2VjlvZmhEd2RTNlNuS0ZhdFpYd3ctVnhybEttLUwxMm50UVZ6dHBCNnR3QThhajhMU0h0YldlcWRlN2RzbkJyUl84S1hEbGVJTDJOYnBzOG1wdngzSWdyNnlnZFNGQjVRTVhHSG8xSkJGS293Z3lLUlR6bDVCZw?oc=5",
-   "fonte": "BH 24 Horas",
-   "quando": 1795974442.0,
-   "categoria": "brasil",
-   "fontes": [
-    "BH 24 Horas"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:47"
-  },
-  {
-   "titulo": "Criança de 5 anos desaparece após ser arrastada por enxurrada em Guararapes - CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYnd5R2xpZUdRVWxIak15WTNmZjZDYkhqVV9HcTE0NDAzVDJucUNSWnFuYndmeXhZRnV1QkR3cUdoaTVpby1GRGVWb0I1RU1LczZvSlRtblBVd1YtNUMteGxhdmZraldqQXo3ZXVPU2JYdnFDZmowOEswZXBXWlNmQWVRblA5MWNuNmNNMmsxQlF0WVVfQVBrbWNTVHExN0pueU9RdHZ6T1dNc0I5eHdWNzlhU19PRnRGSVI4Ujc0Q3NGY28?oc=5",
-   "fonte": "CNN Brasil",
-   "quando": 1795974167.0,
-   "categoria": "regiao",
-   "fontes": [
-    "CNN Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "29/11 14:42"
-  },
-  {
-   "titulo": "Fachin diz que não cabe ao presidente do STF sugerir nomes para a Corte e cobra respeito à separação dos Poderes - Blog do BG",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOTRqc1puSlZGRV92TGI0UzJ6ZkxRbWJsaG5xRldOSEMxSE1ZQUE3eURFOV9aNWlhRTZ1dl9HOGhTYWZpWXppek13bjVEQzk0OFNsMzhjMXdnVlFROHJwaUt6cnRTYjJtVlZITVlZNzJ6SnBpY1VUdXBYVXhrYjRGTFM1aW1fd3owLWZWLTRvU0ZMWUZ2WUx0bjNoeEpqY1hib29GXzhTQ1VXejkyNzRwQV9kY1dEQ083WGNrMGN3d2k3VElJNTlGN0xzaV9uUW9GSi0zOGQ0akQ?oc=5",
-   "fonte": "Blog do BG",
-   "quando": 1795973911.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Blog do BG"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:38"
-  },
-  {
-   "titulo": "JJ: Festa das Orquídeas segue neste domingo com programação diversa - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmcyMXJDZnFybXJXaDhzYjJHRFlub3F1RGRZQ0N1aTR4MlZDZkRXS2pyRzkxVmM1Q1JFeVN3R25ISE5uR19xUGNXMjJCeUJfek00NERSdFQyUWg3LXEtVDBKemxiY1MyemRMaExUZGRQYWF6d01GYkRrbm0zaldyZjJZQ0RCZzRMNTBQeDFSbHh4N2daZGxuOXRLRldyTEFJU05lLWJFZnlkREVvMnk3cFVMcUpqQ2VNVVR5X1FURlMxMDA?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1795973675.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "29/11 14:34"
-  },
-  {
-   "titulo": "Moradores da Vila das Conquistas 2 denunciam o abandono do bairro pelo poder público e ...",
-   "link": "https://www.facebook.com/100064782334370/posts/moradores-da-vila-das-conquistas-2-denunciam-o-abandono-do-bairro-pelo-poder-p%C3%BAb/1625268759642520/",
-   "fonte": "facebook.com",
-   "quando": 1795973577.0,
-   "categoria": "regiao",
-   "fontes": [
-    "facebook.com"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "29/11 14:32"
-  },
-  {
-   "titulo": "STF pode esvaziar imunidade parlamentar ao tornar Van Hattem réu, alertam especialistas - Revista Oeste",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlRMc0V2VVFRM19LLTdDS0l3Z3pfbzBEWWdZdEpEQlY3Z09BcWNuUVlUbjB2eDUyYmMzOWFxWEJOMHVtRndyQl92UkMxc0Q2U0ZHazBpZXBwd05tQkV5UG5kQnhnSnljUGpDYmRkazFMUXRCU1dsZVFmYWNUSmJyREg0YS1MdUZsVVJGSkhwcnpEYzh4TmpMLURKYUppeDllcElBejlMbm9WdU9XRlF4Si1zY2xwcDFlU3Z1OEtR?oc=5",
-   "fonte": "Revista Oeste",
-   "quando": 1795973400.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Revista Oeste"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:30"
-  },
-  {
-   "titulo": "Fachin diz que não cabe a ele indicar nomes a Lula para vaga aberta no STF - Correio Braziliense",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWHhtYUVzT3NNcHpxM3lfMDVJbjJON0VuYV93TUdXNktGc0ZiQWZ2bDVtMDZmb0tNdk1GbS1HbjB6TS1HbkNqQzh0MEZZSUdubnliQkY4VlV6aWZpbTRWR3JqTEJsdHg0enNWMlg0RjE0dWg0Sms3UVYzVlhLbkgwNEU4V0FTVGRlTS1pNDM3dE1WMXUwOFdRcnBtU2pFdTl2VlFmT1laNXRxYTZnNkRBUklTS01HU0tzRG9xZjZsVEJHa2g5VUx5aEpLdm5Ua2RMNlZqNUhGYkF4d9IB3wFBVV95cUxOS2JYNEcwM05NVWRWLWMzeEI2aUUwSTlmRmVvNnlULXhPVFBYUXc1WVphdUJOenl1Y0t1UkVxRGZ3TTNqNm13cVlWRWtBSm54dmliaWxFLU5YU3dIQzg3WXNCcHFDSEtTU2NFZElGdlQ2QWJpaFZ2d3dqNURCLW5XMUtpX19ncGJsNlN5Qi1Rc3FGR2lYQThMclBvQnEyV1dfOS1VX3R5Y0FTRWxHOTdqVWxEMFJwLU5nNkhzSUdNclo0RG5sSUVuOVhqUXNaVW5tV0pLRjh0WE00Rk9TbTBR?oc=5",
-   "fonte": "Correio Braziliense",
-   "quando": 1795973040.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Correio Braziliense"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:24"
-  },
-  {
-   "titulo": "Câmara de Campinas aprova em 1ª análise reforma da previdência e impostos - Band",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzYwc2lSb1ZNNnAxYzg5LVdoUDFuRXYxbGZGT2tHRGxUaWdjWkFGd3dPVHZybmRydDBUT2FYaUpwNjVyeFJVNTYzbTAwZkJKd1NUWUNfZHVNZV9IbzRISlVBd3lhdk55OW5kYndmZHozcjRad183S2dMbU5GUVc5cFR3eGNlVUFxdm9jTEUtYnBRT0k3d3FqcGZyQjctQWNiek1mWWh4RXFxaFNJN1E?oc=5",
-   "fonte": "Band",
-   "quando": 1795972836.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Band"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 14:20"
-  },
-  {
-   "titulo": "Fenômeno pode trazer muita chuva para o estado de SP nos próximos dias; veja regiões - ACidade ON",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQREE2SHlRYUYxS1M2NUx6aERFa3cwZnRHbm93M1hxaERHTndHaHA4UG5kOFJfVTNJanRaZk9MUlh6bDQ5YllpRDBJRERrRkJFZDg5NEppN2JtT0REUVk5ZHdqRlhPOWIzM0hBR25aMWxKbDZ0RzR6a2d0c1BWejhWbVRTZ0RzX3RXTGxWV0h4U3JKMElVZl85Ny1Qdk9ZWGFuRmpNZ0pSekR4aTBEbXhQd25CVkxVVmtJMkZkc3FQLXdmdVdhY3FjQTlRQVFUVzA?oc=5",
-   "fonte": "ACidade ON",
-   "quando": 1795972399.0,
+   "titulo": "Pancadas de chuva e trovoadas atingem o Sudeste segunda-feira (30) - Brasil 61",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVl94MFBFU01KNDVIb1pPZ2pSQ2hGSVBKUEZtNDMtRFgtWEF4X0hMcDdOMFlVTTR4WjZjUlNFQkZzNjJvQzViR0NPOXBZaGlxeUo5M0R2VllPa24tRmZvRWNfdVptOV9adndXY0lGTEZmelc1d3RpeWNTUE5vM0g0eXlocHRvdmNuNkFaTXBwM2RnTWhVNjNMZTM3b1N5bW9TSHlkWNIBpAFBVV95cUxPVl94MFBFU01KNDVIb1pPZ2pSQ2hGSVBKUEZtNDMtRFgtWEF4X0hMcDdOMFlVTTR4WjZjUlNFQkZzNjJvQzViR0NPOXBZaGlxeUo5M0R2VllPa24tRmZvRWNfdVptOV9adndXY0lGTEZmelc1d3RpeWNTUE5vM0g0eXlocHRvdmNuNkFaTXBwM2RnTWhVNjNMZTM3b1N5bW9TSHlkWA?oc=5",
+   "fonte": "Brasil 61",
+   "quando": 1795987200.0,
    "categoria": "estado",
    "fontes": [
-    "ACidade ON"
+    "Brasil 61"
    ],
    "urgente": false,
    "assuntos": [
     "clima"
    ],
    "pontos": 5,
-   "hora": "29/11 14:13"
+   "hora": "29/11 18:20"
   },
   {
-   "titulo": "STF vota restrição a pautas-bombas em dezembro e ajuda a frear gasto público - Prensa Mercosur",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMXliaEtoV0tvSm9BX2RjUmRmZExaX3Rlb05ZZUltZEJLU3BTMHdicl8tTXFtQlY5TzM2ZlBRTEhXREVkeG9ldmluT1BLLUpic3Rwclg5ZjdkN1JzMXBObktVVVI4V0I2elJteTZkRHFSQ2M5a0dyWkpqQ3JWZzNMZ1VuWEpxQ1ExTTRULXk0MjlvcFZnMktZb3c4RjFtUnpaaU1uWVcxOUNGYVNEWjgtYnJjMkphdw?oc=5",
-   "fonte": "Prensa Mercosur",
-   "quando": 1795970673.0,
+   "titulo": "Lei da Dosimetria: decisão do STF pode beneficiar 455 réus do 8 de janeiro - Paraíba Já",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mNzdFSWZLWWVvVDYzYjlsQTlOcXFqREM2empxQ3FWdHBENGNhakJHMVpuN1EyZnNKdXRTMXpNNVh3MDRlbWNWclRpWXF4dWwwbnVQVGgweWVTS1puYXY4OGhB?oc=5",
+   "fonte": "Paraíba Já",
+   "quando": 1795987070.0,
    "categoria": "brasil",
    "fontes": [
-    "Prensa Mercosur"
+    "Paraíba Já"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 13:44"
+   "hora": "29/11 18:17"
   },
   {
-   "titulo": "Previsão do tempo em Santo André: 98% de chance de chuva e 23.1°C - www.bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRHJmV3RIZUpKRlppVVZkdUNqRjRmQkZzc0Z0eExSR3dVTWpCQTVYU3hzNDNGS0tRa3pMQUJ2VzJ4YXVfSFc5RGlNOWM4d2tPcW1yY1lOaDJmN012OUNwZlFaLUhkb1BabTZ4Z2JKQmJxTnlfQ0ZxMkRCRTNRSEQ5TnRZVFFMODlkeFJ1NkUxb1FsYXN1bW51eUN5a1RJcDEzQ2dHNVBKRFlRLXlmRkV0MnlkZDRBUQ?oc=5",
-   "fonte": "www.bra1.com.br",
-   "quando": 1795970656.0,
+   "titulo": "Lula tem cinco nomes definidos para comandar ministérios; veja quem são - Portal Piauí Hoje",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGNiYlJjdkg0eThGTnlWemFxZVJuQTZkdDVadEM5cjRoNXdtMk5GTllVcmlndWw1eFpIV2QwWEZZSllaOC01dGFjYjV3Yy1VcHJlN21jVm9ldzZaRDlZTHRQVE40eXNCTkQtMzhIQjhPcHh0eDdkRkpuN3BYanUteDg0bFdhSkRhOC1CNVZIU2FodXczbkxJa2JYaFEyUGZkNmFJelM1Q085eXJNR1kzZXlaRHVobnh2WGNaQ3VhMNIBxAFBVV95cUxNWUZVSXVvZUJ1OUF4MjQ3Wjk3NFltN2FvQjhPMDd1dm55VTBfOFVVcHlpZlp2cEw3dExBOGhsdEs1RmstTk80VDZxVW85UDUzZHVJTXBpUGp3cGVnNG1pNl9oSDdlNzRXRHlSOXl0NFR0VUNaUU5EbUxjal9BdVpsUE81dXZCdkcxYkljcjZNS2oteGNHdHNGcnNoRExkMUpHb1NGWWNnZG9YcllyWmt5RmFnbEJxRzc0TC1SUm1Yd0UzczZr?oc=5",
+   "fonte": "Portal Piauí Hoje",
+   "quando": 1795986360.0,
    "categoria": "estado",
    "fontes": [
-    "www.bra1.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "29/11 13:44"
-  },
-  {
-   "titulo": "PT veta anistia a Bolsonaro às vésperas de encontro de Lula com Valdemar - O Tempo",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkw3ZW4zS1ZaOVBLYnFxcV9vb0VNdTlnRW9pSV9RQjVJQU9WSGNDNlVaVVFGenRDOTlmOHUtY2NJelRIUHo5bDlFajd4VTM4S3NLNks3ckktZ0RaUnc1a0xoNEtycFJMT1ZnSGZEVUN1OGZ3NnZYWUxEZXZ1ZDFHS28xaEk0WDM2VlpKVE4zZkw3X3R2VHRKcDhmdHhtaUJBeGhWVnIzdC1hQVNheEsxY0tGUXpWcFF0NzJKdHVMQl95dFRD?oc=5",
-   "fonte": "O Tempo",
-   "quando": 1795970396.0,
-   "categoria": "brasil",
-   "fontes": [
-    "O Tempo"
+    "Portal Piauí Hoje"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "29/11 13:39"
+   "hora": "29/11 18:06"
   },
   {
-   "titulo": "Fachin diz que considera inadequado indicar nomes para STF a Lula e que Senado deve analisar escolhas - O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVkpxTzBxUmxua3VPQm5HUjRrT1dMVW9MbVk4eGpHY0tRUDItWXk5NzhTZUZPRlROdnhsU1pIRzJ1bkxHZ1lYSlRDRVNlbVpTaGd6QXhUcnRZNXRkX2VuS3lIb2xmam1Ja1hHODdBT08zdlIwWVZrYmRLOEhuSjZKaTkyQnFzUWxJWXlzQWNKcF9heTdldkVxdEhlT2ZhbHZwT0NranZybHV4b3NSdEVZaFoxQkJ2cmhoMllIVTlVcVdWTW1ySFZabnFLRTBOejNQUmo1cXRKb1lPYTlQRHNIN0g3WjN2NzlqbWJtWUpzTno1UdIBgAJBVV95cUxPYkwzaXV1WjFxTnM4aUpONjh5RmttWlp4ZGNmSU5YU3FjbzkwRElOcDZGREE3UTB2RUYwMURwNnZJZGFIMHU1UUw4TGNHbHdtemJRd19mZlhlS1lIOWprR3MzeTl1Nl9XOHFOR3d4cFpYVVpZdFRISDNLcW5ScHAxV0VWWlNCczhXUjZJZ0hlM2ZyeENfZDFSZGdWcHo1ZUlCdEpTNjFHZ3JoVlBOZ2l1Q3BBSlhsZVRvR3o5NnVnOVh4RzJYYTM5NDhLZlpnTVhlcjJqV0FfWkMtSTNLSGNEcmtGX0lGbF9rbEJrYkdLZDBURkF5UFpXMl83dXlCY1RS?oc=5",
-   "fonte": "O GLOBO",
-   "quando": 1795970342.0,
-   "categoria": "brasil",
-   "fontes": [
-    "O GLOBO"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 13:39"
-  },
-  {
-   "titulo": "Valdemar anuncia reunião com Lula, mas Edinho rejeita anistia aos envolvidos no 8 de janeiro - Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmgyWFZ5a2V0WkVERTNnR25qSXI5UllySW1qOUdBODQwSU5RUm1nUFdSM2RVSVVxM21LVzZfLUZtX0tNTWctVC1ucDJrSzd3cFhMVDdNa0I0cnI3aVJSTkY5U2EzV0F5dFlvdWFzMWtkRktrNGRoUnVfSkdlX0dwckt3aFhDZWhqWFJiMmdtMUdTSEFRSHM3WXlxR1ZPcTFVdF9hV1JXS3U0eXVrd2c0VWdtX1Z3MzgwMy04anRtZlk5Skc2X3E0clM1TDkyc09JdnlXaDFIMkZMY2xjU3Iwd0t30gHwAUFVX3lxTFBzWU1MUVNzNXI1NEJGLURzQ1dLQjJZcXdEZzBGM2o2ZHdKdlo3UU56cG5kM0FLeWp1aDAtWkxzdUR3Y2hWcWpBazNyQkJldUoyOEN3Vk9BQlVzeks1VG1zdUJ1SGl2dE02UUdxUHpfa0NrQ0VOOUZPTUU0SFk4Tm9OZGx4T0FfNmhWbDA2SXIyY0lWbFkzQUdpeXJsU3RlMTBNY2w2cFhNdWVxRkFOOF9NSkFMeThtUTROMVlKbk9mcElMNTRrNi1DZ3BuU2dLYkE3b1A5bFNJYzBLSTlIejRyZGhqcy12eVh5ekZjZFBoOQ?oc=5",
-   "fonte": "Valor Econômico",
-   "quando": 1795969292.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Valor Econômico"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 13:21"
-  },
-  {
-   "titulo": "Uma discussão quase acabou em morte na noite da última sexta-feira (27) em um bar, no bairro São Luís, em Canoas. Segundo a Brigada Militar, uma mulher esfaqueou uma colega após um desentendimento que aconteceu enquanto elas estavam bebend - Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51N2lsb0lTVjZoSEF0bmticEpTSWFkRmtReG0wdHZkQzUzYjFnaVlwVjF0THljN001Z0loNm04bzJDT2I4WmdZblNKcVUtSnZMWEE?oc=5",
-   "fonte": "Instagram",
-   "quando": 1795968609.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Instagram"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "29/11 13:10"
-  },
-  {
-   "titulo": "Previsão do tempo em Guarulhos: 88% de chance de chuva e 25°C - www.bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDV2NlM4RDZYbENSMG5jLURaeDhHNW1WSnRuYTcyQ3RYVjRBcDdVUktTZVM4NUpTYkNMUTVld0FWLVd3Q2V4eEtJTGJVWWFoblJlZkNOaUtSVW1udHlqOEk3QnhvNUpVVGdwU2NBUkFGLWp3VTdFb21scVYxUndfMHM0OHM4eDVMNzk4OWUzanhVaEpWN1BrbGJZUURnckdEX1NZ?oc=5",
-   "fonte": "www.bra1.com.br",
-   "quando": 1795968360.0,
-   "categoria": "estado",
-   "fontes": [
-    "www.bra1.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "29/11 13:06"
-  },
-  {
-   "titulo": "Pra começar a semana: Semana tem PIB, cúpula do Mercosul, penas do 8/1 no STF e decisões em campo - UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZzVyNFVfeFZ5NXhXdVJhaXhWZG1sVm1MZDQxS3U3enkzVjJqaTNOMFBzWWxpRzVhN0xJNXJvMjZ2TnBjN0RnTmpLQ3FHaEZXYmx5Z1ZZaXFDYjd6MWpITWRPODZHMjlPREVveG5KQlBjSGZ4bGpqTlpYa2JDR3NwUjhELW9OMEZrM0RJMDc3VzhrbTg2SF80cGx6Y0tZT3ltRHlYU0FYcjNreF9GaGpUS1NCT21mVDNFSGtqazlUT1Z0RE9TQWZmc3VtT3BHYzhqS2s3R0tmOXgwdTRBVWp3dFE3YWhvTkxoY19DMA?oc=5",
-   "fonte": "UOL Notícias",
-   "quando": 1795968083.0,
-   "categoria": "brasil",
-   "fontes": [
-    "UOL Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 13:01"
-  },
-  {
-   "titulo": "Aos 82 anos, diretor comanda fazenda laticínios com 1.900 hectares com criação de gado e vinhedo - CARAS Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWdSdlFmb3A3eEFsWnV0di1zTHg2SDhCRXhDVm13dUNhdXVyR255N3RTNkxGUUtzYk1NdU92cklZRnRsbkdSaUE3aXhYNWxEazdwcmxlV0VoQzB3NmxjWkJhcU1HSGpqOWZuakVrdDlUY3FYNU5vVjQ4UkY3ZGlPNGpGN0hPQVhhLS1NVzU0b0Rhczk1Vm1jMXpnSlhTYWdSd1V3?oc=5",
-   "fonte": "CARAS Brasil",
-   "quando": 1795968074.0,
-   "categoria": "regiao",
-   "fontes": [
-    "CARAS Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "29/11 13:01"
-  },
-  {
-   "titulo": "Lula quer elevar investimento a mais de 20% do PIB e ampliar indústria - www.correiodamanha.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGNsRjVlSkVwdWhIbktiX0luLTdvbWZRNTZRYnBnWmZnV1BoVjZrVkFxSlBrVzhrQWVOYTlJZWRoeGJ5M19FRERzVWNBRHkzQnhUZGh0S3pUalg4OVpScldHXzlNOGxRbmxGMmY0TjZoZGZPd3RWY2ZkMFY0X3RUOVFUeENOWGF0cWxtNFFyT1IzSFBxNHZWTWR1eW5xWlhNeFhqc2Zid2xFNWxReXU4XzJjSlpyZk5DcXhDbkhUaVJ4bWlMZWEwS0VIZHN5Y1lwNUE?oc=5",
-   "fonte": "www.correiodamanha.com.br",
-   "quando": 1795967340.0,
-   "categoria": "brasil",
-   "fontes": [
-    "www.correiodamanha.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 12:49"
-  },
-  {
-   "titulo": "Alerta do Inmet prevê chuva de até 100 mm em 24 horas em 11 estados - Grupo Rio Claro, São Paulo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzlhSVhjOE1qQVFmS1JxcnZCMlI0NmEtbjZQZ1NIb2FwQkxyazkwbDdVcmxINkxqYVdQWlpvSWd5bkRzLTVmSUVwUndBQTBSZXZUcENWbTJZbDk4S2I2YkRsaktMMTd4cXMxbWZIUzIwV0dWUElZTmtmWGhQaGp6Q2NjaFg1Tm81LUxnVVZaZHJCLTh0eGFmakxMRkotd21vSnRMel9jcUVCMjVBd2c?oc=5",
-   "fonte": "Grupo Rio Claro, São Paulo",
-   "quando": 1795966682.0,
-   "categoria": "estado",
-   "fontes": [
-    "Grupo Rio Claro, São Paulo"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "29/11 12:38"
-  },
-  {
-   "titulo": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados - Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaDdoQ212Y2tINVBvU0NzdUhnVm9JR19uaVpVbjNSQ0p3dGppelpBMXZXMjFvanhtQUdLZWU5YUNEbzVaNnZTV0I1clNiWEdGTURwNDNod0pYS3NMYm12OWZSa0RyS2tzNGJYbEFXY0d6X1BuYXhoendVbFE3Z0Z1UC1HNXVEVndoN1Mwc2RCMW5ieFpMc1JTSlpvQWpiaEJwVXB1UlRibkR0bzgzckcwNldZM25oMjE5NUJDTzdEczFhYkRfVE9Z?oc=5",
-   "fonte": "Agência Brasil",
-   "quando": 1795964820.0,
-   "categoria": "estado",
-   "fontes": [
-    "Agência Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "29/11 12:07"
-  },
-  {
-   "titulo": "Esposa chega do trabalho e encontra marido em churrasco com amigos; discussão termina em agressão e prisão - poptvweb.com.br",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaFVYTFlpc3JwV1R4N3lEcEd3Z1VJbEVEbUgtaVdZa1M5NHpOQTFjX3RnQ21SWWhadHFSYjM1WEdkVUJpN0I0YU40RGhlQnQxT1VUaDZfclBON1IzeWdfX2VJYnJxY3VPVWJuN29TTnp3dzlDTWZDLTZ3RW4xdDR2TXJmaHRTRUd1ZGJxbU0xVWZmYlVoWnltakJKTHNxUHJ4UWgwOENILV8yTWRZRkhJdW5YTndwZFlhN3V3QXhEc3B5MTZKUF9pbnExTVAxN0k?oc=5",
+   "titulo": "Motociclista detém tarado que importunava adolescente em Jundiaí - poptvweb.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd25HLTUxVzlUUERaeG9xLVpkWkRGZDZFa1VIOTV6NWdUS1BiNnRMalVuRFI2VkV6NWh1LWNNQWlDeGxaTUZRdVZwQnhCMVVyeTVDMml3QUpHMmNkcVNBNVgwekRCYjFvWFlEZGNfdmxpN0lWVmtUdlpEeGRrNVk3S2ZDODhVa2hWNGhQVk0wbGROamM?oc=5",
    "fonte": "poptvweb.com.br",
-   "quando": 1795963085.0,
+   "quando": 1795986177.0,
    "categoria": "regiao",
    "fontes": [
     "poptvweb.com.br"
@@ -1049,73 +659,77 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "29/11 11:38"
+   "hora": "29/11 18:02"
   },
   {
-   "titulo": "Governo prevê gastar R$ 3 bilhões em data centers para reforma tributária - Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2NuajFYZ0dxLTU0Tl9hMzdLQlBGOHRJV0UwdTlsSFhEYW5KYU44aWZ3RWdHeUFoSDk4ZDJiRzlOVjd6aXZfOF9nWDViVXhsX3M2SEp5WnlSUlFWUTZJWl9lbzNvc3pFTzVTNXJKd3BOaTR4ckFQYnVKc3JmbWl1V3piNnhQOWszUE5pM0NreGJrNFV6Y182c2JMd2M2cWZTNTVJV2txSQ?oc=5",
-   "fonte": "Gazeta do Povo",
-   "quando": 1795962780.0,
+   "titulo": "Clima para amanhã em São Paulo (30/11): veja previsão de chuva - GCMais",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXVZTDBoTU1wMVJkUmJWSUtYeHJSamtaVEdBUVRaMS1xOWRhX1QxY2hSVnBvRGt4MS1nSzdtQmpOSXg2OXEzTmV5NGtMUHR3MWUyS0E4TVdPLXRudV95WUhuT21XWEZySTlVWWlTVVYxNVNJV0FKanRVT0J6b014N0VMQ0VSaURCYmR3dmZ3T0VNUjJPN2poRWpnNVJZMmo2NlhF?oc=5",
+   "fonte": "GCMais",
+   "quando": 1795986000.0,
    "categoria": "estado",
    "fontes": [
-    "Gazeta do Povo"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "29/11 11:33"
-  },
-  {
-   "titulo": "Previsão do tempo em Guarulhos: 92% de chuva e máxima de 25°C - www.bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXVoSGlHVGY0UnkxRzNMMXVxUC1hQWpPSndVelNPYlpua1c3eHFMQkJieWF6aDJJZlpfWkJ2cE1rVFNwUkZHdGdNYmsyYXJCSnFycS1MVmQxQ0RXbzU0NnZWcTM0TjJuajdfRzVRSVBUU2FIRWljZEowNVdlNjI5MVVVd3lZMF9Fa2RxanUwQTJaWnlhVTBORVhCMzhUWDV3Yl9v?oc=5",
-   "fonte": "www.bra1.com.br",
-   "quando": 1795961100.0,
-   "categoria": "estado",
-   "fontes": [
-    "www.bra1.com.br"
+    "GCMais"
    ],
    "urgente": false,
    "assuntos": [
     "clima"
    ],
    "pontos": 5,
-   "hora": "29/11 11:05"
+   "hora": "29/11 18:00"
   },
   {
-   "titulo": "ATENÇÃO DOG ENCONTRADO NO INTERNACIONAL - Facebook",
-   "link": "https://www.facebook.com/100064782334370/posts/aten%C3%A7%C3%A3o-dog-encontrado-no-internacional/1625012719668124/",
-   "fonte": "facebook.com",
-   "quando": 1795960640.0,
-   "categoria": "regiao",
+   "titulo": "Lula reforça criação de Pé-de-Meia Universitário na corrida pela educação - Vermelho",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWxRUndoOXZLVmZwbWxGa1JEVjhQVWxIMDZpMld4a3N6MWQ4Z0UwVFJwTW9yZnZ3Qmw5UWFPaWNIMl9EZXlyZlBndEhnaEE1S3dGMnNrOE9pTGlMTF9BUG4wZnIxSFRXQnBIbWhHQTF0OVdQUVFUc3IteE9udEl2T09MdWFDaWRpc1F6YXRKMlBVNU5VWEM2cWJLUVpOcUg0b2lMVDZOSlM1c2p4dEE?oc=5",
+   "fonte": "Vermelho",
+   "quando": 1795985340.0,
+   "categoria": "brasil",
    "fontes": [
-    "facebook.com"
+    "Vermelho"
    ],
    "urgente": false,
-   "assuntos": [],
+   "assuntos": [
+    "politica"
+   ],
    "pontos": 5,
-   "hora": "29/11 10:57"
+   "hora": "29/11 17:49"
   },
   {
-   "titulo": "Criança desaparece após ser arrastada por enxurrada no interior de SP - Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3YxSWtRQUpWT0JZTmlUM3RaZWZtVk13dmdkUlY4OXpqLU54bWtDUmNqT0otWldqckpPOV81Tm8zd3lOUEhPX0pFMUdZY19KdzVNaFBpMHp4VWZXeHJtS2xKalJQZVZjcVRGZk5qWkk1M3ZYSlNKU3pfYzJ4T2xseUVYd1RDMjRJdDQyMmxGMVZoV29MUXdQNV9zYmxqdWtlSlZuRjhUUm1LQQ?oc=5",
-   "fonte": "Metrópoles",
-   "quando": 1795959660.0,
-   "categoria": "regiao",
+   "titulo": "Fora do Lula 4, Haddad publica vídeo com \"retrospectiva\" de trajetória - CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHhMR00wc254TS1qem1xdWlUZE9HYzBzekxxZmEzak1VU2ZYNFY4Q2UwcHBSazltYVZTV3hJb1RaRXI4MTYzQkZvOExrZmp0anktajg4S0thYUNDTHVKNnJPZzB6cnZlOXYteHVsNklTd01XY0ZfeVZuY2Vmb2VpcnhVMFk5Yml1ci1sakNUUEhSdGlWRVB6amt4OVpRY3FMNk5GQVctTWdrZw?oc=5",
+   "fonte": "CNN Brasil",
+   "quando": 1795985144.0,
+   "categoria": "estado",
    "fontes": [
-    "Metrópoles"
+    "CNN Brasil"
    ],
    "urgente": false,
-   "assuntos": [],
+   "assuntos": [
+    "politica"
+   ],
    "pontos": 5,
-   "hora": "29/11 10:41"
+   "hora": "29/11 17:45"
   },
   {
-   "titulo": "Corinthians pode garantir permanência neste domingo; entenda - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkFIRXlLVXA2X2V6c1doQXk1WDBQNElaWk56X2gxdmFNOURaaDc3WTlhOVZ1YjN4aHcybzFGVURwLVpvblpnUnJqZXM5S0E4dHBuVzlJb0ZRMnNPN0o0bEFUOE5EaEM4RTRuUjE4MWZzZDBKYVR3ZXJKY1dmYjBaSlRMM043SEVjMnpQeDV2WmhkVlZXLTdINUxUVDNON2lPNWxNZGI2b3pHQQ?oc=5",
+   "titulo": "Fachin rejeita interferência na escolha de Lula para STF - BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU2I0eWZsNWhsZ3V4TkhESzlPWGtqdHhfRndPWlllbFBoVkpEbC1veVViaGIteHY3Y2o3SWRxNXVzdDVnUXpXX2xSaGxseVBxU1NlYlAxTTVPX2s4VEkzQy1Rbm1QOVJyUGU5X3JiYVFlVUlrVE5haFJSNkdoQmVmQ1ZFYmZFUm9sbVE?oc=5",
+   "fonte": "BNT - Boca no Trombone",
+   "quando": 1795984500.0,
+   "categoria": "brasil",
+   "fontes": [
+    "BNT - Boca no Trombone"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 17:35"
+  },
+  {
+   "titulo": "Corinthians está definido para enfrentar o Grêmio - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVk4SXZYMlRSc3RXMEFXSFhRRkx1WFJZclNJeTRRRWJXMHJ0WUlvbVBFMmVlN2hLcUpuaXZlX1BubVVYWjMxYzBtNTJacVoxU0h1OWVhZHBWUHpMcGRaT3NaY1pZcXI5blFKMEZkQ2tkTEtmNmY3Qk9hcF9PdmNKT0hHNFlpY0tmNHd3TW9rNXpwZV9FM3o2WTdjb0c?oc=5",
    "fonte": "Tribuna de Jundiaí",
-   "quando": 1795959377.0,
+   "quando": 1795984469.0,
    "categoria": "regiao",
    "fontes": [
     "Tribuna de Jundiaí"
@@ -1123,27 +737,139 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "29/11 10:36"
+   "hora": "29/11 17:34"
   },
   {
-   "titulo": "Eleuses Paiva deixa o comando da Saúde de São Paulo - Diário da Região",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUhoTllYRnExSnVHMzJ5d292Zk1LcDUxQ0JTd2ptTjBMT09ZTGxfVGJFMng1NVNuVkR3TXNDNkt0RGFqSUlwLXZaMnBQMzZPNXFXVWRBY1o4NnM1RUdSZTVkbjFMVlRvaDZUaDdrZTQtNW1qUjlDeFRkaW1iMlNmWE9IX01sQzlxc2ZWZVNlcjB3c2xFcTVNbTFUems1ellkM1JYQ0xlUTN1VkxJ?oc=5",
-   "fonte": "Diário da Região",
-   "quando": 1795976876.0,
+   "titulo": "Lula completa caminhada de 3 km em evento do MEC e promete ampliar o Pé-de-Meia - Portal Salvador FM",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUnEzX3AzbWxYVzFuWW5sTlU4S2tGalRtZDNhcGZCWDg1R25hS252T0Z3amtORjNzZF9YYWpCOXN6eG1Ba0txRW9Gd2hpZUJjVGlNa3d6dUhnRTN5R3FBbWEtdWlFMmh1UG9NbjduTnRoRmhrbDFCaGx3RzQwZGdwU0FBeUtwMHVDSGJQb0V2T3B5TXk5a0JXOHZMVjhib0NSY0NxLWpLb2I0OWtxRHRSRmVnWVc5bFV2MTRIMmxhUmpTMjdz?oc=5",
+   "fonte": "Portal Salvador FM",
+   "quando": 1795984366.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Portal Salvador FM"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 17:32"
+  },
+  {
+   "titulo": "Medo de recessão e risco de crise bancária alarmaram Lula e levaram Trabuco à Fazenda - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnZWZWNjQktELU9zd0pmQ192M1BXNTBQUFdheWZfXzVnZTVhVUh4NXdxODY2WFF1amM3NDNISHlvTDZIR3FBaURBMkhZdUhLdTlLVU0zVkNkd2trOFE1aHYwOERsdlpld0tuSU1aRTRMU1dQRHZUcjF6NzBVc2pNVVd4ZUFHeXdIQnhKX05tc1ZHZTllbXFHQ2NJeFBMYmtmd0c4Q1pwQVVIR3VzX0Z2QUR3V0hnS1BzdndmM2dNdmNjNE5aV3czai1nZWo5Y3V6VFHSAdcBQVVfeXFMUGFIaTFrdUcyVmJNY0d6bGhYNEkxNS1UNUE2Q0RRcm5XelJKckZIa1p5TWRuZ20ydXVleGQySWo1UEdxM21qQkU3eTcxUkxRWDlSeVpZZnhHNDRIbnNNVUdxbFVPUmdRS1oxMEQ4X3pPVHBQeGZ2TDZVRjctd204dzZUZ2NJRldPbzF2bkdfX3FHZTBWVnhYMF9acmVFc1hsUzJuaWYzeTJFckZiTXN1cEdyZ0NNVGx2V01kYWpTLTFhQ1VsMm1aUF9XX21HdDFTZkhfU2tueFU?oc=5",
+   "fonte": "Estadão",
+   "quando": 1795984199.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Estadão"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 17:29"
+  },
+  {
+   "titulo": "Fachin se exime de sugerir nome para o Supremo e defende que Senado examine a indicação de Lula - Jurinews",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHcxazhsXzJuRnJyOUx3Mk5YbWg3VW1EclU0ZHZSZmxVVnlkdDVQRTVDT1JWcDRfeWpRZllzcHlaNWR6THdUWFF0eWZCbmVTWFU4alhLZ04zcTI0elZuN2dSb1JJMjlyWUFTMnJsb1RrZUN3MzZZS1dnZy1ZZXlUWVBaa25Oc1kzejdPT29aQTFicmtiTl9MT3MzVVlsR216bFFOMllvUzhkcWhMalJNVF92YnRFQ3hGV2R4Qll6QS1GaXEtWUY2dWFRbkM0Y2dOWWdr?oc=5",
+   "fonte": "Jurinews",
+   "quando": 1795983960.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jurinews"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 17:26"
+  },
+  {
+   "titulo": "Inmet emite alerta de chuvas em 11 estados - Floresta Notícias",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdOV3ZVbjZLcTNpVnk1OVdkUXFOLUdvOVZUR255R0t4bV9lc09VQU40SzNDMGFWbkpfUURQME16LTZMTk1qRmQ4R0JNSTFKVnBlWVpoQ3M1V2Fld2NZdGo3WVIyZ2NOVWhGT0YwaVc1MFg1NlRpdDR1RHczQi1WRjEtTXVsRWhTdk9aQ3ROY2M?oc=5",
+   "fonte": "Floresta Notícias",
+   "quando": 1795983118.0,
    "categoria": "estado",
    "fontes": [
-    "Diário da Região"
+    "Floresta Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "29/11 17:11"
+  },
+  {
+   "titulo": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista - Capital News",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQklYRnJfQ003blNmZEp6SU41amIyLUdyREJHMkNtcTNENzJFRjlQLTVmRkZuWWRwX0tMOTdkY2JzSmp6OWhHN2haNlNPVC1IU1JXX0tINkJreGpLbHdubXoyZndmM05LeFl0SWtoYlg2R2x3WWRRRnRiZllmaXdwclU0UUt3bDlvY044R0FfWURRUDF5b0NnRC11Q1hnczRod2VxTXZBYW9ja0hNdDVvWGgwblNiSTgtUGJaQjBoRW9mMzVIbE9V?oc=5",
+   "fonte": "Capital News",
+   "quando": 1795982880.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Capital News"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 17:08"
+  },
+  {
+   "titulo": "Fim dos impostos: cesta básica terá alíquota zero a partir de 2027; veja os alimentos beneficiados - Poder Paraíba",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcUVPTWYyU2d2MWpjVlQ1bWRwaHJPUHVYXzJsRnpfUUhiVFJBUGluX0dJVTlVakI4Vjc3V1AwSWcwbHM2bHlmLWMtSGthRFhhN3RyZWtpRlNnb0hpZFZGUTA4ZHBCWnZwWUREVHpLQ2MwUE5zY3o0S1JUQnN5eDV2VS1zS3lrMnNIQXFPV3U2ckRfTXlCVm55Vzd5S045VXgyWWFYVXNvMTFUU0JDOG9MS0VDdlREaFo1NGJuczdPWm5SUk0?oc=5",
+   "fonte": "Poder Paraíba",
+   "quando": 1795981961.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Poder Paraíba"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 16:52"
+  },
+  {
+   "titulo": "Georgiano Neto diz que decisão sobre possível ministério cabe a Lula e ao PSD - Hora Piaui",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHRRelAzZ0tDRnBkN3NudmFycnktZHV1T3JtWWhqeUFIX0REb2JvRjVVd2k5a3BiTzF0bEZGTmFMYXRQSWdlc1RDNTNZQlpPcnhMRy14RW1xMloycjByY3dZd3owMG1WdnI1Mk9xNmQ4SDBQQXB3amx6RTZ2YzBqd0VaQlY1bE1MM0ZxdW1Pek11RkMxUXdDaERPdEVodU9Rck9TRlZsNHJzNUpPS3BWSGIxUzRkMHR6WlhiRkdLRmxya0cxU2stV1ZJTF9ha29f0gHQAUFVX3lxTE5QdFF6UDNnS0NGcGQ3c252YXJyeS1kdXVPcm1ZaGp5QUhfRERvYm9GNVV3aTlrcGJPMXRsRkZOYUxhdFBJZ2VzVEM1M1lCWk9yeExHLXhFbXEyWjJyMHJjd1l3ejAwbVZ2cjUyT3E2ZDhIMFBBcHdqbHpFNnZjMGp3RVpCVjVsTUwzRnF1bU96TXVGQzFRd0NoRE90RWh1T1FyT1NGVmw0cnM1Sk9LcFZIYjFTNGQwdHpaWGJGR0tGbHJrRzFTay1XVklMX2Frb18?oc=5",
+   "fonte": "Hora Piaui",
+   "quando": 1795981743.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Hora Piaui"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "29/11 16:49"
+  },
+  {
+   "titulo": "Governo de SP inicia comemorações dos 300 anos do café com premiação e lançamento de guia turístico - Folha do ABC",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUJtQXNHN2p6a2loYngxWk5wUDRja2x3SkVpZ3E4QVF0YklJLTJ6SlhOWjNvYmh3S3FSY2E3d1RBdHVQdVlrOGU2ZVRaUVRDc2R5X1JWOW5vcW9WWk9NbHp6cUNGLTl3T3UyUm5GeUp5b01IZVppV2hZakJ2X2FrbVZpbXFoMUliT2tCR0RTTkVWRzk3LWI5dkFCTk1kV0xpa2ZyYnk1Mno1dkRNdXkwSXp2RWJ5YThQUDlXUEM4Ty1VU1hn?oc=5",
+   "fonte": "Folha do ABC",
+   "quando": 1795998074.0,
+   "categoria": "estado",
+   "fontes": [
+    "Folha do ABC"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "29/11 15:27"
+   "hora": "29/11 21:21"
   },
   {
-   "titulo": "Entenda por que a menopausa favorece o acúmulo de gordura abdominal - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXNxc1c0WExSbUhNUFFBSHc2ajJ4QjRRNE94Yk4tN0o0blFiR1FKV1NJNWlBRVFvTmtKRW1ieFFaTmtnVUd1b2RuczF2clVMcUhSSzNuWXI4VnR5MTBsZFpQTXhKbXZTN2xldGVNVllMcUp4cjB3QzVMN29RWTh1b0dIdF9XX3BBdG0zenl2anAyZGVSN2owVWNaaTV5UzY0aFJkenh1RVFQdw?oc=5",
+   "titulo": "Muralha Paulista leva à prisão de indiciado por sequestro, tortura e morte de PM - agenciasp.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGR3ZThHUjl3aWNYRURvN1pqc1JPdWxTWnBoYVRrV0UyTTBpblBaZDA1aFFiMjgxQnI2UzNCNE4wLUgtODVrTE04WEoyT2liVUpXdDZGZkJ2Q2t5UklzUlliUURqZGlVemVBQ2dObldJd0N5WUF6VzFwa3VncWRIX09pazZiZ1JzUUhqNW5iZUdfZFg5cTVTQ3RZNjY2REpPT3BBTldYT1NOc1VOd1ZRODB0Zk1jdXc3SFdGUlJONVZ1Um5wWWMzOFNn?oc=5",
    "fonte": "agenciasp.sp.gov.br",
-   "quando": 1795976754.0,
+   "quando": 1795991303.0,
    "categoria": "estado",
    "fontes": [
     "agenciasp.sp.gov.br"
@@ -1151,7 +877,7 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "29/11 15:25"
+   "hora": "29/11 19:28"
   }
  ]
 }
