@@ -19,7 +19,7 @@ Até agora, não há informação oficial sobre o estado de saúde do motorista 
 
 ## O que muda para você
 
-Se você vai de Itupeva para Jundiaí, ou faz o caminho contrário, pela Hermenegildo Tonoli, redobre a atenção perto do Eloy Chaves e confira o trânsito antes de sair. A rodovia é administrada pelo DER, que atende pelo 0800 055 5510.
+Se você vai de Itupeva para Jundiaí, ou faz o caminho contrário, pela Hermenegildo Tonoli, redobre a atenção perto do Eloy Chaves e confira o trânsito antes de sair.
 
 Fontes: imagens da PopWeb TV e relatos de motoristas nas redes sociais
 
