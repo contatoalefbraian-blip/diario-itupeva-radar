@@ -2,7 +2,7 @@
 titulo: "MEC estuda levar o Pé-de-Meia da EJA até os 29 anos"
 subtitulo: "Hoje o benefício vai de 19 a 24 anos; ampliação seria a partir do 2º semestre de 2027"
 data: 2026-11-30T18:00:00-03:00
-editoria: Brasil
+editoria: Geral
 cidade: Brasil
 urgente: false
 slug: pe-de-meia-eja-29-anos-mec-estuda

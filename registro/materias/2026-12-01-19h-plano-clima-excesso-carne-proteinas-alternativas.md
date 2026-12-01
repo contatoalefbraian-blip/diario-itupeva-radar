@@ -2,7 +2,7 @@
 titulo: "Plano Clima aponta excesso de carne vermelha e propõe ampliar proteínas alternativas, até insetos"
 subtitulo: "Documento do governo federal propõe reduzir o rebanho bovino; plano não obriga ninguém a trocar a carne"
 data: 2026-12-01T19:23:00-03:00
-editoria: Brasil
+editoria: Política
 cidade: Brasil
 urgente: false
 slug: plano-clima-excesso-carne-proteinas-alternativas

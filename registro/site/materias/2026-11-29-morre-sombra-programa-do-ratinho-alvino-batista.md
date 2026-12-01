@@ -2,7 +2,7 @@
 titulo: "Morre Alvino Batista, o Sombra do Programa do Ratinho, aos 69 anos"
 subtitulo: "Locutor trabalhava com Ratinho desde 1993 e ficou famoso por aparecer só como silhueta na TV"
 data: 2026-11-29T17:59:00-03:00
-editoria: Brasil
+editoria: Geral
 cidade: São Paulo
 urgente: false
 slug: morre-sombra-programa-do-ratinho-alvino-batista
