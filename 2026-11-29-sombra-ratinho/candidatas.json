@@ -1,0 +1,69 @@
+{
+ "pedido": {
+  "id": "2026-11-29-sombra-ratinho",
+  "termos": [
+   "SBT Complexo Anhanguera",
+   "Sistema Brasileiro de Televisão sede",
+   "microfone estúdio de rádio"
+  ],
+  "evitar": [
+   "rosto"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Sede do SBT.jpg",
+   "descricao": "Sistema Brasileiro de Televisão",
+   "tamanho": "717x538",
+   "termo": "SBT Complexo Anhanguera",
+   "credito": "Foto: User:OS2Warp / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Sede_do_SBT.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Portaria do CDT Anhanguera - SBT.jpg",
+   "descricao": "Portaria principal do CDT Anhanguera, a sede do Sistema Brasileiro de Televisão (SBT)",
+   "tamanho": "1600x1200",
+   "termo": "SBT Complexo Anhanguera",
+   "credito": "Foto: LucasJSantos14 Lucas José dos Santos / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Portaria_do_CDT_Anhanguera_-_SBT.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Portaria do SBT - Sistema Brasileiro de Televisão.jpg",
+   "descricao": "Portaria da sede do SBT (Sistema Brasileiro de Televisão), localizada às margens da Rodovia Anhanguera em Osasco-SP.",
+   "tamanho": "1600x1200",
+   "termo": "Sistema Brasileiro de Televisão sede",
+   "credito": "Foto: LucasJSantos14 / Wikimedia Commons (CC BY 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Portaria_do_SBT_-_Sistema_Brasileiro_de_Televis%C3%A3o.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "SBT Headquarters.jpg",
+   "descricao": "SBT Headquarters in São Paulo, Brazil",
+   "tamanho": "804x452",
+   "termo": "Sistema Brasileiro de Televisão sede",
+   "credito": "Foto: SBT / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:SBT_Headquarters.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "SBT Headquarters (2).jpg",
+   "descricao": "SBT Headquarters in São Paulo, Brazil",
+   "tamanho": "911x455",
+   "termo": "Sistema Brasileiro de Televisão sede",
+   "credito": "Foto: Bastidores do Fernandinho / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:SBT_Headquarters_(2).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "SBT Headquarters in 2020.jpg",
+   "descricao": "SBT Headquarters in São Paulo, Brazil",
+   "tamanho": "796x447",
+   "termo": "Sistema Brasileiro de Televisão sede",
+   "credito": "Foto: Bastidores do Fernandinho / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:SBT_Headquarters_in_2020.jpg"
+  }
+ ]
+}
