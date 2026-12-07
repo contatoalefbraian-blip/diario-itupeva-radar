@@ -152,3 +152,4 @@
 | 2026-12-07 | site apenas (pedido do Alef, sem redes) | Marchi e Cavalin se aliam na Câmara | apuração do Diário; TSE (RCED de Cavalin) | montagem com fotos reais enviadas pelo Alef (Cavalin com marca @rogeriocavalin mantida). Foto gerada por IA recusada. Espaço aberto ao posicionamento dos dois |
 | 2026-12-07 | site | votação corrigida nas 2 matérias: Josi Moura votou em Gallo (Gallo 3 votos; total 13), informação do Alef |
 | 2026-12-07 | site apenas | Mesa Diretora 2027-2028 (montagem de 4 fotos enviadas pelo Alef) | apuração do Diário | Ju Albuquerque grafada como 1ª secretária (também corrigido nas outras matérias). Foto do Farali vem de arte promocional dele: recortada só no rosto, sem o texto |
+| 2026-12-07 | imediato (12h28, Alef) | Carrossel Mesa Diretora 2027-2028 (6 slides, design ficha) | apuração do Diário | aprovado pelo Alef; matéria do site já publicada |
