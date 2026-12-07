@@ -1,7 +1,7 @@
 ---
-titulo: "Marcão Marchi é eleito vice-presidente da Câmara de Itupeva para 2027 e 2028"
-subtitulo: "Eleição da Mesa Diretora foi em sessão extraordinária nesta segunda (7); César Farali é o presidente eleito"
-data: 2026-12-07T10:17:00-03:00
+titulo: "Marcão Marchi vota em Farali e é eleito vice-presidente da Câmara de Itupeva para 2027 e 2028"
+subtitulo: "Eleição da Mesa Diretora foi em sessão extraordinária nesta segunda (7); César Farali, que teve o voto de Marchi, é o presidente eleito"
+data: 2026-12-07T10:40:00-03:00
 editoria: Política
 cidade: Itupeva
 urgente: true
@@ -15,7 +15,7 @@ O vereador Marcão Marchi (PSD), que presidiu a Câmara Municipal de Itupeva em 
 
 ## Mesa Diretora eleita
 
-- Presidente: César Farali (MDB), com 8 votos
+- Presidente: César Farali (MDB), com 9 votos
 - Vice-presidente: Marcão Marchi
 - 1º secretário: Ju Albuquerque
 - 2º secretário: Juba
