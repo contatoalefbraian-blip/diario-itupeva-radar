@@ -1,12 +1,12 @@
 ---
 titulo: "Aliança entre Marcão Marchi e Rogério Cavalin elege César Farali presidente da Câmara de Itupeva"
 subtitulo: "Eleição em sessão extraordinária nesta segunda (7); Mesa Diretora também tem Ju Albuquerque e Juba"
-data: 2026-12-07T10:13:00-03:00
+data: 2026-12-07T10:28:00-03:00
 editoria: Política
 cidade: Itupeva
 urgente: true
-slug: urgente-camara-itupeva-farali-eleito-presidente
-foto: /fotos/2026/12/urgente-camara-itupeva-farali-eleito-presidente.jpg
+slug: urgente-camara-itupeva-alianca-marchi-cavalin-farali-presidente
+foto: /fotos/2026/12/urgente-camara-itupeva-alianca-marchi-cavalin-farali-presidente.jpg
 foto_credito: "Foto: reprodução/redes sociais"
 foto_alt: "Homem sorrindo em uma sala, com camisa azul, porta-retratos sobre a mesa ao fundo"
 ---
