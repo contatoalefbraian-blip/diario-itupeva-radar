@@ -11,7 +11,7 @@ foto_credito: "Fotos: reprodução/redes sociais (à esquerda, @rogeriocavalin)"
 foto_alt: "Montagem com o prefeito Rogério Cavalin, à esquerda, e o vereador Marcão Marchi, à direita"
 ---
 
-O vereador Marcão Marchi (PSD) e o prefeito Rogério Cavalin (MDB), rivais históricos na política de Itupeva, estiveram do mesmo lado na eleição da Mesa Diretora da Câmara nesta segunda-feira (7). Marchi votou em César Farali (MDB), do partido do prefeito, eleito presidente da Casa para 2027 e 2028 com 9 votos. Marchi ficou com a vice-presidência.
+O vereador Marcão Marchi (PSD) e o prefeito Rogério Cavalin (MDB), rivais históricos na política de Itupeva, estiveram do mesmo lado na eleição da Mesa Diretora da Câmara nesta segunda-feira (7). Marchi votou em César Farali (MDB), do partido do prefeito, eleito presidente da Casa para 2027 e 2028 com 9 dos 13 votos. Marchi ficou com a vice-presidência.
 
 ## Rivais desde a cassação
 
@@ -22,7 +22,7 @@ Em janeiro de 2025, já como vereador, Marchi derrotou Farali por 8 votos a 5 e 
 ## Como foi a votação
 
 - **César Farali (9 votos):** César Farali, Marcão Marchi, Chicão do Direto, Ezequiel, Ju Albuquerque, Osvando, Primo do Hortênsia, Juba e Joel Maranhão.
-- **Márcio Gallo (2 votos):** Duzinho e Márcio Gallo.
+- **Márcio Gallo (3 votos):** Duzinho, Josi Moura e Márcio Gallo.
 - **Jota Junior (1 voto):** ele mesmo.
 
 Mesa eleita: presidente César Farali; vice-presidente Marcão Marchi; 1º secretário Ju Albuquerque; 2º secretário Juba.
