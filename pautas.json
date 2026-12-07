@@ -1,5 +1,5 @@
 {
- "gerado": "06/12/2026 20:39",
+ "gerado": "07/12/2026 01:39",
  "desde": "06/12/2026 16:35",
  "pautas": [
   {
@@ -7,7 +7,7 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWtvWDlXa0E1YVZMYmxpU0pCSEFjd3plQWoyQmNLc2M5bEV2Z0tQSWNfMFFMMmEyWHM4MmppaEZpWDVNeThuSkNYeUdHaFZUcjR4enE0OGVSSFdTNnJmSDd4bXkySm5JWGZ6d2lndlpoS1VfencxVWlkY0tIcnlXRGhVOVRrYngtQTNJX0VRSQ?oc=5",
    "fonte": "JORNAL DA REGIÃO",
    "quando": 1796588017.0,
-   "categoria": "regiao",
+   "categoria": "itupeva",
    "fontes": [
     "JORNAL DA REGIÃO"
    ],
@@ -16,7 +16,7 @@
     "transito",
     "seguranca"
    ],
-   "pontos": 14,
+   "pontos": 16,
    "hora": "06/12 17:13",
    "foto": "5d7699f7d283.jpg",
    "credito": "Foto: JORNAL DA REGIÃO",
@@ -68,6 +68,221 @@
    "materia_url": "https://jr.jor.br/2026/12/06/morre-dr-otoni-escritor-que-preservou-a-historia-de-cabreuva/"
   },
   {
+   "titulo": "Matemática e Raciocínio Lógico para Prefeitura de Itupeva-SP (Nível Médio)",
+   "link": "https://concursos.estrategia.com/curso/matematica-e-raciocinio-logico-para-prefeitura-de-itupeva-sp-nivel-medio/",
+   "fonte": "concursos.estrategia.com",
+   "quando": 1796600701.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "concursos.estrategia.com"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "prefeitura"
+   ],
+   "pontos": 9,
+   "hora": "06/12 20:45",
+   "foto": "ccd184f3ea02.jpg",
+   "credito": "Foto: concursos.estrategia.com",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://concursos.estrategia.com/curso/matematica-e-raciocinio-logico-para-prefeitura-de-itupeva-sp-nivel-medio/"
+  },
+  {
+   "titulo": "Homem é preso por descumprir Medida Protetiva no Jardim Fepasa - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV19ITmRiQ3I4cEFmMThaQ1hCU1RDT3FWUVRLS1dJRHBPSjNyMGphY0NGTDZNYkItN3JWRVpSSmhDNzd6aUdqb2d4eF9SUTNRVG9aRUZPV3V1UXpBUzAweURQTkpnUWtTVFN0MzVRbnl6Z21fbDN5OWN2N0ZIWElVNlR5V2dVNjJkQmlNTGR2cGZJeHRRUXRv?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1796588508.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "seguranca"
+   ],
+   "pontos": 9,
+   "hora": "06/12 17:21",
+   "foto": "494c5710aa7b.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "792x445",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/06/homem-e-preso-por-descumprir-medida-protetiva-no-jardim-fepasa/"
+  },
+  {
+   "titulo": "STF valida dosimetria: bolsonaristas ainda querem anistia e PT vê 'retrocesso' - Terra",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWXhsT0IzWEh6OUVGU2QyaEQ2cFJScnVpbzY1eTNlQnRUTVhzdVlHYTVZeVBWRzVvZXpNbDJRRkRoNVpNNlZ4Ql9Za1NhMG41cDhzc2VxSF9CUmRIVGlaSjBxOGhqSEMzT0JDZ1VRV3BCUmxadm13OFRRV0hmajEtbDA4a2xCQXJ4cFc2cGsxNl92dUkxZkF0Y2o1d3VBdUNsZ3pNZEtlTXNQTGN4NU1uNWkydHJyZkVUZG5UeHZtd0xheFFVaXNqRWZTYlBBQV9IRzJlVE5YbG13NXRHejE4N3NDUGE4bVY0OVgzU3NIaGtzaGZic0llcFhUMmhXRXZi?oc=5",
+   "fonte": "Terra",
+   "quando": 1796598480.0,
+   "categoria": "brasil",
+   "fontes": [
+    "BOL",
+    "Terra"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 8,
+   "hora": "06/12 20:08",
+   "foto": "2994cf9fe447.jpg",
+   "credito": "Foto: Terra",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.terra.com.br/noticias/brasil/politica/stf-valida-dosimetria-bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso,a11e4fb4666f538a34d71b34d48458f3ktik41cw.html"
+  },
+  {
+   "titulo": "Lula anuncia que novos ministros serão apresentados ao longo desta semana - Rádio Metrópole",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVJIRG42YXV2SkYxbFZYS1gxTGI2cmhfZnJjekpTM0p6b1dPT0RFQ0VBTGJZZENjXzlZcWthTTJ4eHhFUDhKWmRtSTE0YVA2LTJGNk1udm43UnR2UmctS0VnOEFvWnFBQ0V0T2JmaVI0VjVDLUg2Q2xLNDZ2M210X29EeVhYUERnTExDRzZnZWZ4VVozZnpQaFBlcXJDTmN5ZktVV21wcEZjc19NTlNZSWJndllnVzhfWUVITUItbDE4dw?oc=5",
+   "fonte": "Rádio Metrópole",
+   "quando": 1796589000.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Grupo Lomes de Comunicação",
+    "Rádio Metrópole"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 8,
+   "hora": "06/12 17:30",
+   "foto": "87342d68ef7e.jpg",
+   "credito": "Foto: Rádio Metrópole",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x752",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.metro1.com.br/noticias/politica/192479,lula-anuncia-que-novos-ministros-serao-apresentados-ao-longo-desta-semana"
+  },
+  {
+   "titulo": "POLÍTICA | Em entrevista ao ‘Estadão’, o prefeito Ricardo Nunes (MDB) admitiu que pode disputar o governo de São Paulo em 2030 e disse que \"seria uma honra\". ⁣ ⁣ Ele afirmou que seu nome liderou as pesquisas testadas quando se cogitou a candidatur - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQVV1ekxQeFAtVnFSeWZlVmVWdS1LX2lLM2lLZTNjQnlRb281bmphdW12VGMtaURBOGEyVkplU3R4MXZTVk9sWkhPSjZmWmg2b2lGdGxB?oc=5",
+   "fonte": "Instagram",
+   "quando": 1796616247.0,
+   "categoria": "estado",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "prefeitura",
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "07/12 01:04",
+   "foto": "d00b2e4a5ced.jpg",
+   "credito": "Imagem ilustrativa: Federação Paulista de Futebol / Wikimedia Commons (CC BY-SA 4.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1064"
+  },
+  {
+   "titulo": "UFRN aprova criação de doutorado em Ciências Florestais em Macaíba - Portal N10",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjVMcDBlcjVNS3ZLWlVYX0NITVY0V3pLMUhkTUdGTzB3YTNxRG5DS1FOZnNHMVYtQ2FvUzBqVlRSOU9BQ2VTRl9WTG13OGVwUU4zZ25EUTZwZmJpRERlVFVIenRoVHlyV0tJbVZmNTlGU0lfWE5nTlJPU1pUZ29ybjJMcG9MS0tyQ0R4Yjl0ZTYyWDluVVB2NHZ1Nm5YbjNYUHgxQkhFRjE3dnUtTDhVa3BSbHJuaDhDVXBoekMtY2w2QQ?oc=5",
+   "fonte": "Portal N10",
+   "quando": 1796612548.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "Portal N10"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "07/12 00:02",
+   "foto": "430110286fbb.jpg",
+   "credito": "Foto: Portal N10",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x906",
+   "foto_qualidade": "hd",
+   "materia_url": "https://portaln10.com.br/educacao/ensino-superior/ufrn-aprova-criacao-de-doutorado-em-ciencias-florestais-em-macaiba-359188/"
+  },
+  {
+   "titulo": "️⚖️ ITUPEVA: DISPUTA PELA PRESIDÊNCIA DA CÂMARA MUDA DE CENÁRIO COM ...",
+   "link": "https://www.instagram.com/p/DgoOPnQBaxK/",
+   "fonte": "instagram.com",
+   "quando": 1796606948.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "06/12 22:29",
+   "foto": "e19d3c8ff861.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
+  },
+  {
+   "titulo": "Reforma tributária pode segurar R$ 42,7 bilhões do capital de giro das empresas a partir de 2027 - www.radio96fmns.com.br",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajg0MEhDRzRvaWlfRUxYNFZKZlRNWXFySjlMMmJNUUNhWlBodThQT1JZWnYwRDVBNXppMkRoc0JTdXVId01sR210NUN4SGoteS1fNDZBS1BWaklfeVZIM1BLdHhnNGUxR2hUWmw3d05qM1VFTVVYT09mSnlSY3Y1QktSYUNkV1Qyc2NRcDZIMU9haXR5TmJkcEt6WTdYU1V0UTVoX0JZOHhnNnAzekc0ZVB5WmoyTDV1cTgzU0N2WDVtaUlV?oc=5",
+   "fonte": "www.radio96fmns.com.br",
+   "quando": 1796602953.0,
+   "categoria": "brasil",
+   "fontes": [
+    "www.radio96fmns.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica",
+    "seguranca"
+   ],
+   "pontos": 7,
+   "hora": "06/12 21:22",
+   "foto": "16a368390689.jpg",
+   "credito": "Foto: www.radio96fmns.com.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.radio96fmns.com.br/noticia/reforma-tributaria-pode-segurar-r-427-bilhoes-do-capital-de-giro-das-empresas-a-kf54693"
+  },
+  {
+   "titulo": "Jovem denuncia ter sido estuprada e roubada após aceitar carona na saída de boate no Jundiaí, em Anápolis - Portal 6",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORXFOdHJhTkhUc3g5QzZPcC16SS01QUsyNzJBSU1zMGRoZ1dsQVRHdlJZSXo1SUlfMWdlb0FEekRHc2daZjRVeGhJZHBBeXJsYVlQODV3SnlicnVLODdaMXI2YUZqQzhQbUVDWXphWm83elNOc0xJYWJZckx6QlYzRVA1VmFxZWZCZU4xVkdidkpFVmppejc3SlZpdVJfdW1BZGNJeURiWmxWeDNfT3lacjl5NTBIMy16M1AzRWl3UDlMcTBmQ2lmeFUzV1ZJbU9BTnJEWk13?oc=5",
+   "fonte": "Portal 6",
+   "quando": 1796602533.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "Portal 6"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "06/12 21:15",
+   "foto": "2f0c95963514.jpg",
+   "credito": "Foto: Portal 6",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x800",
+   "foto_qualidade": "media",
+   "materia_url": "https://portal6.com.br/2026/12/06/jovem-denuncia-ter-sido-estuprada-e-roubada-apos-aceitar-carona-na-saida-de-boate-no-jundiai-em-anapolis/"
+  },
+  {
+   "titulo": "Moraes acompanha Zanin e STF tem 2 votos para extinguir ação do PSD sobre eleição no RJ - TV Prefeito",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHJ6QXhqUkt5dGRDMGlGQWtPTVZSSlJTX1huZlBQTkhEeUNzd2ZxaDB0UFZWbFVrUFJiNXBlX19sUUNCc1djRzFTbDJZYjNXdDRDQVNDcjVLTXhJOW1SRXd6UmZQNHhDb1JXM1BVVGwzdHp0dUFrME5LVlpRMGEyVjhmVHl6QmRnSGRYSktYMW1tVjllbUtTOXVQYnNYdVNmOWk5ZWtRSTFBVlNfLUdKdg?oc=5",
+   "fonte": "TV Prefeito",
+   "quando": 1796597618.0,
+   "categoria": "brasil",
+   "fontes": [
+    "TV Prefeito"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "prefeitura",
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "06/12 19:53",
+   "foto": "1343ecb87f29.jpg",
+   "credito": "Foto: TV Prefeito",
+   "foto_tipo": "materia",
+   "foto_tamanho": "600x400",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://tvprefeito.com/moraes-acompanha-zanin-e-stf-tem-2-votos-para-extinguir-acao-do-psd-sobre-eleicao-no-rj/"
+  },
+  {
    "titulo": "Professor de Ensino Básico de Louveira (SP): 5 vagas e prova em 24/01 - Meu Preparatório",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0ZJT1N0WjlGVGR3WW5ybC1LeC1MMXB4NjM4WnlncUlBbi1QRlpOVkExMUlUNWVTR0tRaGpDRlQzWnI4ZjVjNVhwb1RCMXpheV9EbmdteHljenIwZFVHOXk0YUxBeHVBalV6czBOR29FS3N1cE1uTDFHeGpXQVZ3NWZULURpblctVGtuRWtxM2N6ZXdXNWozWUJTcUp5bzAzRVp2Q1NUdFRMeGdXVC1oT04zelNNLTNTcHVDSGZjNXI2eFh3SUE?oc=5",
    "fonte": "Meu Preparatório",
@@ -90,52 +305,28 @@
    "materia_url": "https://noticias.meupreparatorio.com.br/concursos/louveira-sp-professor-de-ensino-basico-prefeitura-o-que-estudar-vagas-e-prova"
   },
   {
-   "titulo": "POLÍTICA | Em entrevista ao ‘Estadão’, o prefeito Ricardo Nunes (MDB) admitiu que pode disputar o governo de São Paulo em 2030 e disse que \"seria uma honra\". ⁣ ⁣ Ele afirmou que seu nome liderou as pesquisas testadas quando se cogitou a candidatur - Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQVV1ekxQeFAtVnFSeWZlVmVWdS1LX2lLM2lLZTNjQnlRb281bmphdW12VGMtaURBOGEyVkplU3R4MXZTVk9sWkhPSjZmWmg2b2lGdGxB?oc=5",
-   "fonte": "Instagram",
-   "quando": 1796594395.0,
-   "categoria": "estado",
+   "titulo": "Três onças-pardas são resgatadas de fundação em São Sebastião - Life Informa",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0psQjNzNWw2ZlEyeDZkc1plY3J3QmV2NExYYjZsUnZGeDU5dDFLc2EwZEdpdnBrUVJxMmVIUFgteUt3YVVyU2prUGZMR1FLWmpZYk5qOFcySm5xcGZjdUE5RGJRdERmZjhpSjZ5a24tYlZQQVZleEF1Ry0wOXNWOUhMQ2I5QTVWeHFV?oc=5",
+   "fonte": "Life Informa",
+   "quando": 1796595514.0,
+   "categoria": "itupeva",
    "fontes": [
-    "Instagram"
+    "Life Informa"
    ],
    "urgente": false,
-   "assuntos": [
-    "prefeitura",
-    "politica"
-   ],
+   "assuntos": [],
    "pontos": 7,
-   "hora": "06/12 18:59",
-   "foto": "d00b2e4a5ced.jpg",
-   "credito": "Imagem ilustrativa: Federação Paulista de Futebol / Wikimedia Commons (CC BY-SA 4.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1064"
-  },
-  {
-   "titulo": "Moraes acompanha Zanin e STF tem 2 votos para extinguir ação do PSD sobre eleição no RJ - TV Prefeito",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHJ6QXhqUkt5dGRDMGlGQWtPTVZSSlJTX1huZlBQTkhEeUNzd2ZxaDB0UFZWbFVrUFJiNXBlX19sUUNCc1djRzFTbDJZYjNXdDRDQVNDcjVLTXhJOW1SRXd6UmZQNHhDb1JXM1BVVGwzdHp0dUFrME5LVlpRMGEyVjhmVHl6QmRnSGRYSktYMW1tVjllbUtTOXVQYnNYdVNmOWk5ZWtRSTFBVlNfLUdKdg?oc=5",
-   "fonte": "TV Prefeito",
-   "quando": 1796593394.0,
-   "categoria": "brasil",
-   "fontes": [
-    "TV Prefeito"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "prefeitura",
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "06/12 18:43",
-   "foto": "1343ecb87f29.jpg",
-   "credito": "Foto: TV Prefeito",
+   "hora": "06/12 19:18",
+   "foto": "c95e0d885f78.jpg",
+   "credito": "Foto: Life Informa",
    "foto_tipo": "materia",
-   "foto_tamanho": "600x400",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://tvprefeito.com/moraes-acompanha-zanin-e-stf-tem-2-votos-para-extinguir-acao-do-psd-sobre-eleicao-no-rj/"
+   "foto_tamanho": "1000x667",
+   "foto_qualidade": "media",
+   "materia_url": "https://informa.life/tres-oncas-pardas-sao-resgatadas-de-fundacao-em-sao-sebastiao/"
   },
   {
-   "titulo": "Itupeva recebe sugestões para plano de educação até segunda - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeko2UzNyWFJJM0FuLUtuNFpVc3FtTmhrR0l4VFQ0Z09qdlNnT3BTZkdyaEZaNUpJTkUtN205Y1luZy1YVWU5bHNYMGhadXNLZ05qeUVlMEVpU1l1UTh2RUNnTWl4VDAybE5vTmFEQVZJbVhIQjdlZ2YwUEVrRXM1aUNwTjFGczdNN050SVZnLTV5Z3dldUQxdGVkSzUwOFBpbk50UUhuX2NDaHVMMnlHSU5zYXJOX1ZlWklGQjF4UnBiQQ?oc=5",
+   "titulo": "JJ: Itupeva recebe sugestões para plano de educação até segunda - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVZMdE9YMEpKc2lzRlhBQ3BSdE1WQjlnNUFkdGxpYmpCWEFadVJJbXhEYjBfVW5tOTM4dzd2S3BiQnFxVUlqV3VycF9PN2NzemFhSDZ1UUpnbE5XN3FBNGMxTGVVSHN5T0w3R1NTZlhFcGlrMEtDZGMxUEV2RUpMZUw3V2JEcUJZRnlWSS1wXzVWRHg0VkxMR0Y0bnlwRmNzTHV4T1VlVmtpa2FzZzZERy1wVkpPbndRMW5mQQ?oc=5",
    "fonte": "sampi.net.br",
    "quando": 1796593200.0,
    "categoria": "itupeva",
@@ -146,7 +337,7 @@
    "assuntos": [],
    "pontos": 7,
    "hora": "06/12 18:40",
-   "foto": "d198f0c48c16.jpg",
+   "foto": "781a2d7bae15.jpg",
    "credito": "Foto: sampi.net.br",
    "foto_tipo": "materia",
    "foto_tamanho": "1200x800",
@@ -174,6 +365,26 @@
    "foto_tamanho": "1600x1066",
    "foto_qualidade": "hd",
    "materia_url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/tres-candidatos-sao-flagrados-com-smartwatch-celular-e-oculos-inteligentes-no-1o-dia-da-2a-fase-da-fuvest-abstencao-foi-de-65percent.ghtml"
+  },
+  {
+   "titulo": "Fumar maconha pode aumentar risco de câncer, aponta nova avaliação científica - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOERQMDd4X05mZDM3YVdpb3Y4cWwtTnZaQmJIamhKZWNNWDNaQXRoUm5lWTdOQUgyOHlVbmsyZTdwdFhZUHVSY0pqWVAwWDBzVll4OFFHRGhNQTV5UC1vSTdxTE5zV1RwSWV4ZlVMVG9KaXhkR0NPdVR6NTRIbmIxYmdyWHJRWDZIaXpPbjdjQUVDRjlHSzZoY3RPNEpJbi1wLWZvLUdyRXdVWTk2Rkh3OHJrdzRxZw?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1796591716.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "06/12 18:15",
+   "foto": "5197dd11db77.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://tribunadejundiai.com.br/saude/fumar-maconha-pode-aumentar-risco-de-cancer-aponta-nova-avaliacao-cientifica/"
   },
   {
    "titulo": "Com ambulância atolada, bombeiros enfrentam lamaçal para atender gestante e fazem parto às pressas em Itu; VÍDEO - G1",
@@ -216,28 +427,6 @@
    "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/bombeiros-enfrentam-lamacal-para-atender-gestante-e-fazem-parto-as-pressas-em-itu-15312716.ghtml"
   },
   {
-   "titulo": "Homem é preso por descumprir Medida Protetiva no Jardim Fepasa - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV19ITmRiQ3I4cEFmMThaQ1hCU1RDT3FWUVRLS1dJRHBPSjNyMGphY0NGTDZNYkItN3JWRVpSSmhDNzd6aUdqb2d4eF9SUTNRVG9aRUZPV3V1UXpBUzAweURQTkpnUWtTVFN0MzVRbnl6Z21fbDN5OWN2N0ZIWElVNlR5V2dVNjJkQmlNTGR2cGZJeHRRUXRv?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1796588508.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "06/12 17:21",
-   "foto": "494c5710aa7b.jpg",
-   "credito": "Foto: JORNAL DA REGIÃO",
-   "foto_tipo": "materia",
-   "foto_tamanho": "792x445",
-   "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2026/12/06/homem-e-preso-por-descumprir-medida-protetiva-no-jardim-fepasa/"
-  },
-  {
    "titulo": "Mulher é flagrada tentando entrar com maconha escondida em embalagem de fumo em presídio de Capela do Alto - G1",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckNvTXktTmxEUHMwV1FuV0lKSElYQXlkek4zZmhIRERoV2p4dVNIYUMyNzQ3U2dkR19KRHJFc2c3TTVlRUJyY3dwU3U0ZW1ENEJvNjJWSVF5LV92U0h3eTNrcjlGUVlFSWdkbDQtMWRESW0wZzZVU0VXUmltTTVoekgwX3N5cEtZc0dHNmtJUVU5dVhhOEFfYzl1b255UEM0SnBfNERB0gG0AUFVX3lxTE11aWRNWHMyUHd3d1RGQm5mR0FpN0RIeFFEb1J5Y29RRFBhY25XRUdwR1lHaFQ5RWdxbmZWaDdwaHVqUmhSYzZRelEzQW9NaDY3V20wYjh4aHdGV2ZiUUhhWHpmSnJCV2tYTGtreTBBOEZZYmNqRUYzS3RSUUJ0QTc0NHdULTNfWXdzT2h3UmdpNkJfSDlNdnZzbWw3Q1ZnbnBZWDNhR0NEZUR3cE83SU96ZndTZA?oc=5",
    "fonte": "G1",
@@ -258,6 +447,202 @@
    "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/06/droga-penitenciaria-em-capela-do-alto.ghtml"
   },
   {
+   "titulo": "Lula define PEC com gatilhos para conter despesas - BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkV3OE5mM2dqOWxFV1AzZE1OM2pRWE9OY3ZKQ2hkNjJhTkVHQ3pYRFNiSXNoRFVtbU5yRi15YXQ4MG04c2w2dFp5eWlKOEdrVmpvc2ZJRDg1MnN4N2R6TXBUTzFBT1hQQzlhRjFVb3NOZHlpdkhzTFh0amQ5eXpDcA?oc=5",
+   "fonte": "BNT - Boca no Trombone",
+   "quando": 1796613660.0,
+   "categoria": "brasil",
+   "fontes": [
+    "BNT - Boca no Trombone"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "07/12 00:21",
+   "foto": "8c7485620303.jpg",
+   "credito": "Imagem ilustrativa: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1200"
+  },
+  {
+   "titulo": "Lula Promete Manter Saúde, Educação e Benefícios Sociais Sem Cortes em Novo Ajuste Fiscal Durante Quarto Mandato Como Presidente do Brasil - Repórter Maceió",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYVA4SlhPSXdENFk5WTAwUlFScFl6UTItNVJqbnMyZnN2MEJCejA1Ykw5NWh6azhfdC1PTWRFMW1rYmE3WFBFTnFBUXlqZ3BQTFViSjA4YldIdGxqUm5Kbm45N3V1MUhzNTlIQW5mUlJ3WHR0UTVER3JPWGJ5WUJNWG9fSmJfZ0xQcTJkMHQ3ak54VEVXREVjTzR4WUhlUzl6bXR3QnFuTEJlNTFJa2lWZ2NkNXRfZHdlWGNURmVhV0xvZGhoS2xQUVI3TEtBc1Yxak04VkU5M0diUWxEay1XS3lGYVB0ZmJwMzd0QjlqT3ByWU45bG9jRlV5T3g?oc=5",
+   "fonte": "Repórter Maceió",
+   "quando": 1796610900.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Repórter Maceió"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 23:35",
+   "foto": "3b3c55465b5b.jpg",
+   "credito": "Foto: Repórter Maceió",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://reportermaceio.com.br/lula-promete-manter-saude-educacao-e-beneficios-sociais-sem-cortes-em-novo-ajuste-fiscal-durante-quarto-mandato-como-presidente-do-brasil/"
+  },
+  {
+   "titulo": "Lula veta cortes nos pisos da saúde e educação - Brasil Fora da Caverna",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmRtRElscklGdGNCRFBqYnZ2UnhJNGN1M2lYakdrOXI2dlZ3eXZOdm53V1NWdGllelFLWVFqOGJGSnlTcUN2NEZTeDJuN181LUlsSm9VdDhQWVg3QTJuQ0lxR1FJdWxYRjdMUS1iX185c3hKMFlNWVppZUhKZTVZSlIyMWRPU3M?oc=5",
+   "fonte": "Brasil Fora da Caverna",
+   "quando": 1796607824.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Brasil Fora da Caverna"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 22:43",
+   "foto": "453ac6aa614a.jpg",
+   "credito": "Foto: Brasil Fora da Caverna",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x740",
+   "foto_qualidade": "media",
+   "materia_url": "https://brasilforadacaverna.com.br/lula-ajuste-fiscal-pisos-saude-educacao-veto/"
+  },
+  {
+   "titulo": "Em 6 dias, São Paulo acumulou 10% do esperado de chuvas para dezembro - Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGxKc005NEFNRXVWYVpXcWs0X2R2WWdPbGRsc0JKOTBPY3VHdWtReF8xV0dlM05ibjhiaUpHQ1BlQTF1aWdpQ1pHdWMtN1hkdC1pQ19UalZjbGhoZWI5S2tybEphaWp1WnFsWXZYcHlpYlAwQzBmZGJkMGRhRkNjTmZ1bUZiTlJQeU1nSE5yYWZKeHhoZVJXcWQ4V1IzWGViSkt4YVdiOA?oc=5",
+   "fonte": "Metrópoles",
+   "quando": 1796605980.0,
+   "categoria": "estado",
+   "fontes": [
+    "Metrópoles"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "06/12 22:13",
+   "foto": "871d6b376948.jpg",
+   "credito": "Imagem ilustrativa: W.carter / Wikimedia Commons (CC BY-SA 4.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1600"
+  },
+  {
+   "titulo": "Erika Hilton critica decisão do STF sobre Lei da Dosimetria - Pleno.News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORjdOaC1BYVJ2X2VaS3BDYXBhQnhpbmJNSS1HY1dkeWVWSGV2QTUxVmNGNjFIUFdmZ2ZnU1ZlcVJVV0N2eWhQSUQzNGg1SmdUR3RnQUR0bTV5UFhkWEFLd1RaZjJCTkM5NmJDMlJGbE1CdFJteDExbHYxcGhRVE9QYTQ1NEdKQ2JKdGhOSW4xRUNocmFpSTQ3M1ZGbjZFa2ZxeGtab2VQZHZCMzNy?oc=5",
+   "fonte": "Pleno.News",
+   "quando": 1796605680.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Pleno.News"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 22:08"
+  },
+  {
+   "titulo": "Dosimetria: PT critica maioria no STF e aliados de Bolsonaro insistem em anistia - Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdFZJMmtfR1plU21sQWZ0aVZ6MXVXVUpIT0VFTWQzRC1ucGpBY181Y2pxVE54NlNMdkZJQUNLR043c01ETGxsSFhSOG1OaWV5a3hlcXhYcXpRdjlfS1lIcFh6Q1dZV0g5aGg4TkNOODZYNmpEWC1WeWVKQ0t1NXVsU3c5YWpyeGNBWnpnaUNqdC1zNkJDV1A5NmtlN3BrM0ZiZkE?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "quando": 1796605200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Times Brasil | CNBC"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 22:00"
+  },
+  {
+   "titulo": "Lula cobra recursos extras da Fazenda para novo Ministério da Segurança - 40graus.com.br",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RTXpHVzR5Y2ZacEVjbURsdjhMdTVZTG5EYlQ5ZmNFcGg1WUNXeEZGN2V2d0Z4N1RqWXFQc0xVV0VVX3FLSHI5SlJyekEtcmx4Sm5yQkpONUJxOFVwT0tKcjV4Uk51LVdQX2M0elh1YTRCal9m?oc=5",
+   "fonte": "40graus.com.br",
+   "quando": 1796604453.0,
+   "categoria": "brasil",
+   "fontes": [
+    "40graus.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 21:47"
+  },
+  {
+   "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato” - Meio News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUlJSlZRNVNndUtybW9na0diLWI2eFV0MlMzc2IxVGlya202LV9FeUp6SGxNNHI4Sm5XTXVrQ2hrWk01eG5tSW9jbmoyNEM2UmxUdEN0U212Q1JzT3BPTk1aTlowel9NbTNLZnNHeTByWUd4NWQwcWRlLS1Ibk93blhjdGxLY2E4U2FqdGktQ0hXdGpCbDV1SUl0MF9KZkt4eFNvTtIBpAFBVV95cUxPdUlJSlZRNVNndUtybW9na0diLWI2eFV0MlMzc2IxVGlya202LV9FeUp6SGxNNHI4Sm5XTXVrQ2hrWk01eG5tSW9jbmoyNEM2UmxUdEN0U212Q1JzT3BPTk1aTlowel9NbTNLZnNHeTByWUd4NWQwcWRlLS1Ibk93blhjdGxLY2E4U2FqdGktQ0hXdGpCbDV1SUl0MF9KZkt4eFNvTg?oc=5",
+   "fonte": "Meio News",
+   "quando": 1796604434.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Meio News"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 21:47"
+  },
+  {
+   "titulo": "Com a chegada de dias de chuva, Defesa Civil reforça orientações importantes para evitar alagamentos, acidentes e situações de risco dentro e fora de casa - Gazeta de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVGU3YTBsVkRZNW5qVE1oVTBGOUh3M0VKWDg2c2xpeXZpN3hheDhiMTRMeDUyaUlEMG5zaG9sdkxKNHExOWE1dDdHNW5BVjBvS000M2VWODZFTy14ZTJ0TXBlS1FMWm10SGl5QmRVbm91R2QzRGE2OFl0NlY5bjljTXZuQ2RkX0pkU1pxUGxuOTNoRUNpS0hUTlFBcTF4Q3VWWnp0RGFLazhUSzR2WTltY3YwSkVJVEJFaGZRMThxT0RSZmd2eU0wSm9aVTY5SzRybTdXQ20xcmcyNTJtcF84eko2OHFPSU0yVWdWcXV3T0xEV281bThJQXUtcV9kNVZCZE5yU3FDR1FaekgyTFNOTHFDcGhtTmM?oc=5",
+   "fonte": "Gazeta de São Paulo",
+   "quando": 1796601600.0,
+   "categoria": "estado",
+   "fontes": [
+    "Gazeta de São Paulo"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "06/12 21:00"
+  },
+  {
+   "titulo": "PT promove ato cultural em Curitiba para celebrar vitória de Lula neste sábado - Brasil Fora da Caverna",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONF83R1RLdXNlc21hdW9qY2tDQlJyS0dPeVFqcUU0b01WeWcxcEt2T2FmWEJvalJaRzM0Q21xM0d6NVJiVWRKSk5JaWJPYkhuLVpkTFZLR3E1bllhZ1ZoNU5CUnBIN1hQZDJwZjBTRDJyX3lpeGxkb2xPVkdWNHVVY21vV0dIVkJqSjMwbDZqS1ZsOW52R1JyQUZXZUJZOGc5TGlUbnpkWVVFcnVWbk1UTkZEdWg?oc=5",
+   "fonte": "Brasil Fora da Caverna",
+   "quando": 1796599791.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Brasil Fora da Caverna"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 20:29"
+  },
+  {
+   "titulo": "Sóstenes sobre decisão do STF: “Dosimetria não é anistia!” - Pleno.News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzk0UXNZVUdFRVZocTRray1lcFBNN2M3OG9LcEhucXk4THUtRENsQzBJMWxjVE1WY2RmWmVNTHp0TjYzS3NKTFRMaUF4VnVzVHhrSkUwRG9uUEFhVHo1XzJkMjhCcUg1NC0wQmt0SkkzYzB2eHlTWmdydWZHSmViZ181UTBCdzlWcFNSZUwyQk5XVDBaYUtjY1lzYVllM1RaNHRTUWh3?oc=5",
+   "fonte": "Pleno.News",
+   "quando": 1796599200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Pleno.News"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 20:20"
+  },
+  {
    "titulo": "Lula descarta cortes na Saúde e Educação às vésperas de ajuste fiscal - A TARDE",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRF8xaDFHSHh3ZmRPX2JkczlCVkZiR3hSRm05WWZ1T1J5UTJQeUhqeHhHeFNkblR5WWxFeFRtckNZZXpEUnpYVkpYWnI1Vm4xemlfdEM5aWxPUmVsb1Q3V3Q5dE5CV1o4ZFBsUkVGTnZMYVZvMDFDY0Vscjc0MFJCaVZaUXIwUldIRHJrakI4aWg0YkFMU0VsLWlGbmY3VlBBcjEzOXU2Z3BNc1Ri0gG0AUFVX3lxTE5felcxWDRQcHBDYkhuWTZ0a1N2YXF5dkVIcnFmejVMT01RZS1CdGI1N0NQTlpxcENfd054Q1RLcS02eTlHbzhfZXpkYUw1UVZkNk4xbm1XeWRzeVgxNTdDdUpjV0p4MnpxalNid0JaMHR5eVVuTmY2RXJlMXNyZ2tQZHkxRFptaVdzaVFZaHZDYlBWck1ZY2JnanVROUlGWkNLWDhQYkhpQ3ZLbjhUYzhjY2hQcg?oc=5",
    "fonte": "A TARDE",
@@ -271,13 +656,23 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "06/12 20:16",
-   "foto": "e76868284cc2.jpg",
-   "credito": "Foto: A TARDE",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1081",
-   "foto_qualidade": "hd",
-   "materia_url": "https://atarde.com.br/politica/lula-descarta-cortes-na-saude-e-educacao-as-vesperas-de-ajuste-fiscal-1411872"
+   "hora": "06/12 20:16"
+  },
+  {
+   "titulo": "Embates entre governadores e governo federal sobre controle de armas e fronteiras desafiam novo Ministério da Segurança Pública - Jornal O Sul",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT29OR1dacUtaUkdSWlNYYV9FUzRoTVlIUzZVUmF5cG9VbGM4S09lZlhxdlBrVnVCX2VTV1kyLTFMVVVwNE5uaEZEZHU2RERQNDFqWk9UdW5xeDBtVXhudjZkQlRfS1NrLWIxalkzV1BZVThmMlFiSDhMemRXMXFDNFdtczI4UkVXYjBUekFXRE1Nbnpxa3YzN1hNUWR3aW5WdElqNHpYRUNiMlJUOVVScVQ2VnpuQ2FFQlpVRUYySDZlcV9fUERORDRUb29rMy12NWc1WmUzX0stU0RHR0ZUWTVWSHJiUTdIZUhTedIB7AFBVV95cUxQT29OR1dacUtaUkdSWlNYYV9FUzRoTVlIUzZVUmF5cG9VbGM4S09lZlhxdlBrVnVCX2VTV1kyLTFMVVVwNE5uaEZEZHU2RERQNDFqWk9UdW5xeDBtVXhudjZkQlRfS1NrLWIxalkzV1BZVThmMlFiSDhMemRXMXFDNFdtczI4UkVXYjBUekFXRE1Nbnpxa3YzN1hNUWR3aW5WdElqNHpYRUNiMlJUOVVScVQ2VnpuQ2FFQlpVRUYySDZlcV9fUERORDRUb29rMy12NWc1WmUzX0stU0RHR0ZUWTVWSHJiUTdIZUhTeQ?oc=5",
+   "fonte": "Jornal O Sul",
+   "quando": 1796598424.0,
+   "categoria": "estado",
+   "fontes": [
+    "Jornal O Sul"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "06/12 20:07"
   },
   {
    "titulo": "Lula anuncia que divulgará novos ministros ao longo desta semana - MundoBA",
@@ -293,13 +688,7 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "06/12 20:00",
-   "foto": "c66c5bda97bf.jpg",
-   "credito": "Foto: MundoBA",
-   "foto_tipo": "materia",
-   "foto_tamanho": "600x420",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://mundoba.com.br/politica/lula-anuncia-que-divulgara-novos-ministros-ao-longo-desta-semana/"
+   "hora": "06/12 20:00"
   },
   {
    "titulo": "Surfista de 22 anos morto em suposto ataque de tubarão em praia australiana - www.segundabase.com.br",
@@ -313,11 +702,7 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "06/12 19:40",
-   "foto": "41d187cd951d.jpg",
-   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1195"
+   "hora": "06/12 19:40"
   },
   {
    "titulo": "Chuva deixa três mortos na região de Bauru; Estado de SP segue em alerta para tempestade - Estadão",
@@ -333,55 +718,53 @@
     "clima"
    ],
    "pontos": 5,
-   "hora": "06/12 19:36",
-   "foto": "5df6155dd017.jpg",
-   "credito": "Foto: Estadão",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.estadao.com.br/em-alta/sao-paulo/chuva-deixa-mortos-na-regiao-de-bauru-estado-de-sp-segue-em-alerta-para-tempestade-npr/"
+   "hora": "06/12 19:36"
   },
   {
-   "titulo": "Lula diz que governo promove ajustes no orçamento para Brasil voltar a crescer - Diário do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdkE2NktGRjluZ3E3V3ZPbm1DdHpMS0U4UW1LeUc4blBwWGcyQjQtSmRmVjV3Yy10b3FGVjEtaFdRd0pWOHVoNlI4VWpGeUJXR09xZ1BpLWtmbDRySDlKbWVkQUFBbGxjd29yckpaUkszenVqVWpUaUxRUDcydW9fR1pSVGl0aVlsYkJZenViRQ?oc=5",
-   "fonte": "Diário do Comércio",
-   "quando": 1796595900.0,
+   "titulo": "Semana terá chuva frequente e por vezes intensa com transtornos - MetSul Meteorologia",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmYVI1Ym52LW1hTGJwaHN0UUt2Rm5ySkJVMUhmZFRCc3dtMV80Yl9VQklBNXZtR1FCRS16T3dDSDZqUHV4bF9PTVBRc0lEWDJRSXRLakxNR1FsOW5sQkE?oc=5",
+   "fonte": "MetSul Meteorologia",
+   "quando": 1796596514.0,
    "categoria": "brasil",
    "fontes": [
-    "Diário do Comércio"
+    "MetSul Meteorologia"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "06/12 19:35"
+  },
+  {
+   "titulo": "Ricardo Nunes mira governo paulista e condiciona plano a Tarcísio - Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN253N2RIOHhxU2ptSE9Bam44di1HQnVDZzFUTFpmZVM5MjgyLWhTOGExcmxpSWxudUdybEwtYjU0QlM1VGhQcVYyc2NUNEhtd3g1aWJmY0tjdVVxaVlJckZaaGFzWWRlYUpkRTJEc3NMaWd6eFZzS2ozdWtlTGZxbmNMR3BJSGNHNHJvT3lWNnhXSVIwMEJLZWtMalN4a255Q1ZVQks4UWs?oc=5",
+   "fonte": "Agora Litoral",
+   "quando": 1796595818.0,
+   "categoria": "estado",
+   "fontes": [
+    "Agora Litoral"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "06/12 19:25",
-   "foto": "3e2cb84f160d.jpg",
-   "credito": "Foto: Diário do Comércio",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x628",
-   "foto_qualidade": "media",
-   "materia_url": "https://diariodocomercio.com.br/politica/lula-brasil-ajustes-orcamento-voltar-crescer/"
+   "hora": "06/12 19:23"
   },
   {
-   "titulo": "Pra começar a semana: Semana tem Dosimetria no STF, decisão sobre juros e novos ministros - UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQllvYzF1czV3SWd2SGNaTE5mbEU5UXNQMm1IV3lVVzVuZkxHNEZ2Zk1QaEVucmVvRHBZWk8xclZOMk12ZTNZREYzSllpeTBURUp6aDFPTmtkeUxXTzlGd3hneF9ldW1qMnd0SlBPUHRCTzY1OHhsQ0xsVG1mN3pyeDNuUjlWR2VRZ3RpN1JVUnpXUGpyR0J6QTI2SHlnQmhPdFpzYmRvTW5NN21LTzdmOElVX3l6Z1FJWENPeVVoM0wzWDdGZmRmMDFPTU8xX2V1cnhDZw?oc=5",
-   "fonte": "UOL Notícias",
-   "quando": 1796595849.0,
-   "categoria": "brasil",
+   "titulo": "JJ: Palmeiras vence o Grêmio e é penta da Copa do Brasil - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm5vQ2dWMk1Kd0xFZXo5UGtTSEt5cHJzV0lrYnNMdzdfbDE5aENxMDNZV0NkaUV4YmRpeFVmVUdyeHVuZldfUk9lZHZtZ0tZMFM2X01BTWNISFN5UXNpbTAwNXg1XzljbHhnRC1NbXkwRUFINkRXX050a1E2V2FaVEZ6d2lqdGJUVDl2Z2pNSDF6NFdaUzJHSWJkU0h0TzFlUEszMk1mc0FQdWhmemlCcS03Q1E?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1796595751.0,
+   "categoria": "regiao",
    "fontes": [
-    "UOL Notícias"
+    "sampi.net.br"
    ],
    "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
+   "assuntos": [],
    "pontos": 5,
-   "hora": "06/12 19:24",
-   "foto": "8742fd59212d.jpg",
-   "credito": "Imagem ilustrativa: Daniel Pavan e Silva / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x900"
+   "hora": "06/12 19:22"
   },
   {
    "titulo": "Palmeiras empata com o Flamengo em títulos nacionais - Tribuna de Jundiaí",
@@ -395,13 +778,7 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "06/12 19:17",
-   "foto": "86c405e6f7ab.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x790",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-empata-com-o-flamengo-em-titulos-nacionais/"
+   "hora": "06/12 19:17"
   },
   {
    "titulo": "ATENÇÃO 23ª REUNIÃO PLENÁRIA ORDINÁRIA DO CONSELHO PARTICIPATIVO MUNICIPAL",
@@ -415,11 +792,7 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "06/12 19:17",
-   "foto": "5746aa6562bd.jpg",
-   "credito": "Imagem ilustrativa: Ridiculopathy / Wikimedia Commons (CC0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1600"
+   "hora": "06/12 19:17"
   },
   {
    "titulo": "Cigarros, bebidas alcoólicas e veículos poderão ter mudanças nos preços com novo imposto a partir de 2027 - Portal Tri Notícias",
@@ -451,143 +824,23 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "06/12 19:12",
-   "foto": "9cff4112f60a.jpg",
-   "credito": "Foto: Correio do Povo Penedo",
-   "foto_tipo": "materia",
-   "foto_tamanho": "859x474",
-   "foto_qualidade": "media",
-   "materia_url": "https://correiodopovopenedo.com.br/noticia/2026/12/06/lula-descarta-cortes-em-saude-e-educacao-no-ajuste-fiscal"
+   "hora": "06/12 19:12"
   },
   {
-   "titulo": "Lula veta necessidade de diploma universitário para técnicos do Banco Central - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWpxTjVHMGZvMXpOOW5XVnNFRk53cGFENFUwdnVGekpQOHZnWEdWdXFTWnFTTXBEOHlkWXc2Sk8xZl9yYTlPcTBScmVHVzcyQWlvUUNiZmIxbDBOLUNNbkNFWEdxY0tvRTlwZzBpNmE2WmFudmFaUVVQbHpYTzNheTFFVmFsVkoxZEFnMzJCN3hneHF4WUNrdm83cTQ1U1pjVFNra210Y2xhRklmOG5PVjhMLWNWYjdtRjVNRnpKNUcyWmRQcWc?oc=5",
-   "fonte": "Estadão",
-   "quando": 1796594261.0,
+   "titulo": "Lula mostra olho depois de cirurgia; veja vídeo - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRV9vbzZrMHJlSUYyTmgtVEEyTHRXeXh1VUdqMDZlRU1fQTBPd0IzdVhzWmtjWldpZ09SZUIwYXZFenRGUkxSb0ZoanFiWkVDRGJ0ZmVleEJKa0xaOTFiX3NrdGFrMjV5NmdkTjVQaHI5bUFzY0JLTGlVOXRzb2MzY21QNEgtMlhPTlhySjNOSkQ?oc=5",
+   "fonte": "Poder360",
+   "quando": 1796594878.0,
    "categoria": "brasil",
    "fontes": [
-    "Estadão"
+    "Poder360"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "06/12 18:57",
-   "foto": "def142adbf4f.jpg",
-   "credito": "Foto: Estadão",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.estadao.com.br/em-alta/politica/lula-veta-necessidade-de-diploma-universitario-para-tecnicos-do-banco-central-nprp/"
-  },
-  {
-   "titulo": "LULA ANUNCIA OPERAÇÕES, MAS SANTARÉM CONTINUA RESPIRANDO FUMAÇA: ESCOLAS FECHADAS E CENTENAS DE INTOXICADOS - Diário 360 Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYmxTcVdpWmM4b2p0UTluX1h6NUtyUEJTaG44VWNCOFFDajUydThxVEN3cktlZG5NWWJwamFWOUszWWVweGxMZUlhLUU1Sk1hdE8xTm8wNUpta2txX0gxUjJ6cFpybHhiZXZYa0tGdjh3WERJT1pMemh6enBqMXBadGVLQ200bkFMLUd5OFpsTTRIbEFVTDg3dU1fSGtOa2JLNkxVSHBWSnBwS2lBcy1udVdKbUZfRXF5NFMyRHpUd1lNaXZ2VXAzZ2JlN244cHRKZUJnLXZxcnZoQQ?oc=5",
-   "fonte": "Diário 360 Notícias",
-   "quando": 1796593260.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Diário 360 Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:41",
-   "foto": "0ebf32fe480a.jpg",
-   "credito": "Foto: Diário 360 Notícias",
-   "foto_tipo": "materia",
-   "foto_tamanho": "800x533",
-   "foto_qualidade": "media",
-   "materia_url": "https://diario360.com.br/2026/12/06/lula-anuncia-operacoes-mas-santarem-continua-respirando-fumaca-escolas-fechadas-e-centenas-de-intoxicados/"
-  },
-  {
-   "titulo": "Lula anuncia que definirá novos ministros após negociações com partidos aliados - Vero Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV9hU09nU3NXRmJSNk5IZU1jVjR3UkFiY1ZRREZCVE5DWHdxbE15VURCekVYSC1WNEd6YTcyQVlsd1hpZUoxbkVLbDBxQldrQ2oxNy1pdThCc0VhcmxwSE43THowU1pCWVNMbDVKb1E3T0h4Y19JY2tzWG9DXzltTnJMdjhySTh6Q1FPUU1SX05TZHFSUFdnbU9xbkN4aHhwdC1EdXNVVDBYMTA3UXdCMTJWejA?oc=5",
-   "fonte": "Vero Notícias",
-   "quando": 1796593200.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Vero Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:40",
-   "foto": "dc52d4207d1c.jpg",
-   "credito": "Foto: Vero Notícias",
-   "foto_tipo": "materia",
-   "foto_tamanho": "900x506",
-   "foto_qualidade": "media",
-   "materia_url": "https://veronoticias.com/politica/lula-anuncia-que-definira-novos-ministros-apos-negociacoes-com-partidos-aliados/"
-  },
-  {
-   "titulo": "Decisão do STF sobre dosimetria indica deferência ao Congresso, diz jurista - CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXE4d2w1M0RYY0ZrenZpbDZYb3FWTUVTdURURHpEemlHa0NaejRyWVp1bktlZDNYS2pYYkh3TkgxTDZnNnlEWV9LUXRCTEctODh4NXhWQ2djSEp0aW9hWkk2OTNITEVQVFRmY2NBUS1CbEQtUi1QUzkwSHZvUm1JcGl5ZkN5bjNCTE5TSTVjaHhDMGZLSlBSdVdZQURpdFBIUmFfU081bkFhVFhJSmdsSU9NYw?oc=5",
-   "fonte": "CNN Brasil",
-   "quando": 1796593187.0,
-   "categoria": "brasil",
-   "fontes": [
-    "CNN Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:39"
-  },
-  {
-   "titulo": "Milei acusa Lula de se aproximar de responsáveis por atentados na Argentina - AM POST",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHg1YUo3eEE4UTRwTFp6QW1ZaG8ySnlsNUNpamRCN2ZuaFBfTndmOE5rSEhpQ2FfTXdhbTBObllnb0x2QWFwenlSLW01c3ZwZ0JrTnRscWFJMHdxRTVnZjNSQXRDSnVsbDhWY05IMXpwc1dLU2RHajFHWXFIZFpWbmdWalhwbmVScGxxeGVNU1p3d1Y5ekpXZkg3WjZ1andsaXc0Zldjbw?oc=5",
-   "fonte": "AM POST",
-   "quando": 1796593083.0,
-   "categoria": "brasil",
-   "fontes": [
-    "AM POST"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:38"
-  },
-  {
-   "titulo": "Câmara dos Deputados aprova criação da Política Nacional de Bioeconomia - Vanity Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3A3V0hmQ2MzNTdRWkMtUENKRG1IeHI4QlBUb0hRZ0RiUFlrYmhwSEtmNTc4TUw3bktTWlE2djFRN1l6U3AtTzNpYjY5WVRlcHpNa2Z5TDl1enRaUHpTWFZYR0pYOHFVZmVFVmVqSWhiVzhDMmpFRWtFZ2RTZ0JQQUQ1V3phY2dVREhpcmU3Y1BzdkJUU2JVOE5zVG11ZWVDeGc?oc=5",
-   "fonte": "Vanity Brasil",
-   "quando": 1796592723.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Vanity Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:32"
-  },
-  {
-   "titulo": "PT promove ato cultural em Curitiba para celebrar vitória de Lula neste sábado - Brasil Fora da Caverna",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONF83R1RLdXNlc21hdW9qY2tDQlJyS0dPeVFqcUU0b01WeWcxcEt2T2FmWEJvalJaRzM0Q21xM0d6NVJiVWRKSk5JaWJPYkhuLVpkTFZLR3E1bllhZ1ZoNU5CUnBIN1hQZDJwZjBTRDJyX3lpeGxkb2xPVkdWNHVVY21vV0dIVkJqSjMwbDZqS1ZsOW52R1JyQUZXZUJZOGc5TGlUbnpkWVVFcnVWbk1UTkZEdWg?oc=5",
-   "fonte": "Brasil Fora da Caverna",
-   "quando": 1796592667.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Brasil Fora da Caverna"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:31"
+   "hora": "06/12 19:07"
   },
   {
    "titulo": "Sesc Jundiaí terá festival gratuito com mais de 100 jogos de tabuleiro e cosplay - Portal G",
@@ -616,84 +869,6 @@
    "assuntos": [],
    "pontos": 5,
    "hora": "06/12 18:19"
-  },
-  {
-   "titulo": "Fumar maconha pode aumentar risco de câncer, aponta nova avaliação científica - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOERQMDd4X05mZDM3YVdpb3Y4cWwtTnZaQmJIamhKZWNNWDNaQXRoUm5lWTdOQUgyOHlVbmsyZTdwdFhZUHVSY0pqWVAwWDBzVll4OFFHRGhNQTV5UC1vSTdxTE5zV1RwSWV4ZlVMVG9KaXhkR0NPdVR6NTRIbmIxYmdyWHJRWDZIaXpPbjdjQUVDRjlHSzZoY3RPNEpJbi1wLWZvLUdyRXdVWTk2Rkh3OHJrdzRxZw?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1796591716.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Tribuna de Jundiaí"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "06/12 18:15"
-  },
-  {
-   "titulo": "PT Classifica Como \"Retrocesso\" Decisão do STF Sobre Redução de Penas a Condenados por Ataques à Democracia em Janeiro de 2023 - Repórter Maceió",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOFpOT25tR2hTODVyOWl0M1djTXhZdTd6YnE4VHVZSmpOWmo2eGhxSjh3dmFYeUNyOXhUVDY3dkhSM1NDUHoyUjIxVFRnX1h5MENrVm8xUlZwVDlGXzdxdzd5RkZBN19rR095dTV5V2pzY3M5TjAycFFZWEw4TndqWkYxYTFIUC1uS1R2UjRia3VuVElCdnVtdFd5bGt0eE1qOGNDQWxpLXp6MmM4bkhuNm53ZWxmeGVGS1hUdHJCTXFQdzZFNXdmNFNzckZZV2lPRW5DMkozUWtpeTFUVFVyZVFtQ0RSZ1Ztbmpn?oc=5",
-   "fonte": "Repórter Maceió",
-   "quando": 1796591460.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Repórter Maceió"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:11"
-  },
-  {
-   "titulo": "PT critica maioria do STF a favor da Lei da Dosimetria e diz que redução de penas é retrocesso - Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeWVRMEpFSzVNdFZsdnR0cDljdVJiVGN2RDZRM21SU251TGxSZGhocFJXZmJRUnowdlhUUUE3VVpXUktVVXhhbV9EWmQ3N2lfdGg2VVN5V0VyTnJab3Fnd2ZhZ3hSWWlTSGFMUkYzT1BfdHdxWVZQUExLbDF3WTl1Q0w0cGdCUWJQYXlkSmhtdnVFaDY5T2NfeDFwT3lxSVFlcFlhcHMxUkUwcTRPS2taNzFYcV9Wc0J5UGRXU056a2RRQlJ4andjX1JfS0swS2FBQnJLdndCUlV0ekh2U3lLQ3l4TlFTTkh4S1BjOXBabTByS3lEbHhR?oc=5",
-   "fonte": "Tribuna do Sertão",
-   "quando": 1796591280.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Tribuna do Sertão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:08"
-  },
-  {
-   "titulo": "Milei volta a atacar Lula e critica discurso do presidente no Mercosul - Correio Braziliense",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdnlBS2s4WElyNVRRR3pSS2lFc1JXZjhKdlNYX2tqR3hCQmtWd1pZVGw1Q05zellLeEQ5Vm94RzIzQnczWTFEcVhwajdDSUNoRml0WU5SekVKaHFLaTdfWmtxcmQxQ1J6dEhhS0ZFSWR5Tjl1Ymp6S2NWYlNzMXBwc2pHTFFjTGplM2FESTlNMHJkTVQ4WV9oa1lBWnpBNWJDYVlsMFNXaEJyVjBSNlczeThBTmxIUUxad2FXWlFVYnoyWkQyMGFYSFRoSzZUdzNqZ0d0NEJ30gHWAUFVX3lxTE12eUFLazhYSXI1VFFHelJLaUVzUldmOEp2U1hfa2pHeEJCa1Z3WllUbDVDTnN6WUt4RDlWb3hHMjNCdzNZMURxWHBqN0NJQ2hGaXRZTlJ6RUpocUtpN19aa3FyZDFDUnp0SGFLRkVJZHlOOXVianpLY1ZiU3MxcHBzakdMUWNMamUzYURJOU0wcmRNVDhZX2hrWUFaekE1YkNhWWwwU1doQnJWMFI2VzN5OEFObEhRTFp3YVdaUVViejJaRDIwYVhIVGhLNlR3M2pnR3Q0Qnc?oc=5",
-   "fonte": "Correio Braziliense",
-   "quando": 1796590920.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Correio Braziliense"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:02"
-  },
-  {
-   "titulo": "Bolsonaristas ainda querem anistia e PT vê ‘retrocesso’ em maioria no STF para validar dosimetria - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZm05UTdsRVZJSTJBRHlMUEhXZ3J1TEF1dWJrLUNKNmRibWhRakIyNVBYSEwzZ3FFMTN5VUc1bTJjd1VzZDAtMnBWSWJQV1VDT3QyWTRXQzBoMVZVUXVwemFlMUhWajdvQk5obmtTeUMwOU1nd1lNWjFUcXMyMDN5LVo0UVJMeWFsb0dhYkV4WEJhQmFxMkVzejJaSmptaGNBTzgyTGs3cHhPRXZ1Y0EzbVpNTE11MkRJakR4ZE12cE12Y185a0cxY0R4R2jSAdIBQVVfeXFMUDFQYVVUbU1CY2EwSWJJeEU0NTFwcTQtaVoteDk3OUltcTJtRWVmLUMxZzlVclpQem5CdUxZd2Z2YTc4V2h0T0ZoZm9sWWxZVWJfcDdNN3gwZGhuUzdJNGt6T2F1SWN3b2NsUlQtbVlFc2Z6SkFqcXlnYjQyTmtFYmhISVpxUG43Yk81TmFSWUJqTHhfQkpZaHBfamdHZ19iQWUxcDNpUG5KdVdlR2ozcEhhaDJZblhaZ3RCYlRyWVpscVJwRlFGd2RfVWgxQTVqYU9n?oc=5",
-   "fonte": "Estadão",
-   "quando": 1796590915.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Estadão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 18:01"
   },
   {
    "titulo": "Pensionistas do governo de São Paulo têm férias e décimo-terceiro - Gazeta do Povo",
@@ -790,38 +965,8 @@
    "hora": "06/12 17:40"
   },
   {
-   "titulo": "Lula descarta cortes em saúde, educação e benefícios - Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZJRHd5c1oxOTJCVnB4UVJ1aVMxYTZBRHFUNTJTTndpMzNmdFdPSk9YUTdqRExZWm9qdFdpbFphSDZ0Y0hkWEdxeUFGckphTE1wRE4yT0VoUllYalgzYnlZY0JyUHB5eTMxVjhvNzg5UWQ5SkF3ODFUUWQ4S21tQkt0QjMxclRnbmpaMVZ0SkpXc3N4T0Flem44RHNoQjhlUy1jbng2ay1hNGUwSzk0ZjBzdGU?oc=5",
-   "fonte": "Tribuna do Sertão",
-   "quando": 1796589120.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Tribuna do Sertão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "06/12 17:32"
-  },
-  {
    "titulo": "JJ: Parlamento Regional se reúne com Artesp em Itatiba - sampi.net.br",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2Y2X3JGTW85NlBhaXBPOTl2MHdadDlYRkZwc0VNZkxxb2Z1VHlFYWpTZkhpbHlZX2l2QXJvbzJEdmtHTHRfTEJLSXgwQjhCOF9qYkpFanUtN1Jqd1NJakhvNk9xalRpdFdXMWQ0cFE0WWhhS2lGZ3BPamhaQlQ5c3JxLVNpNUZGRElVeE1Yc3VSME1oNVBWY0NzOS01MnZjc2lQT1ppUVFWT3Flb2ZBcE5WYw?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1796589000.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "06/12 17:30"
-  },
-  {
-   "titulo": "Parlamento Regional se reúne com Artesp em Itatiba - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX3dJYkZ5bFUtREdsTE92aFozRjJzcDdabWprRHhzUmRJNFBIQm84UTJ2WGJuUExaU2RILXJ5dWtCOWtjclk0VEZrU3piUmJTSGFPcnVMY3Qwa1BTeVF1YU0wcDBUV1lXR2xNUHpOZkJqVHN6S1g4SkVXaGxpWXAzZmNTZGVmLVRFN3phSlV4Tzh5YVJCRC1TcDFnTF9UY0JVcWM4ZV9MVGU1N2pYUi1DeG1QcTh3Q25x?oc=5",
    "fonte": "sampi.net.br",
    "quando": 1796589000.0,
    "categoria": "regiao",
@@ -848,6 +993,20 @@
    "hora": "06/12 17:26"
   },
   {
+   "titulo": "foto 15 - Cultura Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM19ubnIxNTl3eFlmS0c3RlVEM2NXRWNfdTZjVFY3VDZGaDByN0VUZGZRNkVyM3VXOFZxMjJjcmRuUnZCc1lfZUtyc0FTQTJoQkpUS1d4QUcyOElaVkV2YkRKSXZLcTJMaWxwSEF4OVRWQUJZSFZ2THFtMFRHc1RPcA?oc=5",
+   "fonte": "Cultura Jundiaí",
+   "quando": 1796586612.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Cultura Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "06/12 16:50"
+  },
+  {
    "titulo": "A 76 km de São Paulo, a cidade batizada em 1949 em homenagem à uva dos imigrantes italianos mantém a Festa da Uva desde 1948 - Correio Braziliense",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPczhyektwb1dMLU1Sb3Q0UThFRHdFT3AyZHpTWEpnRlZsRVZhUTRJcmk1Sm9VUEVMY1pLRFFSbnBxUXlXRUF4M0NBMVIwUklfYkwzUzBsdlo1SEJtdnVPdzh3WFR4SHlDM2VoMmNnLVRyeEh6bXEtNHM2dWRfdGdIODdOMmZ2VVROQUJBM2x1RWprMXpneExlOTZJWVlLemJxM0VrdkZfeWJZQVMwTjJteEpRNzhpMHJZbURGLUtnTzRDLU9BQ0I1Vzl0bDNWaW5wS3loTjVDTlFvaG5JNHdIY2RkZEFuMWN5YWpvUWE4WGJkWEhlUjVJVDc5NkdxS3M?oc=5",
    "fonte": "Correio Braziliense",
@@ -862,102 +1021,46 @@
    "hora": "06/12 16:50"
   },
   {
-   "titulo": "Veja a carta de despedida de Paulo Dantas após renúncia ao governo de Alagoas - GazetaWeb",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmdsNGNkZjRXYk93OF94em10ZzZ0bWVsLVFrTXpMUXAzb2dHeEJYTWh1SXBVa0F5UzN2OU9fYlNnMDlDblRtRVQ3dUd2ZjFFVjgwS0Q4Y2h1VzRxZmp5VFp2S3lpNUc4eUlSaEVBdWNJcGtCZ0pHcFprMnkxUXhzNHQ5Q2VwaENNVjlIVDg2YjBwR1V3VWpCcEdiOWkzRUhXNHJVdkZUaGVvZDR6TDl3VGpHQXpTTUtSX1E3QmxsSG11X0hxcGl30gHPAUFVX3lxTE4zNXk0YXgxZWhRZU5EankydUtRdHQ4MlAtR05hMHpZNmRPMndDd0xXbmtYN25ia0NHaEt3SW1LQVJVQlc2TDF5d0hVMTVSRWFGbl9BSFVOYXNQYndmVVhaeFB4MmwtQU5NbzEzUGtHZ0RoOHVhYXhuc1dNaEMzNnY1QzA5X0twWGFvRnZqTEJyNHE4VnBScW5rQ0J4RHdiemw0ay1CV1RYd21sOGZBWS1uSVplU2FEQVhueEwxWXduN3MyYW43cm9HWmtzVWVYVQ?oc=5",
-   "fonte": "GazetaWeb",
-   "quando": 1796596119.0,
+   "titulo": "Metrô em Taboão da Serra: veja quando a Linha 4-Amarela deve ficar pronta - Jornal SP Repórter News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWlSRG5iR2tJT21mZzFjRldmSXV2Nmc1a0dfenYtSTVQMTR6YkU2cExYVGQ0bnhfYXZ0azY5WVpnSE5Cb29JbnR4WHBsejZLdm5pWlM3NU1qejBlX3NDRVljeDBFOWpaUmozaWNyWVpaNE5abmxTdnYyR0JqNW5EbktjVG1ITVQ2RFh4LVduOUw4Ry1ZZWtfY05XMjN6UlNZZHBCbXkzSEFNZGItYVM5TnlfVWNJU09OX2ViaXdLUQ?oc=5",
+   "fonte": "Jornal SP Repórter News",
+   "quando": 1796616537.0,
    "categoria": "estado",
    "fontes": [
-    "GazetaWeb"
+    "Jornal SP Repórter News"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "06/12 19:28"
+   "hora": "07/12 01:08"
   },
   {
-   "titulo": "Paulo Dantas renuncia ao governo de Alagoas e divulga carta de despedida - GazetaWeb",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjRjdE9zTkZuOEZ2TDE1LVZEdXhsU05LZFRpd0dUY3cxOHNQbkRsR3VwZVBQMjJRUmQ2QWhsM1B2LWxQRVlmTzF5dEstaU9FUUhXeGdteFRFVTNldWozeWk5bkVJdFd1Mjh4TVVhOXFhb01tNFZIekV2dlFFekQ0bm5ON2FIYjAxUXVFZGZleXdnVFlwV3VFVm9adnZsMnY5MmVCSVgzcXhyNG82WkM4T2ExOU41RThKb2hDSVV6Q3PSAcgBQVVfeXFMT2EzYmlCcmtSR2RFWUlmazB3TlF4OHVOS01veHpnMEV3UHhCRVFvWEl3VHQzZmtMMFpPV1dpTGUtNlliQ1FULUp2STVvc2tLaUxqN295UjFIRTBrZVBfT0YzNkI1Z3pHTTBQMGpGVjA0eTlXNDhiN19Ja29fWmR6aXJ3WVZWVHdmZUxVd1ZTX1VPNU1tOXk4VEsyZWZYdzhVYzQxNEZwLUp6RUVqMm8xZFRyaTlrZnU4bW1aM1U4WFdiNGpOelktLU4?oc=5",
-   "fonte": "GazetaWeb",
-   "quando": 1796594371.0,
+   "titulo": "Governo de SP investe R$ 10,5 milhões em saúde em São Vicente - planetaosasco.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFBhSzEtVi0wR3R1S1VFUHd5ajF3UmQ1aWtqcFZvdm9wWmpDdUFDMlBEdDVOVWZMNTBSeGEyUFlYYks0LXFjNFZGV041cFFidEdNejNYbUpZM3FOWDJKV1FlbnFSdlp1S1FhR3BYLTZyNEg3WkpDQlZDcFpnUXluLXpETjFndGVtQ0VINmRDUnZIdmtNMlRCbk41UlM4WEhseWxKMVNzOEY?oc=5",
+   "fonte": "planetaosasco.com",
+   "quando": 1796613249.0,
    "categoria": "estado",
    "fontes": [
-    "GazetaWeb"
+    "planetaosasco.com"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "06/12 18:59"
+   "hora": "07/12 00:14"
   },
   {
-   "titulo": "BB alcança resultado histórico em avaliação socioambiental - O Repórter Regional",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2ZXSDBQVTEwLXhnZUVjSzFiS2RjMFFTczk0N0NTR3l3bUV3d2h3QkNtc2tLY1RwWGFvM2ticW4xTEMtbHdWTUN0YnFWZFJCNGM0UnlUOUZxZEFPVVZodERaQUY2RHBYOVA3UWZLUXJ1RWUwUzhqQ0F5TmZEcE9XdTVRR1kzYXBLaFhZRzhZTTRoWXZlOS1oWE9NaUw5c0M3M29XbVFheU5BdWpMTzI4?oc=5",
-   "fonte": "O Repórter Regional",
-   "quando": 1796592316.0,
+   "titulo": "Americana recebe veículo do Governo de SP para fortalecer ações do Fundo Social - Jornal Americanense",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWk0WjJwVE9yQWpWNXVhNUZEOWxPN1Mxekx2bjZxLW1wQjhDZ1ZOZGRBczJFV3VlbGxKMzhLUjF5UjY4WmNPaE5zLUUtWDMxSUk1ZnFIV01kU084RFJ0MlE2RHVZX09JU0pGb3F3amNTRll6aklZaFYwck91ejkwLUt1VlZFQ0g4QWRIR3lQZFJwVFhtWVFub25BUG5LeC00dnFYZFVkaktPaVJUeU1iXzB2SjZRN2ZIcG9hWnpkaw?oc=5",
+   "fonte": "Jornal Americanense",
+   "quando": 1796611585.0,
    "categoria": "estado",
    "fontes": [
-    "O Repórter Regional"
+    "Jornal Americanense"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "06/12 18:25"
-  },
-  {
-   "titulo": "Estado de São Paulo registra 1.871 casos de Covid-19 desde o início do ano - Itapira News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZTMzVi1PSHR2dEUycWFBTE1Ud3JIa1pQamVhNE02c1VkaVBoRTcxVS0xZTllN2FuNTMwREMwcWhmN0l2aFNKdVZpckdURTVsek5iazYyLTFNb3hIa184cW5yaVllWkVJdWpFSElVYWZzajU5RmFrTjdSMmo5WHNLZVFjeURDc2dpbjdZM045el9RTFdmM285eHkySHV5Y0liMXd4ZnFQV1pNUQ?oc=5",
-   "fonte": "Itapira News",
-   "quando": 1796592263.0,
-   "categoria": "estado",
-   "fontes": [
-    "Itapira News"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "06/12 18:24"
-  },
-  {
-   "titulo": "Governo de SP anuncia três novas Unidades de Saúde da Família e um Centro TEA em São Vicente - bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTm1KMDV0djZIZzE5b25tMW96ckREWUNXOE90Wi1rYmNmQl83RkNQeGlfNE5fTFk4bi04RkNXVVVMY0k4elRzQ3MxN2c2OHVkQWowMGtSWU9RdHF1amxTS1I1WDFSakRjaHFDeGVZSUtNbE9SWjhoWUFLVFNxS01penh4TkF1M3h0Qmg0Ymk3a2czcllOY19zeUJnOWE5RTBfMlBFS1VaQWE1bDN1NmtMTmluYi1KazZNZExZQjAxNzdBM1lVeXM5Y25zYlI?oc=5",
-   "fonte": "bra1.com.br",
-   "quando": 1796591400.0,
-   "categoria": "estado",
-   "fontes": [
-    "bra1.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "06/12 18:10"
-  },
-  {
-   "titulo": "A Prefeitura de São Paulo teria pago mais de R$ 1 milhão por serviços de manutenção na estrutura cenográfica de Natal da Avenida Paulista após um vendaval derrubar um Papai Noel de 6 metros, em dezembro de 2025. Segundo levantamento do Metrópo - Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vb1JDdXYwNXpqdDhBSFVXMXBPWm5aWmdwc3ZKTzR3MkZvVUV3QnhDQk4tekxaNUUwVUJLS1REQVZJRjBrNWxpdGtIQVJDdGR1YVE?oc=5",
-   "fonte": "Instagram",
-   "quando": 1796591312.0,
-   "categoria": "estado",
-   "fontes": [
-    "Instagram"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "06/12 18:08"
-  },
-  {
-   "titulo": "Governador em exercício acompanha reparos na adutora em Porto da Folha e reforça atenção do Governo de Sergipe à população - vamos adiante",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaXJtRmJOT0dldTNJZ3ZDNnNhTElGcGNfOVRnMlZPc29mTmlCdXVKRVY3bWZiVTBzMlh6U0dEZk5kVjFGY0lpZUJfYmROdmNZRGZmcXptalJnbUFXWHFUaFFLY0tTcmY0N1lvam5maWFKUEU5dkpPQzRWbWxad1c3dVUwTnNoSi1JOWJJNFBSZFpwTUNrdXFOOURNdXJab180XzdvQzdRQTdSVHpkSURKcGJhQmlVR1dSNDg3a3dwZllsRVFPaWxqeE4wYTA2TDFwTE5BeC1nWHlHbDAtR2F6Tnl2V3pIRGQwbEhIM2JiamdaeHJLeDRQZQ?oc=5",
-   "fonte": "vamos adiante",
-   "quando": 1796590983.0,
-   "categoria": "estado",
-   "fontes": [
-    "vamos adiante"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "06/12 18:03"
+   "hora": "06/12 23:46"
   }
  ]
 }
