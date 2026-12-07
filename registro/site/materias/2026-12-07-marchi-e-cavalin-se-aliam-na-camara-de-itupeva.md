@@ -25,7 +25,7 @@ Em janeiro de 2025, já como vereador, Marchi derrotou Farali por 8 votos a 5 e 
 - **Márcio Gallo (3 votos):** Duzinho, Josi Moura e Márcio Gallo.
 - **Jota Junior (1 voto):** ele mesmo.
 
-Mesa eleita: presidente César Farali; vice-presidente Marcão Marchi; 1º secretário Ju Albuquerque; 2º secretário Juba.
+Mesa eleita: presidente César Farali; vice-presidente Marcão Marchi; 1ª secretária Ju Albuquerque; 2º secretário Juba.
 
 O espaço está aberto para o posicionamento de Marcão Marchi e Rogério Cavalin.
 

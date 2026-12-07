@@ -25,7 +25,7 @@ Farali é do MDB, partido do prefeito Rogério Cavalin. O voto de Marchi, que de
 
 - Presidente: César Farali
 - Vice-presidente: Marcão Marchi
-- 1º secretário: Ju Albuquerque
+- 1ª secretária: Ju Albuquerque
 - 2º secretário: Juba
 
 ## Contexto
