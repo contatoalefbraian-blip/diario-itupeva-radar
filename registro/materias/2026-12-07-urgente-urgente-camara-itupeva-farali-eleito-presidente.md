@@ -11,7 +11,7 @@ foto_credito: "Foto: reprodução/redes sociais"
 foto_alt: "Homem sorrindo em uma sala, com camisa azul, porta-retratos sobre a mesa ao fundo"
 ---
 
-O vereador César Farali (MDB) foi eleito presidente da Câmara Municipal de Itupeva nesta segunda-feira (7), em sessão extraordinária realizada por volta das 10h. Ele recebeu 8 votos. O vereador Marcão Marchi (PSD), atual presidente da Casa, foi eleito vice-presidente.
+O vereador César Farali (MDB) foi eleito presidente da Câmara Municipal de Itupeva para o biênio 2027–2028 nesta segunda-feira (7), em sessão extraordinária realizada por volta das 10h. Ele recebeu 8 votos. O vereador Marcão Marchi (PSD), atual presidente da Casa, foi eleito vice-presidente.
 
 ## Como foi a votação
 
