@@ -6,7 +6,7 @@ editoria: Política
 cidade: Itupeva
 urgente: false
 slug: mesa-diretora-camara-itupeva-2027-2028
-foto: /fotos/2026/12/mesa-diretora-camara-itupeva-2027-2028.jpg
+foto: /fotos/2026/12/mesa-diretora-camara-itupeva-2027-2028-16x9.jpg
 foto_credito: "Fotos: reprodução/redes sociais"
 foto_alt: "Montagem com as fotos de César Farali, Marcão Marchi, Ju Albuquerque e Juba, com nome e cargo de cada um"
 ---
