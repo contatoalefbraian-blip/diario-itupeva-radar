@@ -1,5 +1,5 @@
 ---
-titulo: "Itupevana campeã paulista de futsal vai disputar Mundial em Foz do Iguaçu"
+titulo: "Itupevense campeã paulista de futsal vai disputar Mundial em Foz do Iguaçu"
 subtitulo: "Ágatha Caroline, do Taboão Magnus, joga a Copa Mundo do Futsal Sesc Menores de 14 a 19 de dezembro"
 data: 2026-12-08T12:32:00-03:00
 editoria: Esportes
