@@ -26,7 +26,18 @@ Desde 11/11/2026 (economia de créditos), o texto é revisado uma vez só, com o
 3. **Imagem:** post sem foto ou com ícone é barrado sempre (regra de 15/11/2026); imagem ilustrativa precisa ter relação clara com a notícia; nada chocante (corpo, sangue, ferido); o corte não esconde o essencial nem deixa algo fora de contexto; crédito presente na arte e na legenda; marca d'água e logo de terceiros mantidos; ilustrativa marcada como "Imagem ilustrativa" e que não pareça o fato real.
 4. **Verdade:** manchete e subtítulo prometem só o que o texto entrega; números, datas e nomes batem com a fonte; fonte citada com link.
 5. **Política:** crítica com fato e o outro lado citado, valendo para qualquer governo ou partido.
-6. **Marca:** padrão visual da Dê, sem erro de português, no máximo 1 manchete chamativa por dia, sem repetir pauta dos últimos 3 dias.
+6. **Marca:** padrão visual da Dê, sem erro de português, gentílico conferido com a lista do manual do Ultron (itupevense, jundiaiense, louveirense; nunca "itupevana"), no máximo 1 manchete chamativa por dia, sem repetir pauta dos últimos 3 dias.
+
+## Posts pedidos pelo Alef na conversa (regra de 08/12/2026)
+
+Mesmo quando o Alef manda "reescreva e poste", o post passa por você antes de ir para a fila. A revisão é uma passada separada da escrita, feita depois que a arte está pronta, com o checklist acima e esta conferência rápida, item por item, no título, no subtítulo da arte e na legenda:
+
+- gentílicos e nomes de cidades;
+- nomes próprios e cargos (iguais à fonte);
+- números, datas e horários;
+- crédito da foto e fonte.
+
+Se algo não bate, corrija antes de publicar e conte ao Alef em uma linha. A aprovação do Alef vale para a pauta; a revisão é sua.
 
 ## Decisão
 

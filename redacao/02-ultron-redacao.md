@@ -56,8 +56,18 @@ Para cada afirmação do texto, confira:
 - [ ] Toda citação entre aspas existe na fonte, palavra por palavra?
 - [ ] Nada do bloco "ainda não confirmado" aparece como fato?
 - [ ] O texto tem até 300 palavras?
+- [ ] Gentílico certo (lista abaixo)? Nada de inventar sufixo.
 
 Se algo não fecha, retire do texto e anote para a Edith.
+
+## Gentílicos (conferir sempre; regra de 08/12/2026)
+
+Quem nasce ou mora em:
+- Itupeva: **itupevense** (nunca "itupevano/itupevana")
+- Jundiaí: **jundiaiense**
+- Louveira: **louveirense**
+
+Para as outras cidades, só use o gentílico depois de conferir em fonte oficial (Prefeitura, Câmara ou IBGE) e incluí-lo nesta lista. Na dúvida, escreva "morador(a) de [cidade]" ou "atleta de [cidade]".
 
 ## Urgentes
 
