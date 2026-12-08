@@ -162,3 +162,4 @@
 | 2026-12-08 | imediato (Alef) | REFIS 2026 Itupeva (adesão até 31/03/2027) | Prefeitura de Itupeva (texto de 23/10) e Diário Oficial | aprovado pelo Alef; imagem: arte da Prefeitura |
 | 2026-12-08 | 18h (edição das 18h, definida pelo Alef) | Corrida Encantada: 650 inscritos, fecha 4 corridas de 2026 | Prefeitura de Itupeva; resultado Raveli Sports | aprovado pelo Alef. Nome usado: "Corrida Encantada" (troféus e pórtico), não "Encanta" do texto da Prefeitura. Se a rotina das 18h colocar outro post, este tem prioridade |
 | 2026-12-08 | 19h (Alef) | Vôlei Sub-21 de Itupeva 3º na Copa Itatiba | Prefeitura de Itupeva | aprovado pelo Alef |
+| 2026-12-08 | 21h (Alef) | Jundiaí: 74 ônibus novos no domingo (13) | Prefeitura de Jundiaí | aprovado pelo Alef. "Maior renovação da história" do release não usado (sem dado comparativo). 21h fica fora da janela do publicador: disparo manual |
