@@ -164,3 +164,4 @@
 | 2026-12-08 | 19h (Alef) | Vôlei Sub-21 de Itupeva 3º na Copa Itatiba | Prefeitura de Itupeva | aprovado pelo Alef |
 | 2026-12-08 | 21h (Alef) | Jundiaí: 74 ônibus novos no domingo (13) | Prefeitura de Jundiaí | aprovado pelo Alef. "Maior renovação da história" do release não usado (sem dado comparativo). 21h fica fora da janela do publicador: disparo manual |
 | 2026-12-08 | republicado (Alef) | Ágatha: post refeito com "Itupevense" | — | Alef apagou o post anterior ("Itupevana") no IG e FB; Story antigo pode seguir no ar até expirar |
+| 2026-12-09 | 9h | horário vazio: nenhuma pauta com foto adequada e fonte confirmada | radar parado desde 08/12 23h; sites da Prefeitura e G1 bloqueados na sessão; 2 buscas não confirmaram atropelamento em Itupeva (poptvweb, fora da lista) | Jogos Escolares (Prefeitura): só foto ilustrativa sem relação (crianças de outro lugar, sala antiga); G1 Tietê: foto de apresentadora de estúdio | não publicado; Alef avisado |
