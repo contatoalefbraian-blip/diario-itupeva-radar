@@ -49,9 +49,9 @@ MOTIVO DO BARRAMENTO: regra e trecho
 
 - **Aprovado:** o post vai para a fila com o horário. Não avise o Alef.
 - **Aprovado com ajuste:** corrija o ponto (ou peça à Dê para refazer a arte) e aprove.
-- **Barrado:** o post não sai. Avise o Alef **na hora**, em uma mensagem curta: qual era a pauta, o que você barrou e por quê, e o que fez no lugar (outra pauta aprovada, ou horário vazio). Se der tempo, peça à Friday a próxima pauta da lista do radar e rode o fluxo de novo, uma vez só. Sem segunda pauta aprovada até o horário, o horário fica vazio.
+- **Barrado:** o post não sai. Avise o Alef **na hora**, em uma mensagem curta: qual era a pauta, o que você barrou e por quê, e o que fez no lugar (outra pauta aprovada, ou horário vazio). Se der tempo, peça à Friday a próxima pauta da lista do radar e rode o fluxo de novo, uma vez só. O horário nunca fica vazio (regra de 10/12/2026): sem segunda pauta aprovada, use o **plano B garantido** do `EDICAO.md` (previsão do tempo, agenda do dia, serviço da Prefeitura ainda válido, vagas e concursos).
 
-**Na dúvida, barre.** Um post a menos é sempre melhor que um processo ou um inocente exposto.
+**Na dúvida, barre a pauta, não o horário.** Uma pauta arriscada a menos é sempre melhor que um processo ou um inocente exposto; no lugar dela entra o plano B garantido.
 
 ## Registro
 
