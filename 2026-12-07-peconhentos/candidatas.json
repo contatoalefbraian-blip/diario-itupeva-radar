@@ -1,0 +1,71 @@
+{
+ "pedido": {
+  "id": "2026-12-07-peconhentos",
+  "termos": [
+   "escorpião amarelo Tityus serrulatus",
+   "scorpion Tityus serrulatus",
+   "aranha marrom Loxosceles"
+  ],
+  "evitar": [
+   "morto",
+   "picada",
+   "ferimento"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Tityus serrulatus (Buthidae) (22768698194).jpg",
+   "descricao": "Local: Araçatuba/SP - Brasil Parque da Fazenda do Estado Bioma: Mata Atlântica Acessórios: Tripé + Cabo Disparador Remoto",
+   "tamanho": "1200x800",
+   "termo": "escorpião amarelo Tityus serrulatus",
+   "credito": "Foto: José Roberto Peruca from Araçatuba/SP, Brasil / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Tityus_serrulatus_(Buthidae)_(22768698194).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Tityus Serrulatus.jpg",
+   "descricao": "Escorpião amarelo",
+   "tamanho": "1321x1584",
+   "termo": "escorpião amarelo Tityus serrulatus",
+   "credito": "Foto: Rsismoreira / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Tityus_Serrulatus.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Tityus serrulatus - Vitor Corrêa Dias - 344354886.jpeg",
+   "descricao": "Tityus serrulatus, Espírito Santo, BR, 2023-12-28 (iNaturalist).",
+   "tamanho": "1600x1071",
+   "termo": "escorpião amarelo Tityus serrulatus",
+   "credito": "Foto: Vitor Corrêa Dias / Wikimedia Commons (CC BY 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Tityus_serrulatus_-_Vitor_Corr%C3%AAa_Dias_-_344354886.jpeg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Tityus serrulatus 260138359.jpg",
+   "descricao": "Brazilian Yellow Scorpion (Tityus serrulatus)",
+   "tamanho": "1600x1120",
+   "termo": "escorpião amarelo Tityus serrulatus",
+   "credito": "Foto: Márcia Cristina Martins da Silva / Wikimedia Commons (CC BY 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Tityus_serrulatus_260138359.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Tityus serrulatus 229452544.jpg",
+   "descricao": "Brazilian Yellow Scorpion (Tityus serrulatus)",
+   "tamanho": "1600x1202",
+   "termo": "escorpião amarelo Tityus serrulatus",
+   "credito": "Foto: Alexandre S. Michelotto / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Tityus_serrulatus_229452544.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Tityus serrulatus 260138399.jpg",
+   "descricao": "Brazilian Yellow Scorpion (Tityus serrulatus)",
+   "tamanho": "1600x1152",
+   "termo": "escorpião amarelo Tityus serrulatus",
+   "credito": "Foto: Márcia Cristina Martins da Silva / Wikimedia Commons (CC BY 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Tityus_serrulatus_260138399.jpg"
+  }
+ ]
+}

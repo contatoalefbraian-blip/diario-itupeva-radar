@@ -1,0 +1,20 @@
+{
+ "pedido": {
+  "id": "2026-12-02-12h",
+  "termos": [
+   "tempestade chuva forte cidade São Paulo",
+   "chuva forte ruas guarda-chuva Brasil",
+   "storm clouds Brazil city rain"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "enchente",
+   "alagamento",
+   "funeral",
+   "ferido"
+  ]
+ },
+ "candidatas": []
+}

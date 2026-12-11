@@ -1,0 +1,71 @@
+{
+ "pedido": {
+  "id": "2026-12-09-cinema-pipoca",
+  "termos": [
+   "pipoca cinema",
+   "popcorn cinema",
+   "sala de cinema poltronas"
+  ],
+  "evitar": [
+   "logo",
+   "marca",
+   "pessoa"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "16ª Mostra de Cinema de Tiradentes (8415228550).jpg",
+   "descricao": "Cortejo das Oficinas. 16ª Mostra de Cinema de Tiradentes reúne público, realizadores, produtores e interessados em cinema em geral para 10 dias de atividades relacionadas produção, difusão e circulaçã",
+   "tamanho": "1600x1067",
+   "termo": "pipoca cinema",
+   "credito": "Foto: overmundo / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:16%C2%AA_Mostra_de_Cinema_de_Tiradentes_(8415228550).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "16ª Mostra de Cinema de Tiradentes (8414078811).jpg",
+   "descricao": "Cortejo das Oficinas. 16ª Mostra de Cinema de Tiradentes reúne público, realizadores, produtores e interessados em cinema em geral para 10 dias de atividades relacionadas produção, difusão e circulaçã",
+   "tamanho": "1600x1067",
+   "termo": "pipoca cinema",
+   "credito": "Foto: overmundo / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:16%C2%AA_Mostra_de_Cinema_de_Tiradentes_(8414078811).jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "16ª Mostra de Cinema de Tiradentes (8414131945).jpg",
+   "descricao": "Cortejo das Oficinas. 16ª Mostra de Cinema de Tiradentes reúne público, realizadores, produtores e interessados em cinema em geral para 10 dias de atividades relacionadas produção, difusão e circulaçã",
+   "tamanho": "1600x1067",
+   "termo": "pipoca cinema",
+   "credito": "Foto: overmundo / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:16%C2%AA_Mostra_de_Cinema_de_Tiradentes_(8414131945).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "16ª Mostra de Cinema de Tiradentes (8414131861).jpg",
+   "descricao": "Cortejo das Oficinas. 16ª Mostra de Cinema de Tiradentes reúne público, realizadores, produtores e interessados em cinema em geral para 10 dias de atividades relacionadas produção, difusão e circulaçã",
+   "tamanho": "1600x1067",
+   "termo": "pipoca cinema",
+   "credito": "Foto: overmundo / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:16%C2%AA_Mostra_de_Cinema_de_Tiradentes_(8414131861).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Cinema popcorn bucket.jpg",
+   "descricao": "Cinema popcorn bucket",
+   "tamanho": "1600x1531",
+   "termo": "popcorn cinema",
+   "credito": "Foto: مانفی / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Cinema_popcorn_bucket.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Dune infamous popcorn bucket.jpg",
+   "descricao": "The Dune 2 Popcorn Bucket",
+   "tamanho": "1600x2133",
+   "termo": "popcorn cinema",
+   "credito": "Foto: ThatRebelGirl / Wikimedia Commons (CC BY 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Dune_infamous_popcorn_bucket.jpg"
+  }
+ ]
+}

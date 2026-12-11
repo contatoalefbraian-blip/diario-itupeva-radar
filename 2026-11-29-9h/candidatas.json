@@ -1,0 +1,73 @@
+{
+ "pedido": {
+  "id": "2026-11-29-9h",
+  "termos": [
+   "Receita Federal Brasil sede",
+   "Ministério da Fazenda Brasília fachada",
+   "nota fiscal eletrônica",
+   "Brazilian tax reform"
+  ],
+  "evitar": [
+   "politico",
+   "protest",
+   "corpo",
+   "criança"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Prédio Conselheiro Mafra.jpg",
+   "descricao": "This is a photo of a monument in Brazil identified by the ID",
+   "tamanho": "1600x1091",
+   "termo": "Receita Federal Brasil sede",
+   "credito": "Foto: Ester Priscila Buzzatti / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_Conselheiro_Mafra.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Casa da Alfândega Este.jpg",
+   "descricao": "This is a photo of a monument in Brazil identified by the ID",
+   "tamanho": "1600x1067",
+   "termo": "Receita Federal Brasil sede",
+   "credito": "Foto: Danilo Alves Milhome / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Casa_da_Alf%C3%A2ndega_Este.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Casa da Alfândega Oeste.jpg",
+   "descricao": "This is a photo of a monument in Brazil identified by the ID",
+   "tamanho": "1600x1067",
+   "termo": "Receita Federal Brasil sede",
+   "credito": "Foto: Danilo Alves Milhome / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Casa_da_Alf%C3%A2ndega_Oeste.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "WIKI 2016 FINAL-28.jpg",
+   "descricao": "This is a photo of a monument in Brazil identified by the ID",
+   "tamanho": "1600x2400",
+   "termo": "Receita Federal Brasil sede",
+   "credito": "Foto: Rafael Rafick dos Santos Gomide de Sousa / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:WIKI_2016_FINAL-28.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "WIKI 2016 FINAL-29.jpg",
+   "descricao": "This is a photo of a monument in Brazil identified by the ID",
+   "tamanho": "1600x1067",
+   "termo": "Receita Federal Brasil sede",
+   "credito": "Foto: Rafael Rafick dos Santos Gomide de Sousa / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:WIKI_2016_FINAL-29.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "WIKI 2016 FINAL-30.jpg",
+   "descricao": "This is a photo of a monument in Brazil identified by the ID",
+   "tamanho": "1600x1067",
+   "termo": "Receita Federal Brasil sede",
+   "credito": "Foto: Rafael Rafick dos Santos Gomide de Sousa / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:WIKI_2016_FINAL-30.jpg"
+  }
+ ]
+}
