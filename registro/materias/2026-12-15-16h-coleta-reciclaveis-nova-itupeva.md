@@ -1,7 +1,7 @@
 ---
 titulo: "Morador relata coleta de recicláveis incompleta na Nova Itupeva"
 subtitulo: Relato chegou ao Diário nesta terça (15); Prefeitura e a empresa responsável pelo serviço ainda não foram ouvidas
-data: 2026-12-15T19:47:00-03:00
+data: 2026-12-15T16:45:00-03:00
 editoria: Geral
 cidade: Itupeva
 urgente: false
