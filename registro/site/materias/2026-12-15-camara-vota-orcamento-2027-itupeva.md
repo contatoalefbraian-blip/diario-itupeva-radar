@@ -10,7 +10,7 @@ foto: /fotos/2026/12/camara-vota-orcamento-2027-itupeva.jpg
 foto_credito: "Foto: reprodução/redes sociais"
 foto_alt: Fachada da Câmara Municipal de Itupeva, com o letreiro "Câmara Municipal", portão de grade e bandeiras ao lado
 ---
-Os vereadores de Itupeva votam nesta terça-feira (15), às 19h, o orçamento da cidade para 2027. O projeto de lei 1.863, da Prefeitura, prevê R$ 836 milhões e recebeu 44 emendas, segundo a Ordem do Dia da 21ª Sessão Ordinária.
+Os vereadores de Itupeva votam nesta terça-feira (15), às 19h, o orçamento da cidade para 2027. O projeto de lei 1.863, da Prefeitura, prevê R$ 836 milhões e recebeu 44 emendas, segundo a pauta da sessão.
 
 **Para onde vai o dinheiro.** A educação fica com R$ 211,9 milhões, 33,8% dos impostos (mínimo de 25%), e a saúde, com R$ 189,6 milhões, 27,1% (mínimo de 15%). O projeto também prevê R$ 42,3 milhões em empréstimos para vias novas, recape e a sede da Guarda Municipal.
 
