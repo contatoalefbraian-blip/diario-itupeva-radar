@@ -1,11 +1,10 @@
 ---
 titulo: "Piloto de Itupeva conquista a Copa Bandoleros de Kart 2026"
 subtitulo: Romeu Escanhoela levou o título geral e o do 1º turno, depois de sete anos longe das pistas
-data: 2026-12-15T22:40:00-03:00
+data: 2026-12-15T20:05:00-03:00
 editoria: Esportes
 cidade: Itupeva
 urgente: false
-rascunho: true
 slug: piloto-itupeva-campeao-copa-bandoleros-kart
 foto: /fotos/2026/12/piloto-itupeva-campeao-copa-bandoleros-kart.jpg
 foto_credito: "Foto: reprodução/redes sociais"
