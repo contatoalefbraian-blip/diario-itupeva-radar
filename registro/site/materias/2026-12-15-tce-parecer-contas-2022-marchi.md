@@ -1,7 +1,7 @@
 ---
 titulo: "TCE mantém parecer contrário às contas de 2022 do ex-prefeito Marcão Marchi"
 subtitulo: Pleno negou o recurso em novembro de 2025; tribunal apontou falhas em encargos sociais, previdência dos servidores, recursos humanos e creches
-data: 2026-12-15T12:00-03:00
+data: 2026-12-16T07:00-03:00
 editoria: Política
 cidade: Itupeva
 urgente: false
