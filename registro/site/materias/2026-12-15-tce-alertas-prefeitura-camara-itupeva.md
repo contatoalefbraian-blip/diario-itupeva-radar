@@ -7,8 +7,8 @@ cidade: Itupeva
 urgente: false
 slug: tce-alertas-prefeitura-camara-itupeva
 foto: /fotos/2026/12/tce-alertas-prefeitura-camara-itupeva.jpg
-foto_credito: "Fotos: g1 (Rogério Cavalin) e redes sociais (Marco Antonio Marchi)"
-foto_alt: Montagem com o prefeito Rogério Cavalin, à esquerda, e o presidente da Câmara, Marco Antonio Marchi, à direita
+foto_credito: "Fotos: g1 (Rogério Cavalin) e Câmara Municipal de Itupeva"
+foto_alt: O prefeito Rogério Cavalin, à esquerda, e a fachada da Câmara Municipal de Itupeva, à direita
 ---
 O Tribunal de Contas do Estado de São Paulo (TCE-SP) emitiu 15 relatórios de alerta para Itupeva em 2026, segundo o Portal da Transparência do tribunal. São 6 para a Prefeitura, 4 sobre a previdência dos servidores (no processo da Prefeitura) e 5 para a Câmara. O levantamento foi divulgado primeiro pelo Itupeva Agora.
 
