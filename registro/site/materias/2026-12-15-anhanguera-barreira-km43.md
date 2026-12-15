@@ -2,7 +2,7 @@
 titulo: Barreira cai e fecha a Anhanguera entre Jundiaí e Cajamar
 subtitulo: Pista sentido capital ficou bloqueada no km 43; chuva da madrugada também alagou o trecho
 data: 2026-12-15T12:05-03:00
-editoria: Trânsito
+editoria: Geral
 cidade: Jundiaí
 urgente: false
 slug: anhanguera-barreira-km43

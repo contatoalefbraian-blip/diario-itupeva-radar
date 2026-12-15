@@ -2,7 +2,7 @@
 titulo: "Recesso de fim de ano: veja o que abre e o que fecha em Itupeva"
 subtitulo: Prefeitura informa o funcionamento dos serviços de 19 de dezembro a 3 de janeiro; atividades voltam em 4 de janeiro
 data: 2026-12-15T18:00-03:00
-editoria: Serviço
+editoria: Geral
 cidade: Itupeva
 urgente: false
 slug: recesso-fim-de-ano-prefeitura-itupeva
