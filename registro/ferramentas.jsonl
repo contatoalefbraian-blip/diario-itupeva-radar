@@ -5,3 +5,4 @@
 {"quando": "2026-12-17T13:13:58.982466+00:00", "acao": "baixar", "alvo": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100003065932225", "resultado": [{"arquivo": "registro/baixadas/loa-jota-junior.jpg", "ok": true}]}
 {"quando": "2026-12-17T13:23:53.794409+00:00", "acao": "baixar", "alvo": "http://200.233.153.209:8091/sapl/sapl_documentos/parlamentar/fotos/8_foto_parlamentar", "resultado": [{"arquivo": "registro/baixadas/loa-jota-junior.jpg", "ok": true}]}
 {"quando": "2026-12-17T13:24:17.408257+00:00", "acao": "baixar", "alvo": "http://200.233.153.209:8091/sapl/sapl_documentos/parlamentar/fotos/21_foto_parlamentar", "resultado": [{"arquivo": "registro/baixadas/loa-primo-hortensia.jpg", "ok": true}]}
+{"quando": "2026-12-17T13:24:41.248427+00:00", "acao": "baixar", "alvo": "https://tribunadejundiai.com.br/wp-content/uploads/2025/09/hospital-itupeva.jpeg", "resultado": [{"arquivo": "registro/baixadas/loa-hospital-itupeva.jpg", "ok": true}]}
