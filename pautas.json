@@ -1,105 +1,57 @@
 {
- "gerado": "17/12/2026 10:36",
- "desde": "17/12/2026 07:35",
+ "gerado": "17/12/2026 12:40",
+ "desde": "17/12/2026 10:35",
  "pautas": [
   {
-   "titulo": "Defesa Civil vistoria pontos atingidos pela chuva e queda de barreira em Jundiaí - G1",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQXV5YnQ1TURkNldIUnAxLWd3U2Uxckt6dEh3SzJOZnZqMXZieVZTQnFpNHBzMjE2bC1FVGI5V1lUY0JjOTdoZkNhajIwSEI0WDBJOTFCdEFQbTdYVHNGMHBOaElJdHZWbklPT2duVFdYSHBYY2JKdUlWX1R0dERXYW9qcWdrTmduY0Z6azVzNFpfX09UYzROeGRzT044SlR4b0xyUUt2V2tBLVJOVnUtelJXWHZpem9ockVRWDZyNXdJdW5sRUJ6bDBwNGhHcVY3ejU5YUNsblFTQ3JkbWF5VHRxM2NSMTNlU0IwUnhMSGZBelM2STFnaWtqUdIBigJBVV95cUxNZDB1NTMyQ2k2Yi0xdzVKN0F6VmFxbnNHaVg0djFsOFBvR1Npa29FalF2TzBMcFBITE1WZ3RGZFZLY0hodXZkRjJjcWJzV3BuU3F6VzFkd3dsMG51d2RPSGJGOHJfSzZZOTdONEFUUlRkNm5qc3ZDc3k5N21fQ2xfVGF4b3RYVnFnZzROOVppVkxZS21uSnZ2bDRJazd6R0p5YkpwbU4xU285WTF6dzloc1ZrZTlmN0UyXy1aYmxTcDk1bWFDSnlVNzZkQmFEdkRTVmpfNEM3ZGdEenY5UXRPRUZIUG9IWjRlYjE3ZGp2bmNoaHJZT2NkVzdpRVBfMXJxNnNXN2V0bVhrUQ?oc=5",
-   "fonte": "G1",
-   "quando": 1797507511.0,
-   "categoria": "regiao",
+   "titulo": "Acidente com caminhões na Via Anhanguera deixa um morto e três feridos, em SP - Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMXV4ZFhPZ1h2UTZBU21FOUxqdy1yUDlnYkZjaTAtaDN0ekxnd0Y5S2xiQXZ3MVNjSzJoM2pnOWEzcTdJV2N4Y0FiZENIb1pZRjliX2EwVXZxaXR0bjBfbWVpSmdZQWNUX2FEZGRhUlEwZVZXN2dqV2dld2RNYWtEVVpsTk8xbzltcFlicVE3Q3NfT2tUU1pGcTNyYjB0T2l3QlF3?oc=5",
+   "fonte": "Estradas",
+   "quando": 1797521473.0,
+   "categoria": "estado",
    "fontes": [
-    "G1"
-   ],
-   "urgente": true,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 14,
-   "hora": "17/12 08:38",
-   "foto": "9298d079d480.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/itapetininga-regiao/videos-bom-dia-cidade/video/defesa-civil-vistoria-pontos-atingidos-pela-chuva-e-queda-de-barreira-em-jundiai-15341618.ghtml"
-  },
-  {
-   "titulo": "JJ: Engavetamento na Anhanguera causa uma morte e interdita faixas - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLU5NUU1GOXZrX0RhOHp3eGgtQ19rTTVFZzBTVTlmV2ZwekdiZDhVQ0Frb09CbnpTcjVNM1VoTERaZHJLbVZMUVdaMFoySVNzR01vM1NWamxJei1oR204N0l5T19oMXFOMUxjaGVKaTVpZ3hCVDN0a3VkSXVIRWpLRjhZd1V2Nko0TjRKRm91UTgwYWtnUXJYQ3BnTVd0NHFleFZ4Q1RzWHVfUi16UTZyakxtMkFaMVlmNVF2VzNjMkpkQQ?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797508518.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
+    "Estradas"
    ],
    "urgente": true,
    "assuntos": [
     "transito"
    ],
-   "pontos": 12,
-   "hora": "17/12 08:55",
-   "foto": "2a5a50b423e3.jpg",
+   "pontos": 10,
+   "hora": "17/12 12:31",
+   "foto": "32848a71949d.jpg",
+   "credito": "Foto: Estradas",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://estradas.com.br/acidente-com-caminhoes-na-via-anhanguera-deixa-um-morto-e-tres-feridos-em-sp/"
+  },
+  {
+   "titulo": "JJ: Pai fratura o fêmur e a filha, a tíbia, em acidente em Jundiaí - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3I4amFpVDRMZlJlNExVelFJaHA3Y2Faa3Rxa0ZQV3F0NTVSd2lCcUFPM3pQTWdsakVBR3poMk9PM2h6MFZrekJJTkJxR25POFBydTVPNjdHMFBSZFJ2MFZweFk1OW9EZmxrcFE5QTdyOTFCRVlOcFJQcXFHcXFKdUZGVS0yUTlqM2RfeFB3c1dsN3dsSVVNS0VqbktReHlnVnFENDlhbm9NeHNLNWlOcEpWaWVJVWRwUVM5cXFhTQ?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797520059.0,
+   "categoria": "regiao",
+   "fontes": [
+    "sampi.net.br"
+   ],
+   "urgente": true,
+   "assuntos": [],
+   "pontos": 10,
+   "hora": "17/12 12:07",
+   "foto": "7356211cad53.jpg",
    "credito": "Foto: sampi.net.br",
    "foto_tipo": "materia",
    "foto_tamanho": "1200x800",
    "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3025958/jundiai/2026/12/engavetamento-na-anhanguera-causa-uma-morte-e-interdita-faixas"
+   "materia_url": "https://sampi.net.br/jundiai/noticias/3025993/jundiai/2026/12/pai-fratura-o-femur-e-a-filha-a-tibia-em-acidente-em-jundiai"
   },
   {
-   "titulo": "Jundiaí terá quinta-feira (17) de chuva e alerta amarelo para tempestades - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ1JHSzROVWJ4RVpGeUNDSzNOQ2I3VXBGdVhqOHZJNTBhanFzTk1sTGJHaTNaMGs1ZFh4bzl2aHl6eXZ6SXZ3NGVhM1RmVmpZd2pOZFVHYWlyUDhfaDhjYWkyRlRfRktUY04zMGdpemRfVko1WUN1OFhNaGtOa0s0VG90Z2FfTnY2VV9kZGVTR1pYbE0?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1797507939.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Tribuna de Jundiaí"
-   ],
-   "urgente": true,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 12,
-   "hora": "17/12 08:45",
-   "foto": "a998ea50fca7.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/alerta-tempestade-jundiai-17-de-dezembro/"
-  },
-  {
-   "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas - A Gazeta News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUFvNGlEUDFOZlBza0p4OF92NExVRHhtcGlfX2NVRmxmUUE2RzJxMHBnZll3bkZTMi1CdTktS0pFRnNIZGZIczVzaEhwV3JKSHRsQzJuVER3eE9XMldvQWZlRWp3RXJoZnVWZHVXa1EzNWxmTXlsVTBxNzN4S2dJRGd4SnFHY25MS0UxU09OMTNXMnJ5YjBlWERzQ0xBLVU0OHhLSU1HYw?oc=5",
-   "fonte": "A Gazeta News",
-   "quando": 1797507040.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "A Gazeta News",
-    "Vila Rica News",
-    "vamos adiante"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 11,
-   "hora": "17/12 08:30",
-   "foto": "f59ae5c8e119.jpg",
-   "credito": "Foto: A Gazeta News",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x800",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.agazetanews.com.br/2026/12/17/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas/"
-  },
-  {
-   "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa - G1",
+   "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa no próximo mandato - G1",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDAxdmlPMUdDMWNQMmI3YjV5NGVJTzZBRS0xd1NEUzJTQjFCMkRfSzFVemMyTm9SdmIzWkV0N1p1OW94NWVpMFF1c0pDT05GaGdEc21Fd244NUtHVW5FOXBYN2hjUVlxTDdxZGpGU1N6Wmx6dzh6NWxkUkRfWDRwT2sycXBZUmowcTBLZ241ckEycklheFliMHUtTXo4cGEtWkxrUzNRNTNMNGVhRnfSAbwBQVVfeXFMUG1GRUNsdFMxak1lanFnNHN3OTZqS1NnbERURXV4YkU0V2t6cDQ4OF9WLVQxWHZ5MVVHVVFvazcyX2w2clF3MTFwWGlBMi15c1RzTi02UnZyX3FTTjlYVHBOeTZwdkpoTWF6X0RvcDZPV3pMOFAxbFVuTDNNUEJPSmQxSS1mLXBsMWRQZ1JLbmFyaUljNy1BT2laSHp0RFp5VVdxREhtc1V0aFUwOHpsZnRCSXB0SVJnRHVPTlc?oc=5",
    "fonte": "G1",
-   "quando": 1797512342.0,
+   "quando": 1797516706.0,
    "categoria": "brasil",
    "fontes": [
-    "Aliados Brasil",
+    "Blog do Robson Pires",
     "G1"
    ],
    "urgente": false,
@@ -107,8 +59,8 @@
     "politica"
    ],
    "pontos": 10,
-   "hora": "17/12 09:59",
-   "foto": "4cba630ae337.jpg",
+   "hora": "17/12 11:11",
+   "foto": "8dbdf7262860.jpg",
    "credito": "Foto: G1",
    "foto_tipo": "materia",
    "foto_tamanho": "1600x1067",
@@ -116,44 +68,132 @@
    "materia_url": "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml"
   },
   {
-   "titulo": "Temporal deixa rastro de destruição e milhares de desalojados em São Paulo - Plantão Brasil",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWtFZGR6VUdibFl1cllzRThLZzN2eXAtYUw4Q1lTTUlFY1dQaXhDUlRMNklmLTgxWGpiLXRmV291SVdoOWp4R2FzQXdndTFHenFZNXFhMEpLNUhjbzYwRmYxZGl1VnowUEdMMm1sUzdndW5BRjJOU1NnbWw1aXh0WlVVQ3RQNWJRbk9qVzRHMEhkR2FIc251WTZCUHRBcjZYTTNMdjRZcW5GNEg2ZkhLbXZmMFdiZXhrT0Z0QQ?oc=5",
-   "fonte": "Plantão Brasil",
-   "quando": 1797512995.0,
-   "categoria": "itupeva",
+   "titulo": "Lula anuncia Márcio Elias Rosa como ministro da Defesa - G1",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRV9NMjJrY0ZlRGNSaWJFbUJhZ2VLbDhRaHh0cVpkQm9BNS1JSmxnV3h3by1BWmV0cUEwSUdZcURaSVlCYl9WTXZxOFhkRHhZeDljdnFGemM1SVR2OUI3WUprTHl5eE1VZ0VfeFlUV3hCbmJTYmp3N3p5cUttNjJOdFZLMFdOQW9sNDRwVS1Pb3J5SEk2Z1VGV2hnODBZZkN1MkZVQS1zRnlCVXp2STdaWTB5R2tPQzQ1all6ZkwxNErSAc8BQVVfeXFMTmNjdjcwWlRreGp3bkhJOW9acTNOeWs0SWdtMFZadXFmaEg5dUZ3YUt2cEhacWh0MzNOU2tCUDhHMDRJTnluNmpvN1Q1QXg1ZDhUU0VWc0hUeXlMbW5ielFvczRYMHc1ZzdrajllVU52WEpISTc0UTk4cnVDU0JtRi0wVzBsdmZWQUxvNW53WDE3amFHT3JTZTNjR0pzQ2R1V2JUUmY1ekc4MGMzLXg3WEJ1VjFmRzBJei1mbW9iV2VQb0ZEbG4xcmVoSmFhSVdV?oc=5",
+   "fonte": "G1",
+   "quando": 1797514777.0,
+   "categoria": "brasil",
    "fontes": [
-    "Plantão Brasil"
+    "G1",
+    "Portal ABC do ABC"
    ],
    "urgente": false,
    "assuntos": [
-    "clima"
+    "politica"
    ],
-   "pontos": 9,
-   "hora": "17/12 10:09",
-   "foto": "ff47e195d9d1.jpg",
-   "credito": "Foto: Plantão Brasil",
+   "pontos": 10,
+   "hora": "17/12 10:39",
+   "foto": "add2e499fee3.jpg",
+   "credito": "Foto: G1",
    "foto_tipo": "materia",
-   "foto_tamanho": "1200x670",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.plantaobrasil.net/noticias/169714-temporal-deixa-rastro-de-destruicao-e-milhares-de-desalojados-em-sao-paulo"
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/globonews/jornal-globonews/video/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa-15342033.ghtml"
   },
   {
-   "titulo": "Lula anuncia Márcio Elias Rosa como novo ministro da Defesa - Rádio Metrópole",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1g2TmRSb0lzWW80OVNuUGQ3UUVTQWhsZ01YeU56Vll5UTZONTJYUzE0VzVDSHZQUVpMT3pOeklKa2otOXE2TzJ2a2NBSVA5QTI5elRveEROeE1FdkkwRHZMQnk3c2JMX3MwREswQ1p5X0dFNldtS2dzdjdUZk5GSmlKbXk3M2R5THlsSEwtMG1HT3BCclh3WVhNNzhtMVoxOGhISC1DT3RlcTR2a2Nv?oc=5",
-   "fonte": "Rádio Metrópole",
-   "quando": 1797512700.0,
+   "titulo": "Lula sanciona lei que torna permanente a Força Nacional do SUS - Congresso em Foco",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejctM2MzVk1ucl9JUXBiOWpqd3ZCR2FFNkswR3lIWFVRYjFITTlzYTY1blFZbDFOaFJzSldjTlNZaDhRZTgtc3psQ29YbVh4eEl3Zzg2YTN5VEZ5d2twWUcwVlpOcTJ2Vk43Q3kta0ZEc0ZSYjFaRFg4dEQ4NW53Z280cUhRci1NZ3BkT1JVd2x4dG1RZmsyZndCcG1oVXd3OEp4NHFhQW1BaDd6YTIySS1R?oc=5",
+   "fonte": "Congresso em Foco",
+   "quando": 1797520163.0,
    "categoria": "brasil",
    "fontes": [
-    "Conectado News",
-    "Grupo Lomes de Comunicação",
-    "Rádio Metrópole"
+    "Congresso em Foco",
+    "Rádio Metrópole",
+    "UOL Notícias"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 9,
-   "hora": "17/12 10:05",
+   "hora": "17/12 12:09",
+   "foto": "49c23952c6c9.jpg",
+   "credito": "Foto: Congresso em Foco",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x628",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.congressoemfoco.com.br/noticia/132569/lula-sanciona-lei-que-torna-permanente-a-forca-nacional-do-sus"
+  },
+  {
+   "titulo": "Cervejarias de Jundiaí somam 19 medalhas e conquistam espaço em concursos internacionais - jornalturismoeeventos.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1FadUNqS0ozR1Nwc0J6TTlYenRtanNraHZXdTFpYXlNRF8tZkRNaXk0ZWpWb0xGMUt4WmJnLWpObWVyVmZBWDZHbFRpX1laN0NxWHRqS1d2a0ZPc2FLazVpQV9QdmswR3JZaXJuMm9oQjFxa1BCcVRiOHlWZEZhOGhpdURuWk1Db0dQTmhEbHI4aW5N?oc=5",
+   "fonte": "jornalturismoeeventos.com.br",
+   "quando": 1797519617.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "jornalturismoeeventos.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 9,
+   "hora": "17/12 12:00",
+   "foto": "dddea7fc856b.jpg",
+   "credito": "Imagem ilustrativa: Ann Rosener / Wikimedia Commons (Public domain)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "844x1024"
+  },
+  {
+   "titulo": "Prefeitura de Itapira - SP abre concurso público para cadastro reserva de nível médio - PCI Concursos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWJ0YzhMdzc3dWhMNkVERVlaTVFYUmZSRUZSQ3BuTXotcG1Pd2xwbU02R1cwVWRiSi1jWkVWaW1LRXFYR3hSM05tblQ0RGVTS1VoeDRqQllDXzZMTWlZaTlLYVB5bEFXbWViLXJtRGZ6ZEdFLVNkeHV6TmtxVkd6RXhaRlB4MnVuWUVrbk1IUW96YmFBdDgyRGtoeWZ6bU1PcE1FLVR0X2RSbHVTd2dYZnpNZzJjenlQM21fMFZreDlSQQ?oc=5",
+   "fonte": "PCI Concursos",
+   "quando": 1797514671.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "PCI Concursos"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 9,
+   "hora": "17/12 10:37",
+   "foto": "bc3f0ca990a9.jpg",
+   "credito": "Foto: PCI Concursos",
+   "foto_tipo": "materia",
+   "foto_tamanho": "640x480",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapira-sp-abre-concurso-publico-para-cadastro-reserva-de-nivel-medio"
+  },
+  {
+   "titulo": "Prefeitura de Álvares Florence - SP abre processo seletivo para diversos níveis de escolaridade - PCI Concursos",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOby00cTJtWTRYTjJocHJNUnlIYWRpdDNMSjlEWVZmREFaNm9UZk5KM1ZkR2hfbXBSUzQ2OTVBOGtBOEktaGhDQnJfcjFWajR2VHpWV3RpR1pVc3FBenJRcHRzZG85a1UzTlpDNVIyLWNFSVJFODF2VmZOQlliNW1NWWlNV1l4amk5em9BdWwwaWVzMWFIY1REal8xMEY1TWNCOWZBZk04a1NLcThkUFpPb0VyQmpiWDY2LXlta3k1YUhfUjlYZC1QUFhRc2JXYWM?oc=5",
+   "fonte": "PCI Concursos",
+   "quando": 1797514636.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "PCI Concursos"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 9,
+   "hora": "17/12 10:37",
+   "foto": "f3f8bd3016ce.jpg",
+   "credito": "Foto: PCI Concursos",
+   "foto_tipo": "materia",
+   "foto_tamanho": "640x480",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alvares-florence-sp-abre-processo-seletivo-para-diversos-niveis-de-escolaridade"
+  },
+  {
+   "titulo": "Lula anuncia Márcio Elias Rosa como novo ministro da Defesa - Portal da Abelhinha",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNTVTTW1KMHV6NFctd1czc3VPWkJVbnhsd3FZNzE1alZDUkVRQXdvRER2TTJrTExuMHhMU0dmd3VscVBueXNGNWFSaUZyRlNCcGZha195aERmSnU0OVRIR3lFXzJhbTVKRzhyMFg0MDNqbGswcnhfV2pYcDdVSTFDQkJacHdJQ2MzazE2dHR5OFhDQ0NVdjNVVg?oc=5",
+   "fonte": "Portal da Abelhinha",
+   "quando": 1797516133.0,
+   "categoria": "brasil",
+   "fontes": [
+    "OCP News",
+    "Portal da Abelhinha"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 8,
+   "hora": "17/12 11:02",
    "foto": "ae30e0af11e1.jpg",
    "credito": "Foto: Rádio Metrópole",
    "foto_tipo": "materia",
@@ -162,168 +202,97 @@
    "materia_url": "https://www.metro1.com.br/noticias/politica/192996,lula-anuncia-marcio-elias-rosa-como-novo-ministro-da-defesa"
   },
   {
-   "titulo": "Há vagas! Mercado de trabalho tem cenário a favor de quem procura emprego pelo Jundiaí Empreendedora - Prefeitura de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbTlpQ0pHbVdHVEluM2pfLVpWVWp4bGZwNVFGaUdRTnhWYVpIMHFtd3pQYU54ZF9HdHdaSnhKRHh4QXFrM1p1aEZ1YVVIS3ZOY3ViTmFhd294dmdZYUV6UmtIU3JYUDA1Y2dsUlJRV3k1S0NFSDFTZW5za1dMSXRFYjVhY1U4X3IxTWpjbDFZTnZyb0tSdkJ0cGFzNmd2dC1sOExVSjQ0R2pSakVMTGVHMS1ZaERjVVYzODUtNDhxUHR2UFlIdmRpY3FJMmFZY2xmUmk3VFZibFB3NDE1MlJfX04wSTBIOWU3OXdzRnRjVk5mT3ZVZ193?oc=5",
-   "fonte": "Prefeitura de Jundiaí",
-   "quando": 1797510540.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Prefeitura de Jundiaí"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 9,
-   "hora": "17/12 09:29",
-   "foto": "d4aba945038d.jpg",
-   "credito": "Foto: Prefeitura de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
-   "foto_qualidade": "hd",
-   "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/17/ha-vagas-mercado-de-trabalho-tem-cenario-a-favor-de-quem-procura-emprego-pelo-jundiai-empreendedora/?apenas_conteudo=S"
-  },
-  {
-   "titulo": "Chuvas provocam transbordamento de rios e deixam moradores ilhados na região de Sorocaba e Jundiaí - G1",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbm1ORVpLbkVINUpSLV9XdlZPTVBKaE5jNUo5OHVnd1RUVHFKbVVaUU0ya2hEM25KcGMxRndldXpIM3JpMDhWTW1iN3JWOW9fMXE4YXV3TFUwU2EtNTJ4TEZOdjAxdk5WcklZMjVvNmZjWDc3Tkh4VUlMZnR2ZU90TFhWb3FiWjFEaGJkTjFIN280OEpiekJzRGVLQVN5X1dWWXF4YlotV25vWkxmamNvd3FFdDZjWlZLdi1oU1BtMVRIMWNodWlCeUc5S2JTQTZSaWZLcmVaY3c3dnd5d01yRWRKTExRNzc1QXlDMVZIVDNSZ28xbFRZ0gGGAkFVX3lxTE1leW9XRXhza1BicUhsUGdBUEVsS0czN2dSZlBvWTk4VlpuTEZVT2JXcnVsZXBOZ3lWLUFoQ1VUaTZEZVJYdzY5WF9YYzI1a0taV29GQ0ozVi1UNjRSYXdFUmRVMnVhTjJ4SUlEalYyWG14S2RBN2doRnhlRE1WdEZPZVd3YmhuRmFSMDVoVVkzTGhhaXpKT2ZxRHRkOVNrYzNKcE1LV096RU1OVVowdUNyMTV3RXlKb2lDWGpUbHRCNkVWblk0NWxaT2tzRGctdm5PYnRUc2tieDNEM3o1LXZ1dzQ1a0hwV3RHeERiblBqRG9TZG9aMk1LbnZUZFpwZThjb1U0NWc?oc=5",
+   "titulo": "Avião de luxo dos Emirados Árabes passa por manutenção e voo de teste em Sorocaba; entenda - G1",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWVZFcFJQaUUwM3kzdy1rMG1wVmRkLUZGaWJXMFRZLXZwT0d5UTk2dE1JbXFSQ2FPM1Zvb212dVhvVm5SYW1tSENXa0Rib2x4RU5CRzZXendNbmVienhuUTJwV3l1YnpFTXhmdG1JVlBqWVUwWXQ3NmJ4VXBZOUNmVGRCREgtZ0VSSHIwc2Nxd3dBbnN5LTlGMm1iS1BFcGdhdS1ISXcxbFc2TlZfdEJvMFI2MUdLNE5JVkZUSFpwY2RDM2xhRzRpSkJnVW5WZURhcWdFS2t6TFVmMjFOMEdTVnUwZVFhWlN2ZWhR0gH6AUFVX3lxTE9tWDdGVUdVWTRkSWdocmN3dHhZSzIyOGQ3eTdLVVMxcGxtaGJUek1pekV1ZGRyc0l0VlkyLVZIZmdaaDNpNmtKV09vZk1KV3RBb1Y4R0VoRE5VbVpqX281cGJQaVNRT3l6dEpTblZBTms3MnJIU050SHdRYWN2QVNyVTlNSE42RVR5ZFQ5Qm5ldklBbkJWbExiUE5ZcXB6Y0VJZ3phSkg5cmpVNDByMTMxLVNZb1lYczA0SVZxd2pVZFVMeWwtNm9rUVYyRUlKTjBGbVdKdTY4ZXIwZHZlVGJES2FBUXYxbFlJRUVlWDJKUlFOb3pCWXNNQlE?oc=5",
    "fonte": "G1",
-   "quando": 1797510151.0,
+   "quando": 1797519757.0,
    "categoria": "regiao",
    "fontes": [
     "G1"
    ],
    "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 9,
-   "hora": "17/12 09:22",
-   "foto": "e3c67dd0226d.jpg",
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "17/12 12:02",
+   "foto": "c50ce5570bfa.jpg",
    "credito": "Foto: G1",
    "foto_tipo": "materia",
-   "foto_tamanho": "1270x700",
+   "foto_tamanho": "1200x377",
    "foto_qualidade": "media",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/17/chuvas-provocam-transbordamento-de-rios-e-deixam-moradores-ilhados-na-regiao-de-sorocaba-e-jundiai.ghtml"
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/17/aviao-de-luxo-dos-emirados-arabes-passa-por-manutencao-e-voo-de-teste-em-sorocaba-entenda.ghtml"
   },
   {
-   "titulo": "Lula anuncia Márcio Elias Rosa como ministro da Defesa a partir de 2027 - GZH",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZi1uOExEUE9mMlVyckhuV05uLW5YMkIyV3FpOXltTHJ3b2t0V1lwNS1KZEkxOWxkbjFISGphUUZ5T1J3TEVENDdKUXhDVENMVkVqTW1hb1hYb3hhaW1aUTdCbUVaNVh0ckVwYTNwNHg2dFB2ak1MN3gxV0IxLXBjZlAxdEVqMVBFUWNrajZGU3RoVXlVM29BbVptX2JtVjVlSld0bTZaM3gzck5TM0FaNVdockJKZzVmV3FqMkZHWXE4dkdWaFpCWW45T2ZlLWxTUm9Da096YzRQV1pCdEJBdUhvN2pqZFd5c3ZsYnE5R04?oc=5",
-   "fonte": "GZH",
-   "quando": 1797512491.0,
-   "categoria": "brasil",
+   "titulo": "Danilo Joan quer levar experiência de Cajamar para fortalecer municípios na Assembleia Legislativa - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnRLaUtVcTk2a0Y2T3JmX3lsNFlFUWZxVGlVUTdkTlktbkVLVk1MSkg2bjhxUkI3NVlESE1hcngtbVBVX1BONlpWRWJlTVFrRXVLRENFVGFhd2ttclNQbGxvcnNVTVVPUlRRa1VnYzR3RTk3WEtYZzdqc0JBZ2JJOEQ1Y2taQQ?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797519106.0,
+   "categoria": "regiao",
    "fontes": [
-    "GZH",
-    "Vero Notícias"
+    "Tribuna de Jundiaí"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
-   "pontos": 8,
-   "hora": "17/12 10:01",
-   "foto": "2d0fd9101f70.jpg",
-   "credito": "Foto: GZH",
+   "pontos": 7,
+   "hora": "17/12 11:51",
+   "foto": "ec8c3ac44e4a.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
    "foto_tipo": "materia",
-   "foto_tamanho": "1200x675",
-   "foto_qualidade": "media",
-   "materia_url": "https://gauchazh.clicrbs.com.br/politica/noticia/2026/12/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa-a-partir-de-2027-cmxrkg6gx00w801g9uro4wxot.html"
-  },
-  {
-   "titulo": "Governo de SP mobiliza ajuda para municípíos afetados pelas chuvas - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVk5OFJldndLR1JUWEVmclFndl9ZcnNMbk0ycTVsVmJNckR3Y2xLLVllMjN0a1FCaHAzUHZkZENwbHUwb2NweDZLWXpTVldvVzY3b01ZWl9nUkhqdktxUU9VczFiazF0NlZZak1YUXA4UUk5cE5RejhWdzJnY1VOc1F1Q3RNNUtfM2Q5ZTBvbi1zcFUwUHMzR2ZCYWtUY2gtV3FfMS1yQUQtMmRJSlN0VV93?oc=5",
-   "fonte": "agenciasp.sp.gov.br",
-   "quando": 1797507647.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Folha Metropolitana",
-    "agenciasp.sp.gov.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 8,
-   "hora": "17/12 08:40",
-   "foto": "a1954dd461e2.jpg",
-   "credito": "Foto: agenciasp.sp.gov.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1066",
+   "foto_tamanho": "1600x900",
    "foto_qualidade": "hd",
-   "materia_url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/"
+   "materia_url": "https://tribunadejundiai.com.br/politica/danilo-joan-experiencia-cajamar-alesp/"
   },
   {
-   "titulo": "Lula prevê nova missão empresarial à China e anuncia representação chinesa em sua posse - Brasília in Foco",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRl9pWFFyRUFPX29zZWNZSmRzX3c3eGhjZlFRSnFMWHJLQmJyR0dGX2dCSEJ0SmFsN3Fsb19TMUZ6ZXRKQ3cxaWtOYWFRUmZyQm90bHgwTy1fMjFlZFJHc193VVhueUkzM2lCamp0MElva0NLTVdnSWVJN3RSVXdxcXpQUDIwaEg0TUlNcnJWdFQ3amdJb3huSk5EbzVCUy1IQ3Y3Tjk5VDZfTmkwVVVoT3lGZ3p2Zw?oc=5",
-   "fonte": "Brasília in Foco",
-   "quando": 1797513993.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Brasília in Foco"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica",
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "17/12 10:26",
-   "foto": "0e28a8a4263e.jpg",
-   "credito": "Foto: Brasília in Foco",
-   "foto_tipo": "materia",
-   "foto_tamanho": "770x513",
-   "foto_qualidade": "media",
-   "materia_url": "https://brasiliainfoco.com/lula-preve-nova-missao-empresarial-a-china-e-anuncia-representacao-chinesa-em-sua-posse/"
-  },
-  {
-   "titulo": "JSL abre 30 vagas para motoristas em mutirão de empregos em Jundiaí (SP) - Agência Transporte Moderno",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFBPTmVsd2tQM3hjV1R2WVZUMWx1UUJyU2Q0aVpDWXEwbVpjYmZpVl9GSUstTXpCWUwzRzdJQlh1X3NyQnJMSG91SklqbEdQSm9USnIwVENpbWtWSnY5ZUt0UFF3VVlWM1RwTHU0WXJSaDVjcWF5V0xZVDBJWlpIaS1UQW5GaWVBSTNlMlk4Y3NSVDJXcFp5LTgxd0hPR0tMWFNHak9wc3BnVXptNk05WTBR?oc=5",
-   "fonte": "Agência Transporte Moderno",
-   "quando": 1797513302.0,
+   "titulo": "Avião de luxo dos Emirados Árabes passa por manutenção e voo de teste em Sorocaba - G1",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDlhN0trTnhlNk5iQXAyeUN0aHpiSzNmd0o5eTNlX2RyVURGbmNPVEZxc3FrWU1FRVNFdXllZ3BTWFJ6X0xCTURBaENrREpKaGtWVnp5WU9QVDJPMWp6V052Y3JSQ3JFRk50UnJvdmV5bUZMekd5TjdXUTN5N0RRMHJoYmVMTXJXRFhyOG1kUmptemRpZ3B3MmVxSG1GV2FhSWVOZXh5czgyV2ZjSm9ZRi1JSWhQelFFMWVrcDFLVURIQ1UyZmIyMGhDdkFUNV9VMDhhcFZoc2kxcXPSAeoBQVVfeXFMUGtOS3JyWGl0VlBadUdCWUVnRGxVOTJ1UVhDd2tvX3ZLOE5jc19ncEZDblR1b21fUm1iZFpZRVlDbV8wTlY0c3dtWTZWdnRFVnZONEY0bmt4eXBEdzVuM2FHYUNyWDF6eHpVVV9KeGpSdDNfcjF4ekpZU2ZxdG1XVWlBQ0NOYmdLZXlOcy1iZzYzRk1sSUlIRENTYWdhci1JSHI1M1ZrOU5kT2ZLSV9pcGhnRk1VejVpTGZVQlQ5UW14allaRVdXeVhtaDhFR0ZTdWpxVExvUTRSX29VdFJwaUYxSVk4MGVFZTJ3?oc=5",
+   "fonte": "G1",
+   "quando": 1797519016.0,
    "categoria": "regiao",
    "fontes": [
-    "Agência Transporte Moderno"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 7,
-   "hora": "17/12 10:15",
-   "foto": "8cf6b8528a7b.jpg",
-   "credito": "Foto: Agência Transporte Moderno",
-   "foto_tipo": "materia",
-   "foto_tamanho": "454x283",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://transportemoderno.com.br/2026/12/17/jsl-abre-30-vagas-para-motoristas-em-mutirao-de-empregos-em-jundiai/"
-  },
-  {
-   "titulo": "Ecopontos de Jundiaí têm novos horários de atendimento e calendário especial de fim de ano - Prefeitura de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHZtT0xON2M0cFZHSmRsNndRWGM3blBKbUhlcjl2Qlk2djdQY2JIQU42dTFPUWtpQm9BM2hsOFNUSmc1T1Bodk1UM3d5TW9pcGFGTjcyVl9oSGFpdW1CYllpeEJxMFhHU3BoVHBLWUxGRVNIZVZpeXlfSHdvUHJQZDdDbnZRR1ZnQWduTEsyVTJTQXlNb3E2OEJORVQ5dV9Gdnk5VzlENlJTYlpkeXV5SmxKNExNRkNBQXp6aWRRT1EycFZLVXlJeklKMlg2UVM1YWlF?oc=5",
-   "fonte": "Prefeitura de Jundiaí",
-   "quando": 1797513300.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Prefeitura de Jundiaí"
+    "G1"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "17/12 10:15",
-   "foto": "b307bc01b628.jpg",
-   "credito": "Foto: Prefeitura de Jundiaí",
+   "hora": "17/12 11:50",
+   "foto": "8ded1e48da2e.jpg",
+   "credito": "Foto: G1",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
-   "foto_qualidade": "hd",
-   "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/17/ecopontos-de-jundiai-tem-novos-horarios-de-atendimento-e-calendario-especial-de-fim-de-ano/"
+   "foto_tamanho": "405x720",
+   "foto_qualidade": "media",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/aviao-de-luxo-dos-emirados-arabes-passa-por-manutencao-e-voo-de-teste-em-sorocaba-15342254.ghtml"
   },
   {
-   "titulo": "IPVA 2027: calendário para pagamento do imposto com 3% de desconto em São Paulo começa em 11 de janeiro; confira - www.agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdlhIaldBM3lHQ2lPQUxpcWZBWVlFUF9xOUhPRGlzajF0a0J5emdZeUFmay1vRDkzVFZMS1NfVmRuT2s4SldRXzViMl9DNVMwTThKTmRxakozV1BpbTFmMjg5ZERnbEJ1dG1nLUNKQmlqRmpTbWZBam5QSE1tQjlrV09vTl9ZSFd2N0U1a3lSckpnRGx1RFBJRm4zMDZEdlRZd0xZdG9Wb2lVdWUtT0pvRUNfc3RVbGt5bVlJX2dYZFB6YkI2LW9WVGJJNnltWXo1QVBlTGp6N25yelBfZkxjN0JKVGJKYXBoRXJvTzdQSQ?oc=5",
-   "fonte": "www.agenciasp.sp.gov.br",
-   "quando": 1797512940.0,
+   "titulo": "Família elogia motorista de aplicativo por ter devolvido celular - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUhKa0J0Q2pvN1BzQy1RX05ubEhfeGdXa1hObkFxVTE5Z2xaTm9Dbjl5QWNUbUtkZ2JwZUwtNDlLUGxCZ0hWNmJjMEFUazhoRDZhUkh6RWRSaFE3YlJnaTYtVV9UaHJ0T3MwUk03VlZhMnprX3BNaDkzbDN5NWo1ZE03OFpQc0lEaGhvMEZsOTM3MFBtbG9vZGZn?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797518980.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "17/12 11:49",
+   "foto": "943548402300.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x890",
+   "foto_qualidade": "hd",
+   "materia_url": "https://jr.jor.br/2026/12/17/familia-elogia-motorista-de-aplicativo-por-ter-devolvido-celular/"
+  },
+  {
+   "titulo": "Governo de São Paulo divulga calendário do IPVA 2027 com desconto de 3% em janeiro - UOL",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2YwN3QxOXByODF3YVl6ZTRPM0o1SHdoQ2c3anMtRXZsVVRjNUVoM2RfenJTSzk1X0tZa0w4cmg5Yk01QV9wSVE4Y0N1bEFvRjZ3U095djM1cHRFMkF1ZndkQnlHMlZFOTJkM3lHVW9GOGhrN1NaMXhOWWdQclBzRld3emNZcXAwZ0dHT2VmUzdmQlRwbXZvekRTSkdDeU5nNHZkdTVwNUNhUTZZc0xXNHZ3?oc=5",
+   "fonte": "UOL",
+   "quando": 1797518818.0,
    "categoria": "estado",
    "fontes": [
-    "www.agenciasp.sp.gov.br"
+    "UOL"
    ],
    "urgente": false,
    "assuntos": [
@@ -331,211 +300,41 @@
     "politica"
    ],
    "pontos": 7,
-   "hora": "17/12 10:09",
-   "foto": "2d95c05ca266.jpg",
-   "credito": "Foto: www.agenciasp.sp.gov.br",
+   "hora": "17/12 11:46",
+   "foto": "c1223df13098.jpg",
+   "credito": "Foto: UOL",
    "foto_tipo": "materia",
-   "foto_tamanho": "1170x700",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-calendario-para-pagamento-do-imposto-com-3-de-desconto-em-sao-paulo-comeca-em-11-de-janeiro-confira/"
+   "foto_tamanho": "1280x853",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.redetv.uol.com.br/governo-de-sao-paulo-divulga-calendario-do-ipva-2027-com-desconto-de-3-em-janeiro/"
   },
   {
-   "titulo": "Governo Federal amplia possibilidades de financiamento de investimentos na Linha 7-Rubi e nos trens entre São Paulo, Jundiaí e Campinas - Diário do Transporte",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQazhCUGkxbXBfOE1JOWNmbkU0cjdReW1MR1dJY1dyTG53Xzk0UTVIdkhKdi1DSEdaZ0lERGZ4cVVNVnVBMjFUTmMwWmF4M01wbHlDUW5wNF83aXlVT1JPazJrTG93ZFUteThORWxrb24yTy1IdDdKc05sR05mZ1I2X25KUDF1aDdLcktCOVo3MEVmV1EzSWE5VjEtdVFqMFUwU3phSld0SUQtaW5UUWNvVWtNOUJyMllpSEFER25SVGRoTW03Y1pwYzUxLXNmdVp4Q0p3d2RaSjFSanhaLW9vemVxclZHOGZKZkNaOUdwbG9BRW5WUDZhdUp1UkstXzFRYWFGY3ktUTl0OGxl0gGSAkFVX3lxTE5JcW84Ti10bTFOai1LRm9LTWIyQmR4ZHdRRG4yRlZvakQtUU04dm9KVDlXeFRwbHNWM1hoUnpkWmtqRnp5MU41TS1xWGRQbEM2WHp0bnRmeU9OS0VNMlNrSnRZaWFMb3J4ZkVoajE1OTVqdW0tUEVlbGZyTDdaMTdkV1ZhM19hQmpBdmJqNzlDeC1uYXRsaUJyMUJuMVZvLXg3YTB1LTQ1VTJmUHY5OEtpVlNvWDR6VzBPeFAtMm05UkNQR0lJNXp6Uk41VHZUWkd4YlRVOXl4cjY3Y21KRUl6NUw1NE00V0NLSmhWMHRoMXBYV3l2WVRTbFpqT3owckJDNVQwd0JaSDUyQmhqTGZLU3c?oc=5",
-   "fonte": "Diário do Transporte",
-   "quando": 1797512843.0,
-   "categoria": "regiao",
+   "titulo": "Governo Federal anuncia proposta de secretaria nacional para combater o feminicídio - G1",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZZT0NqLVh1SUVMSnZ3YzViRExzX3dWWHNPMG1UdmxCRmtPZ0s5c1NTblNBTUZIcDU1QWY0Uk9mQnhrUnFGWE1UUjZ1a1ZSTkhJMFdidHBTMDFyeVlUT0NYTW9lQmlPcVJxZkJ6UWdyd09hQ1g5c2hoei1BYTBaU3RfQjJ0MFZ6LW93OU1vUU8zcGdOWmZmVmJ2MmRDdmdEUEp5Tk1JbzNKaVhBeGZPTW9VU0YyMjVKVm41eDY0aW5LNmxvUjNfQVhFUlNKMzVrYWhiMEZnelpGWUZMR2hvbFBkWE5DcmNETzZj0gH6AUFVX3lxTFBtbjlTcEpkTWZTcGtCYksxeWlqRXF4MGlueXJzQzNaU1BNTk54aUFsaUVpVU55ekRXaURaMGVxcHhzSHVXdjRFU3NYY004OVR2YVpRS29DMG1Hc1FodHk0NDh2SzhWYVdPQ0w3S3NBUFFWUDd4bXZGWFk5RjZUajVQRS1rbV8zRlhEV2FQU3hVZWRDWXRDS0tFaThZclVVNTEwUVRKZE5xQzZ5cDNhZTlnZ0JRNDFHR2lOc01SdVR0SDVzZzhFR3ItblpGTlM0eEJ6dng2MUZsTDJVZFJfU2xDUFpRdGFIODB3QXBhQ3FVbmlZNGktazlXQkE?oc=5",
+   "fonte": "G1",
+   "quando": 1797516749.0,
+   "categoria": "brasil",
    "fontes": [
-    "Diário do Transporte"
+    "G1"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 7,
-   "hora": "17/12 10:07",
-   "foto": "a1e882bfb4cb.jpg",
-   "credito": "Foto: Diário do Transporte",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x900",
-   "foto_qualidade": "media",
-   "materia_url": "https://diariodotransporte.com.br/2026/12/17/governo-federal-amplia-possibilidades-de-financiamento-de-investimentos-na-linha-7-rubi-e-nos-trens-entre-sao-paulo-jundiai-e-campinas/"
-  },
-  {
-   "titulo": "JJ: Chuva deve perder força apenas no fim de dezembro em Jundiaí - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWdkczJPY0I4QkI0S21JTDA0bTl0R05saFlJYUs0bUFCcHZRbElIVWs4VVRCSUNhbmtVY1NMeVVOWGZISkFkb0VuZTJZSkJNQkFtNGxoMDhLZFBvZ2pXZkRpck04MWE1cnVGQnJTMlBoMWswdjczMHh5bWl0NjliS2pmZWM1blRGYkJRVjg2NnBObnhEUjdsdnVtYWt1TzJmS0RwTHNVcnBhNElBSzFsZHVQaTFuRC1JVzYxNHNnZw?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797510729.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 7,
-   "hora": "17/12 09:32",
-   "foto": "1ca3cc7b46dd.jpg",
-   "credito": "Foto: sampi.net.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x800",
-   "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3025962/jundiai/2026/12/chuva-deve-perder-forca-apenas-no-fim-de-dezembro-em-jundiai"
-  },
-  {
-   "titulo": "Prefeitura de Jundiaí SP tem inscrições abertas para 1,8 mil vagas - JC Concursos",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa25LSUNkSGdZbHBPLUFaVy01WnVXemRPQVBhWTNQMXc0bVdwdkg3VnJ3eDhudjBRWFEzRVlNbC1WYlgyQ0otbkU0LUVQR3JyUW9MWXpraFFNbm1ud3Z1cTZ6U1AzS3V6WGNsSjUzanV2RERZdGZTOWJGYVczNmFFbUF0OWpCMnBNZDQ1V3BfRzJBTUROdFcwTXV6ZXFqTURZdFFoTE93NUlwQkJ0dkc0bXBwVjNaRkXSAbwBQVVfeXFMUGxZQXh2cW5hQ0RKSlZFREUyLUhVdks3bk8xdWJSSWhJQTNpQkhRRHFGVkZxSFN6a3BXRHIyMFRBUm1FbmdSSnNTa2VxYzl3Yk5kX2pSSUY3VHM1bllFQUYxVHZKRTQ4cG9VUnVWUXZERDBZWEg1YlpacXBOUzBFTzRaMld5b3JCMGYtdHpGa3hJWU5JMTVwbGR1eXdGc1VDRFRCVVRaWl8tRXl6TlFVS2VOb0Fkb2ljaXVxM1I?oc=5",
-   "fonte": "JC Concursos",
-   "quando": 1797510660.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JC Concursos"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 7,
-   "hora": "17/12 09:31",
-   "foto": "f029f20d34c5.jpg",
-   "credito": "Foto: JC Concursos",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://jcconcursos.com.br/noticia/empregos/prefeitura-de-jundiai-sp-tem-inscricoes-abertas-para-18-mil-vagas-147186"
-  },
-  {
-   "titulo": "Homem é preso com medicamentos suspeitos de falsificação em Itu - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3daa0FXLVVfTVNMdEZMakhFbUZtcEdpRE1pWWdOdlJmdzhzRzVFcnN4YzJJUTBnNjJEV0JEQXFBZXJCVkR5VGdIeUNzdWF0V3psdTZDeENqX3hVcmk2VGgzTk81c1FTWE42d2xJc2xCc1ZjZjJ0cU85Wnc5ZVc3QUVoem1ZeVVlUkZial9mOE53My1nUmc?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1797510180.0,
-   "categoria": "regiao",
-   "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "17/12 09:23",
-   "foto": "1b70831dcecf.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "800x600",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/homem-e-preso-com-medicamentos-suspeitos-de-falsificacao-em-itu/"
-  },
-  {
-   "titulo": "BYD decuplica envio de peças e concentra logística em São Paulo - Frota&Cia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGZ6MGFGSWV0eGg0azJhZDZtdEliSGtDd0EzV0ZqaHIwX1BNVjI3N1hoNHJQZmpVRDFINVVCdDY4bVBVdFk4Nkxuay1EbjAwVWNjRVFMTlpPSENsMTB4QUVrVU1GZkNQVjhfZERMeHFnSWVycE1uODJpUGZ3VXdCYW9ic05iSmhLTmJ4U0FkRDBPUQ?oc=5",
-   "fonte": "Frota&Cia",
-   "quando": 1797507829.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "Frota&Cia"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "17/12 08:43",
-   "foto": "2d276a9e744a.jpg",
-   "credito": "Foto: Frota&Cia",
+   "hora": "17/12 11:12",
+   "foto": "e938d07b3797.jpg",
+   "credito": "Foto: G1",
    "foto_tipo": "materia",
    "foto_tamanho": "1280x720",
    "foto_qualidade": "hd",
-   "materia_url": "https://frotacia.com.br/byd-decuplica-envio-de-pecas-e-concentra-logistica-em-sao-paulo/"
+   "materia_url": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/governo-federal-anuncia-proposta-de-secretaria-nacional-para-combater-o-feminicidio-15342137.ghtml"
   },
   {
-   "titulo": "Resultado Quina 7188: veja cidades das apostas premiadas no sorteio - Rádio Itatiaia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkRoTEZROHZ0ZFQ0b1dONjZvY1hfbmNjZFdNM1FMbDQxRE9JLVY1QTFkaVhGMFlDU0RJdmdBR2dhVFZBOVlaWDBiTVRIQnRxT1NNU3BEc0VvclhybkY0NjhjRklLNXVDdVJHeDZDakJIUmVoYUlMVnpWX3BBektsTDN2Z0ZmQ3BhNHdMXy1DR3c1S1pUM0ZoalJLelJjTld6LXpUZFdJVDk2TWZxU05UY2lsY1RXdw?oc=5",
-   "fonte": "Rádio Itatiaia",
-   "quando": 1797506452.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "Rádio Itatiaia"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "17/12 08:20",
-   "foto": "a9c07143eabd.jpg",
-   "credito": "Foto: Rádio Itatiaia",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.itatiaia.com.br/brasil/brasil-geral/resultado-quina-7188-veja-cidades-das-apostas-premiadas-no-sorteio/"
-  },
-  {
-   "titulo": "BYD amplia estoque de peças em 367% e eleva expedição diária para 6,2 mil unidades - Tecnologística",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcEpXMzJaLXNweVlEb3M4SE9MblYwYXJmQ1ZIckxnNDkyVFBqQjRpUXZudzhNWFFfVjlNbkxkenNLaDdaR20zUk51UnktazVhUVVENFNUQlgzMGhIODN0Q3k2aWFGeVdwcU5oRFU1VFc3X0kwMTE1ZFQzMGhtLUs0dHo4cVVmTjhvR1o1aEVjblY1NjliU052SzNCOUZFbThhbjNKbEZJQW1USEo5X2pWOWU3SlJsWEdtcmpmNmNpNzFFVkdyZmtveFk3Z2pBV2F3YlZMOUVRZXlDbVk?oc=5",
-   "fonte": "Tecnologística",
-   "quando": 1797505800.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "Tecnologística"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "17/12 08:10",
-   "foto": "f11722809886.jpg",
-   "credito": "Foto: Tecnologística",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x580",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.tecnologistica.com.br/noticias/armazenagem/22247/byd-amplia-estoque-de-pecas-em-367-e-eleva-expedicao-diaria-para-6-2-mil-unidades/"
-  },
-  {
-   "titulo": "Chuvas deixam 2,1 mil pessoas desalojadas e mais de 80 desabrigadas em São Paulo - OREPORTER.COM",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2JvYU52d1Fta2tKQVphSWItWVZMTWFSWHRDZnJSTTQzbUZNV3lBRlN6aU4zSlR2dVZ4S2JfRVlVTEdaS3ZBa1VHZFpPREllODRUUS03Z09MVUpWaTVvMmE3STBKdVVNZXpfemNVb3NubjlSMDJqc09kek5nTEFuNXdnQQ?oc=5",
-   "fonte": "OREPORTER.COM",
-   "quando": 1797505302.0,
-   "categoria": "regiao",
-   "fontes": [
-    "OREPORTER.COM"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 7,
-   "hora": "17/12 08:01",
-   "foto": "41537835d086.jpg",
-   "credito": "Foto: OREPORTER.COM",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1170x700",
-   "foto_qualidade": "media",
-   "materia_url": "https://oreporter.com/brasil/chuvas-deixam-desalojados-desabrigados-sao-paulo"
-  },
-  {
-   "titulo": "JJ: Lula avalia dar Meio Ambiente ao PCdoB e manter Machiaveli - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHJGOURxTDhjUXRpdVNsLUtQMmw1dTh5dzlXSzEyWWt5d1kxZzNtbzZnQVZ0NEFyTTRidVRHLW5ONldPVTdIN1VHWXJic19TSklEU2lLRzc5RzFCWk1xWUozcUFjdjVrS1ZaTC15TmlFbnJrWGQ0V0VRTmNaWV91RVJCX3pyMTRvMkxfWjlxSHhLcEktbWxJemF3bGVaVWRodklFd29QYm9famNQQWtIa1gzVGJfNVFObUFqX0J2UQ?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797505200.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "17/12 08:00",
-   "foto": "cb5ae9e51e4c.jpg",
-   "credito": "Foto: sampi.net.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x800",
-   "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3025908/politica/2026/12/lula-avalia-dar--meio-ambiente-ao-pcdob-e-manter-machiaveli"
-  },
-  {
-   "titulo": "Corte da Uva inicia entrega de convites oficiais e marca contagem regressiva para a Festa da Uva 2027 - Prefeitura de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZVo5N2xiS0Y5Z05ZcDhCanpNR3dHUDN4VmV1b21SS1JXSFpHS0NoNk1aVnJleTliLThYWjNyLW5FdWpJY2xiXzljTTVGb0t6ektsT1hTZG5wV3FiSHJGMk0zQktqVDRPaHk4LVZiS29Ba2Nqck1YOGNGTlFrcWZTQTB6b016eVlHY3U1dnlDMWFJSjIxTjRGdTdBN0ZDZkxzYndWUkxhdlhCRHh3NjdTVVA1RDEzeVhyZHpCQkFHdnZ0ZlZxUXE0d3VNang3UldiQmdDSWJQeG9NenE5dlpTNThB?oc=5",
+   "titulo": "Entre uma entrega e outra: Espaço Motoboy completa um ano de cuidado com os trabalhadores em Jundiaí - Prefeitura de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVXJFMTBINTFlS1BnYmRPWDdyT3l5S0tOTy0xREtVZVcwUXMyOXI5UWJnc3VxOXozNnNhSlpfREVhMlhFcTFOQTI0TnZRNWxMczdVWFFscVJKWTF0eTZ4ZHQ4d1hxdnZTalcwU05CejhsbzB1cl9SempXS2NzQkYtS0Fha01zbmVGbXo3RE9WaW1adm5zcHZYdWFrTmgyVmxWdkk3SDFfUEszdWEzSVktcHM0aUh2bFlCV3pyUGJlVWZBczhydk9xV1gxb2N6Ri1MSHY3aThCSUNmUjZvaG9UZmdOMUxGRXdLTms1Q0txU0w1Zw?oc=5",
    "fonte": "Prefeitura de Jundiaí",
-   "quando": 1797504720.0,
+   "quando": 1797516660.0,
    "categoria": "regiao",
    "fontes": [
     "Prefeitura de Jundiaí"
@@ -543,347 +342,189 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "17/12 07:52",
-   "foto": "e1c2b60afcf1.jpg",
+   "hora": "17/12 11:11",
+   "foto": "b41d6638801b.jpg",
    "credito": "Foto: Prefeitura de Jundiaí",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
+   "foto_tamanho": "1600x1056",
    "foto_qualidade": "hd",
-   "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/17/corte-da-uva-inicia-entrega-de-convites-oficiais-e-marca-contagem-regressiva-para-a-festa-da-uva-2027/"
+   "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/17/aqui-salva-todos-os-dias-inaugurado-ha-1-ano-espaco-motoboy-faz-a-diferenca-na-rotina-dos-entregadores-em-jundiai/"
   },
   {
-   "titulo": "Presidente Lula anuncia Márcio Elias Rosa como ministro da Defesa para 2027 - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWR4ZDFaczdjTGFpeGd6LW4tcDA1OTJTblUzbGRUdVJPUXJuamFfdWpuYW9hY3dMclh5dmk0UUo0Z0VTNFdKcGNtNTJMOEM2dTQ5RmlkMmptTmNvUEJkR0FDQmp1U3MyZ3AxVjdoWnZXX2Z4UjNYRF9XYk1XLUc5bmxSVEdTX01fMHo3Y1BtUHlzYnBqcXlqUU9uUkNBS2RmbVBDNFItVXA3REwwb3Z6OGkxcG8?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1797514408.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:33"
-  },
-  {
-   "titulo": "Lula prorroga imposto sobre exportação de petróleo - 40graus.com.br",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PZXJZUlNmS3ZlRlpaR2dQQXRvUGVjZkd1cnhoVFQ1RnNkckxzT0wxQk1LN1lEVG11UnM4aGtKdlRPR3JRU0p6V2s1X1FuYmZ3WW9TdkVtTndPY0Z0LVpXQ1p5b2JQTDhVajZmUTRQdDlkeTczNkZWOEt1TDRtZw?oc=5",
-   "fonte": "40graus.com.br",
-   "quando": 1797514323.0,
-   "categoria": "brasil",
-   "fontes": [
-    "40graus.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:32"
-  },
-  {
-   "titulo": "Lula 4: Márcio Elias Rosa é escolhido para a Defesa - NCNews",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcjR5OHVCcmNvUDBEM215RTVDcXdOZ1N5WkpGcWp6R2MzSVpFZGJNdC1qSjVRQjVxVmFINUtXM0pBYnBCQnExZG9DbnROOEFKbFpUQ20zLUhPZ2lNQUpmNEFyYml0Y29hMTZ3Ql8zTWxTa1BnbHJZbDFDdGs3U1FXMg?oc=5",
-   "fonte": "NCNews",
-   "quando": 1797514296.0,
-   "categoria": "brasil",
-   "fontes": [
-    "NCNews"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:31"
-  },
-  {
-   "titulo": "Desenrola Brasil 3.0: programa é aprovado no Congresso com descontos de até 90% - O POVO",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM05rNkY4QnZ3ZVR3VnBCXzNDaDdIM2VndmFEeE5obnU0VWRRQ3d6ZnRTdi1UQ3NySUxjN3ZQRkhkZlhhdmh1TDdsUGVsbzVXWVg1SFB2TVVuT1F0dU8wcGhKWFNIVklMZUtULUYtRmlZbm5PcEtPU2ZzSGF4algtVm53anZPWXFYMjFwWlJzVDFsbWlfblo1RU9PMDFCcDY3M2M0SG5Bb0stVUptMUJXRUYzN05oRm43VUQ4UVZCQWJIVjFFNnBqR0NxZXJWdUFmZGc?oc=5",
-   "fonte": "O POVO",
-   "quando": 1797513900.0,
-   "categoria": "brasil",
-   "fontes": [
-    "O POVO"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:25"
-  },
-  {
-   "titulo": "Luiz Fernando Machado será diplomado amanhã e apresenta propostas para Jundiaí e região - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbjBYbktUS0Z0WGdFRi1CNWEyVng4bThYbGE0RTdyY2RaNTd6cHlaZWdlS2pNZmlZVjFzbGtFckZuZ1N1dG05TlN1bGRxN2tlZzUwWmphZE4xeUpSVnFSUl9wUjRnSXd5T29sMnBkdGpPUW9JdUp2U0NUTmlRS2Zicy1VVGtXZkZGSHJ2SnVyS0ZYQQ?oc=5",
+   "titulo": "Além da segurança pública, Leandro Basson quer reforçar Polícia Ambiental e combater crimes ambientais em Jundiaí e região - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0d2NmxZU0ZXUGk2R3U3WEhGam03Zmg4VXphVWt5NTEyM3h1N1FUQy1GMnFCcm1HeEdWTmZhYjBBNnRsbmJSUFB6LVNZNDRGQS15dXhKQlFOaDlMd3o0UjAtc0dhejlnY1BfVTZCSjBzdFB6WG5mR1g5U0N5dnB6Mnl2alNjTXA1aUE?oc=5",
    "fonte": "Tribuna de Jundiaí",
-   "quando": 1797513814.0,
+   "quando": 1797516403.0,
    "categoria": "regiao",
    "fontes": [
     "Tribuna de Jundiaí"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "17/12 10:23"
-  },
-  {
-   "titulo": "Lula anuncia Márcio Elias Rosa como novo ministro da Defesa a partir de 2027 - Fato Amazônico",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPem5qOUt5TFdtU3NrbGdaNjM4U280OXpMa3ptODFwQUFoQlNCYkRkWGptcTh0eEk5TzRvMkpyLWo3anpHZTdZdnVLTDNzZndHd2o2Y08wYkwtZGdHTlVsZUtuUmxXY1Z6cllPTVhTakhaRHRWQXEtcmtIbkdJdDJndHN5cVJqc3NnZXZqa1BXRkNHQWJlS1hxRE5qZ2pkTFQzcTIzSXJ1dkprUQ?oc=5",
-   "fonte": "Fato Amazônico",
-   "quando": 1797513809.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Fato Amazônico"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:23"
-  },
-  {
-   "titulo": "Corte da Uva de Jundiaí inicia entrega de convites e marca contagem regressiva para a Festa da Uva 2027 - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVEhsUkl3NlFFVy0wNzBOWkpTbXhXMW91QlMzZlFEaXhqM243RnBrOW41WTIwQUdiMG55QjhQUDZ3YnY0Q1dBSjRVblNQQTlPSjVQRXhSNFJKbVI0SXptcWR6eUNQc1RFYXVOZ19OY1JzZ1c2OWRfVGxDYnhIaThKSk95bThtd1FQRVVnN0hYczlNbWwwZEE?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1797513808.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Tribuna de Jundiaí"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "17/12 10:23"
-  },
-  {
-   "titulo": "JJ: Corte da Uva inicia entrega de convites a autoridades da região - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzVRVFdlaHlKczRVV1Bvb3pPbXpTbTdycXNQWC1pQUVDNXVOYUdUZ1ZmVW1BZjJsM0R1RFI3S19xOElLcEFRclJPNWhWcTF3UGZzVXpQVVh3dXAwSU1LWmx5cWN0WFhseV8xRmN3dnZQYkRVTWlxYWFRSFc2MDBZSXBfNEZKMDdkYTlaTVhGczhrc20xRE5rSDdWQndhdXJyOWZvT2hhWFJnTmZjUFp6VDcyeGNhSTBaeFRZZHFUajdwaEE?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797513772.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "17/12 10:22"
-  },
-  {
-   "titulo": "Lula nomeia Márcio Elisa Rosa como ministro da Defesa - www.n3news.com.br",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0ZFZWhUdEVpclJEVl9tUURkdFFxSGxSLUhFd0VMQTlQbHNFdnlqdDJ2TEdVR0ZDLUNMUWcyUU96VDZ6WUtOU3NtcVo1S2I3eE9CSTkxRHk0Mmh0eU8tVF9JaUxuY2ItcGp1M2FtTFZ3dWEyaTBRTURvckI2XzBINlhVUFVIUQ?oc=5",
-   "fonte": "www.n3news.com.br",
-   "quando": 1797513720.0,
-   "categoria": "brasil",
-   "fontes": [
-    "www.n3news.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:22"
-  },
-  {
-   "titulo": "Lula anuncia Márcio Elias Rosa como novo ministro da Defesa para 2027 Mostrar código - Diário do Grande ABC",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVhSaGpLaVlwNTFTZVQxc1A0OXlEQjE1ZDVPejFVOV9URElPQW9TVlhJaGNPd2VYWjFSQXo5YUVId2Fxdm44V3hZQzliODkzNTNPY0NTbGdHTGs2TGJ1WlQyNzBhbnNiUXMwRVRVdS1qMW01Sm1GSUFXcVZIaEJMbndSNzNfUjFsVG02X3RYQ083YnJJdnJ4QnNpWlBYVUdhcE5xVG5yeWhiN3hOVXRhYVJqcERkYjU5TFN5WHV3M0l1OFk?oc=5",
-   "fonte": "Diário do Grande ABC",
-   "quando": 1797513660.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Diário do Grande ABC"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:21"
-  },
-  {
-   "titulo": "Lula anuncia Márcio Elias Rosa para Ministério da Defesa - Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNREU1bGdYLUFIOTRBempYcjdHMDhERFdzUjctZTd6OTlVekNWYkdqMTZTUzQ0eGJ5TXZoTlN3ZFg1bHBid3lXV1g1NlZDdklFNVlhNFhFNi1Hbkt2a2xlalpSdVJWQ3YxZ3ByNDY2TmNGVGNpX3hiYTBqY1hTX2YzZWZZUGYwSW9NTUNrckl0NkZwRDFvaEdfMDZJNjR1V09OM2FUclhSVERxUmtkTnlRR0hnZDY?oc=5",
-   "fonte": "Valor Econômico",
-   "quando": 1797513656.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Valor Econômico"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:20"
-  },
-  {
-   "titulo": "Lula anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa - Porto Alegre 24 Horas",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTV4b1RIVDdrQ1FyZlI1dzJaMlJ1NVNGb2otY25vOENJSmctT09Bd1hUQmtHbngyUUV6Y3FEVzdWN1E5TnNkWkwwTzBwbmJIQmVrQTRtb1BVUnQxVVFDM29nLWN6TjhMYS1JdnVIekptcm1wWHdiZmpqWG82eU9GVVZQSGxDNktuWGhmbWFvOXY5eC1ieUFLRkRtcHZpXy0wSGZJamJMUDR4Q1FRMnBxdDRtRzhkendvVlp0M0lQbGVEZw?oc=5",
-   "fonte": "Porto Alegre 24 Horas",
-   "quando": 1797513532.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Porto Alegre 24 Horas"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:18"
-  },
-  {
-   "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS como política de Estado — Planalto - Governo Federal",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM1ViOXlVNkRCMkVJWTNJdVp2c3RLTEp6YktzZ0d6VzZ4NHRMLU12VHNyUTJBSnRLcWFVRW1hYkxmc3J0SGQxTVpQek4yOEhkSkhzZHdlSmdBaGktbHFHV2djRVpTOWRtNFJjMkU1djNhRGtWSHRuQmYyYnR3WVkxZjlRRW9fQkxSMENEYk80eEtEeHBxV1NPcVp2bEdRbmluenpEMFA1UTc3WDBOYUFhWmxIQUVHQjVHcWl1OEpQOW5BT01oS0w0QjJYVWZIQXlCRkItQXJzeVJ5MUU5SEJWNGJLTXZmdGw5a0FPYW91TQ?oc=5",
-   "fonte": "Governo Federal",
-   "quando": 1797513522.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Governo Federal"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:18"
-  },
-  {
-   "titulo": "STF tem decisões conflitantes entre ministros e TSE decide futuro de senador eleito com mais de 2,9 milhões de votos - Diário do Litoral",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbHVGdlE4czJ0dUlZblNGNDlzUENROXNyM09qcFhJWExHd1h0RzhYMGRrd3FhczRUT2RmZ1EwbFNDYVZhdEFBai1CX0tUT3p4TGpSU3NCWURueF90SlV6Rm45X1FiMkZzT1hPVzlKc1cweEN2dVlCemdUWk83dFlwbEl2bHRUSXIyWHZHX3FpckhYVFlnTG41WnEzQ2dTNWp6QUhtTHdNV0JxN3JFYnNaTzZGTk1mb1VDTXZUYU90NFdZT0ZLVi11Mng3YXNDbDNUd2ROYTlqYUNjYWlrTWlRYTAtRm84OFUwRVFTclI0b3NhZw?oc=5",
-   "fonte": "Diário do Litoral",
-   "quando": 1797513354.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Diário do Litoral"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:15"
-  },
-  {
-   "titulo": "Márcio Elias Rosa será o Ministro da Defesa no Governo Lula 4 - Opinião em Pauta",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcUsydnR0bjlnNzBabDlpTTNObFVHVE1wTWJSUjE0SV9za19SVlJ0emxlSjNiNTcwWklYRlFxRHVlVzF2bWd0QjQzNmJOSGExWnBfWV9XZTZGeGRYcXN4TDI3NzBXdkFscVl3V2MzZFAtSjZYQkJxRERrRVlwYk5lVTdqUGtzVEkxVFJFR0tTblI5NnJ3aFdB?oc=5",
-   "fonte": "Opinião em Pauta",
-   "quando": 1797513240.0,
-   "categoria": "estado",
-   "fontes": [
-    "Opinião em Pauta"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:14"
-  },
-  {
-   "titulo": "Lula anuncia Márcio Elias Rosa como ministro da Defesa - CartaCapital",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckpTS29FdWxIakZERWExcGFIUmg4QzFCMFpHTWIwSzdyOERQM1QybFBxOEZMOWdMVHZtUlFPVzdXazYtQTNCY0w4TnZCZ1o3MmgtMmpEajQwUTJScExUcDFEbTZ0RHFFT2JwbzNTUFZyZ3JYaVlmemgtUTdwVm01WnBmeENPalV3eU92SmVkaFo2SlBpd0pReVp6Uk8?oc=5",
-   "fonte": "CartaCapital",
-   "quando": 1797513240.0,
-   "categoria": "brasil",
-   "fontes": [
-    "CartaCapital"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:14"
-  },
-  {
-   "titulo": "Governo Lula anuncia Márcio Elias Rosa como próximo ministro da Defesa - Bahia Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1Vmd29PVzJxZzRxdm9kdjJ4NTNvd1BRRlh1X3NLNnIxa0VvQUxYVklEc3RKVE9od3RjckxIYWxmSzZ6YVBnOWR6RjFjTzlRVUVDaU80NHFpMmh6dXJlQ1UwQ0hKSkt6WVBiZE9vbnlzdURoQ3lmeWNSOHJsS21UNjl5NHNTT0FBNE5FbjhxVS1HT1MwWXFxY2RPa0RaeDJ1cllwdHdCcnJHQmFvSlpaVmZWcU5tSDVjWXc?oc=5",
-   "fonte": "Bahia Notícias",
-   "quando": 1797513000.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Bahia Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:10"
-  },
-  {
-   "titulo": "JJ: Bazar da Apae tem produtos para festa com preços a partir de R$ 2 - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWJmQ09YdDZRbXh1cVFyRlA5UXlKM003RWRlcVdLSlh0TnRPeWJUelZyc2pUZkFmNlVqdzdyMVR6aFI5SFd6WUlDX3hSWG9hczgxY1d0bTZOblY0VlItcnp3MFdSbWliR093cGV0M1ZHZTk4OW1CU3ZmNllxeF9Wb1VLTnkxcWljc3h1TmlvdVhqSHNVTGpIZjhWUG5ObkpEQUxmN3JOczdXYU1kRzR3YjFmcFVGcFFjcllxbU5OanE2Zk1Q?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797512946.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "17/12 10:09"
-  },
-  {
-   "titulo": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa - Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkJZRVB1d3FzUkswMUFTcHRGd21WNzJlVWdScUF3VmVSeWJKaUt5OXFJcWtQZzBCWVFUWnd3UkZjM1RxWEk0eHdyQ2xHUTV1MzRJNDVJZFJUTnE2LTBYd2N5VEdYQk52b1gyZ0ZmeHlEbW9iWUMxQUtOTF9ndnVCcDJPVy1sOW9YSnZlR2o2MEd6RFVqbVFNcnYwRG9QbTVuejFYQXIyU05HS1BuWjdZZnJFOVhScnNYOGdpTlNFazc?oc=5",
-   "fonte": "Folha de S.Paulo",
-   "quando": 1797512880.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Folha de S.Paulo"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:08"
-  },
-  {
-   "titulo": "Tarcísio defende novas concessões no segundo mandato e promete rever modelo de contratos - Diário de São Paulo",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemcwUFV1aGxYSU1Vdjg2bUxXcDdFVHlZaUwyVHlwWGVMTUdRVEZudjNMd2JKMVphMnp0T1pwY1B0NlM4MmF2M1ZaZjd4MDJNbGFzVVB6cXl6c2ZrVjdEYlkwWmQ2bUtJanJQSHpaU2JOMV9sYUhZaWFkVHhmdThfOVFwanMwdTVNbU53X0ZLSVVQeU4tMTF6by1uX3ZlbmllNXZ2XzZhdUdGd1dNVEp6YmwtZHBJcHVQSF92MDVRQkRvMWQxdFZMZENEeUNzX0tDQkFCdGhRWlPSAd4BQVVfeXFMTmh4WnhWVHRmS1lIenZUMDNMUXJldmdzZ1dZdXkzOXV2N2IzTDQ4MmZJLXRid2p0WVItZU5aVUhkXy1OV2pFWFFnZ2ZZX2h6YTQwVUdvM2JMUktwQ0djMmw3YXNlazNyaVAweTgwOGR0dXJma3lhV0NDdzNXY2tiQzJ1RHppcVN2NWlOYWdpX1AzbTZidDF2WWozbmNnZ2VvZHc4ZjFOQnlXOE5wOGdXWV9ZbkZRb0hjd1djZGFTRVBvTFhrSGlNbkthVlVxc291cFJkRkxIWi1zNzUxaUl3?oc=5",
-   "fonte": "Diário de São Paulo",
-   "quando": 1797512620.0,
-   "categoria": "estado",
-   "fontes": [
-    "Diário de São Paulo"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 10:03"
-  },
-  {
-   "titulo": "Homem é preso com quase 2 kg de maconha que seriam levados para Praia Grande - Santa Portal",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3hUdzRwaEs1SS1xeER6bEtCNWcteldabzFwNUR5X0VRcUNnSl8wcFJMeFNzTVZuMFZNYlFMTTlUSGdwSjltQ0hhRlVHek5RRkV3OHB0Y211WVk1dm0za1JWXy1jRWdhdG0ycFJIajZrU2RzWmVQYzBUdng3aHNmazJBM1pfUjJpVS1HY2hMV21kbGpsbmxTSS1XMFQxOC1TNlV3bnJYSmU0T1otUTNYWXdB?oc=5",
-   "fonte": "Santa Portal",
-   "quando": 1797512400.0,
-   "categoria": "estado",
-   "fontes": [
-    "Santa Portal"
    ],
    "urgente": false,
    "assuntos": [
     "seguranca"
    ],
-   "pontos": 5,
-   "hora": "17/12 10:00"
+   "pontos": 7,
+   "hora": "17/12 11:06",
+   "foto": "3890ca30dd65.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://tribunadejundiai.com.br/politica/leandro-basson-policia-ambiental-jundiai/"
   },
   {
-   "titulo": "Governo anuncia Márcio Elias Rosa como ministro da Defesa - Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMnlfSHYxekQ3YjA5T3ZubkhNQnVBd0QwZlNIUjJKbFV6NkV4bW1ybkVIRDRHNkYtNjh0TDAwZS1aZ0dhZHlHRlpqMnE0Q28taFNUM3gtMEJkdE5peWV3b19QUU9BTjAtYl9xaERmV3dFU3dsZ2dQWmVHem9WUk1MRjBNWXV0UDA4Y1k1S0U3NHc4Tm4tdjYw?oc=5",
+   "titulo": "Governo de São Paulo anuncia intervenção em concessão das linhas 8-Diamante e 9-Esmeralda - Portal Opinião Publica",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVg5MXM3b291NGRneF94V2xOa09GUnc0MlZObjZxck9KTGk0WURZNEp0V2hOMGpTWEIzY3FQbVNQZF9KbGJCSWFlNFByYXM1d0NFeTRZXzBOQ3RTM3JySGdRaTM1aWlHaklmRHVQYkV2VWg0WHBZdVFaVDV4cXpfd2pPdzNxenJobll1NVJvUFhEejBFLXBrc0ZUU25GMDlJX1o3RFhVam5ienVmM2c2ZEJ2VDlwUE1PYlRiR3lTb1R3OS1Pa3VxRVhSay0weVJHcGR0SU5ydXVLR2Z1VGxWZjZn?oc=5",
+   "fonte": "Portal Opinião Publica",
+   "quando": 1797515760.0,
+   "categoria": "estado",
+   "fontes": [
+    "Portal Opinião Publica"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito",
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "17/12 10:56",
+   "foto": "6b90a0793ba0.jpg",
+   "credito": "Foto: Portal Opinião Publica",
+   "foto_tipo": "materia",
+   "foto_tamanho": "700x524",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.portalopiniaopublica.com.br/noticia/14584/governo-de-sao-paulo-anuncia-intervencao-em-concessao-das-linhas-8-diamante-e-9-esmeralda.html"
+  },
+  {
+   "titulo": "JJ: Jundiaí Empreendedora tem quase 2 mil vagas de emprego - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlBzQWw2YmR6UC02dzNvZXhIRDFwUGN2X0JqSkdmUHVIejNET1FFLVEtQWlmQzBxQTRCRHA5TC1qOU0zZm1IbE1EWkM0NXdmckQ1RGw0bXFxZmtVS1ZxRmZmenhwMzJOQ25vTExodk9OYkliWUFYay05cXhFMnhkaDZtTkNGNWdVWmtsdHJwRXFuZkxCcUtLclZUOU1CdW5LNS1OTXhnWlU3QTM0OFlSR2Z6OElRMjg?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797515381.0,
+   "categoria": "regiao",
+   "fontes": [
+    "sampi.net.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 7,
+   "hora": "17/12 10:49",
+   "foto": "35973f00bedd.jpg",
+   "credito": "Foto: sampi.net.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x800",
+   "foto_qualidade": "media",
+   "materia_url": "https://sampi.net.br/jundiai/noticias/3025982/jundiai/2026/12/jundiai-empreendedora-tem-quase-2-mil-vagas-de-emprego"
+  },
+  {
+   "titulo": "ALAGAMENTOS EM SP | Moradores da zona leste de São Paulo ainda enfrentam os efeitos da forte chuva que atingiu a capital. Nos Jardins Helena, Pantanal e Noemia, a água não baixou, e a população teme novos alagamentos diante da previsão de outr - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZUpvRTBRQVRfcHlrZXZoeExSTjBWVGpfZlJZRlNhYVM5VElFMnl5b1BjbnRkM0ZkN29iOGkzbTFoMUpZdFpNUmEydmI1U2dRVC1PYXRR?oc=5",
+   "fonte": "Instagram",
+   "quando": 1797515252.0,
+   "categoria": "estado",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima",
+    "servico"
+   ],
+   "pontos": 7,
+   "hora": "17/12 10:47",
+   "foto": "fdaed2fccc71.jpg",
+   "credito": "Imagem ilustrativa: W.carter / Wikimedia Commons (CC BY-SA 4.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1600"
+  },
+  {
+   "titulo": "Começa venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQzRMMXN0ZUV5TFV4T2ZvZFNFZkVRQzUzSVotT2lXZkMyZ1VmNmlILTZkaWFFb0psU0l5X05tdEFXTU1HLVhnNzB0TGRUQW9ONTdqb20tNmlGUkUyU2FlSVNXRlRnSEl6Nmw4VUw5c2gzdnRuUUJfU1hZQzltR25CSkhYUlJ3WGFDSHA1bU4xRlhHcmZsbTg4S0Vn?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797521907.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 12:38",
+   "foto": "035b650a14ab.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "800x450",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/17/comeca-venda-exclusiva-para-o-premio-de-r-1-bi-da-mega-da-virada/"
+  },
+  {
+   "titulo": "Atleta de Jundiaí, Cristian Ribera é campeão na Copa do Mundo de esqui cross-country e na prova dos 10km - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYkZEbXAwNzkxcXlYMHEzT1ZzaHo2NkFiWHppRHcwMDE5UFA5azZTOWhZRnowdkxzZlBvYzlDX29RbHlVSDBpeEx5OF9wV0xfY0ZkeF8xLWx3YmsyaE9vQ1VsNy11QktTV1EzN19YWDh4TF9XNngyci1nbF8ySGU4SW9QN21HQ1dxd3ZkQ3FSdjdJRUtrNjVOX3NBUU5OTmNYZUw4aEFvd29NQ1RadmFsVEY5MjQ2dnlzSGI5ekNwcDUxTXlVUFQtZnRqVVl6dw?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797521733.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 12:35",
+   "foto": "732bb16b4353.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/17/atleta-de-jundiai-cristian-ribera-e-campeao-na-copa-do-mundo-de-esqui-cross-country-e-na-prova-dos-10km/"
+  },
+  {
+   "titulo": "Lula anuncia permanência de Padilha na Saúde e diz que ministérios estão '99% definidos' - Terra",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSklhQzFkTjl4NElrM2NfaWs0ektxbU5RdF9PNVMzeGZTUFoxS3p1NTVtYkdyNkJLSUxENWRNaWJ6NzliaUk5b2RzXzVpaXhnNm1UZjRjc3RfaFRJZldHS2NGNTk5ZFQxMDBGcWdXYzdZOU9NMEJDMjFkeVJSME9PYTIyMXhMQUlObHU1Y3ppQWdjT2tSNzlVa3J4eVBpaGItWkJMYklSVTh0ZnJGa19ZS3RHMk9UZ2JHai1yY21nLTk3aXRUYmdnMmRsZ2F2NjZFSXJFekNYaS1TclNiMVBXMXdkZmtuMnpzVmZaSEs4X3hvN2h5S2NZTlhSRWM5TG5oQVpteU1mTWxma01Ua1E?oc=5",
+   "fonte": "Terra",
+   "quando": 1797521640.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Terra"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:34",
+   "foto": "a98e697e0302.jpg",
+   "credito": "Foto: Terra",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.terra.com.br/noticias/brasil/politica/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-ministerios-estao-99-definidos,d39b3318714a68cbdb729e36639ad9851d5lph05.html"
+  },
+  {
+   "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa no próximo mandato – OHF News - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CdGhscEZwWFlQbEZ0MWFxRXpnV0FwdUJMUjVXTGhELUl0a21GaUVCTm5pMFhTeERJakdJ?oc=5",
+   "fonte": "Howl.Link",
+   "quando": 1797521598.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Howl.Link"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:33",
+   "foto": "7ec4035bf302.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
+  },
+  {
+   "titulo": "\"Respeito\": Kassio nega \"guerra de liminares\" no STF sobre caso Dallagnol - Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3ItVUhfektDVGU2azN4Zmdkb2hjQzJaZGNfZVZSOEJLQ2tnU3BQMjNpdzJJZ1VYMjVsbDA5eFM4Z0ZQVnItanZ4aXVQU05RSkN1YS1KM1A2UGJvOE4wa0E3QzJ2djBMV3lKY2ZvUWFQYTVzdzlzTjZsN3pVYmlYWDlyUDQ1NWJ0ZTNMUG84d1Q3bTQxRjdKd0hPWVFQWmR0VHBIOA?oc=5",
    "fonte": "Metrópoles",
-   "quando": 1797512340.0,
+   "quando": 1797521460.0,
    "categoria": "brasil",
    "fontes": [
     "Metrópoles"
@@ -893,43 +534,271 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "17/12 09:59"
+   "hora": "17/12 12:31",
+   "foto": "a2df3e617d18.jpg",
+   "credito": "Imagem ilustrativa: Daniel Pavan e Silva / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x900"
   },
   {
-   "titulo": "JJ: Ciesp Jundiaí compõe mobilização do programa Elas na Indústria - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUJGWTNZaVhPZ1NiYmJsNGlBMDVtU3FlM21ucGpIbWF5NU5OQ3M0SXFERUtCeHNUZUxwaDM3ZWFQRWRNRDFBcFNROW11emlkeEh1WGwwTk9VTHJ3aURTa1JVc3FPQ24ycmQ1VTNpNHhIM25KVnBPRkt6akF1c05FXzRZaFBWbEQ3WDF0UW5OZXZMTHYwaVJVbUQ2ZnVVMHpIT2xTMnF3emlvTFY1WENxM09oa2tsUmpJQ3R5dm1adks4QQ?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797512298.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "17/12 09:58"
-  },
-  {
-   "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por mais 60 dias - Rádio Mirador",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3J6V2x1c09qWUY4OXJNOG9RdTdaUXFDdzZNR0hWNmY5NXFyWjhNMzNnWmxKazkxNnFCSW81Mk1yQ1hVaUd2ZUpBY3BIWHpOQ3VtaS1qY21OZDl0QWpSRTYyd0VmZU9ja2djRFhJLXE2Nk9HQlJ4Q0l2NHhwSlJyOGZwRGZSbXZiMUQzOWhUUTB5Q2hqbGNfTU9GejVXMjRwZDIxRmZ3?oc=5",
-   "fonte": "Rádio Mirador",
-   "quando": 1797511414.0,
+   "titulo": "Lula anuncia permanência de Padilha no Ministério da Saúde - CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPenRHMlVVU21Zb0kwWUZlcXVJUGdXYVQ1Mi1aNWZ0Y0pDTjZFYmRZZFA3bWsySkltZVYxWDhxV3pOdlBtcTJ5elpBcERLc1FrVm5WMVJvM0JHcERoakctcFBnRGpZdFlDWnlKV2VuUHl5ZFdXZk5nMWJFM2pYdWZXWHE2SVFfR0tHZHpnSC1DSGdma3hjUlVzMTYwT3hQQQ?oc=5",
+   "fonte": "CNN Brasil",
+   "quando": 1797521399.0,
    "categoria": "brasil",
    "fontes": [
-    "Rádio Mirador"
+    "CNN Brasil"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "17/12 09:43"
+   "hora": "17/12 12:29"
   },
   {
-   "titulo": "Bazar da APAE de Jundiaí tem produtos para festa com preços a R$ 2 - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnVfLUNfTHpOX25XY1dQeUpFRVBtYlBkLVZINVE4bEJPRF9Ka00xdEFYd0djd3J0U2lYTjI5THFGV1hjTm5MVFlKa3h6a1pIVklwUFhmS08tYm9zSWZUaXI0NEU4RTlyWHFaWVo4TmlkcGwzZnpia3VKd3J2enVNRUk5TVlnVW55LUxTaXJDQjRkdFI1cXI4cmcwbw?oc=5",
+   "titulo": "Lula anuncia Márcio Fernando Elias Rosa como novo ministro da Defesa - Jurinews",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVBhWTJ6QTVTOWhOZUJ6M2gzSnJadVlJWUNUbnRSYVV6Qmt4Q2tvSnVMMjJIQUJ5M0t5eS1waTZRdDJLZnN3Zmc5WWwyOFhIbDR3NFlwOEEtYzB3UjZTejBaM2Q0MUt0VFZyckpFbDBocG5KVmRXaW5zdXpCOEhVX2pqMUx0Qk8wSC1zTjhPWHBuV2VPNXFwNnUwaFptbHJNSWJMamFIVnAycjBhT1hR?oc=5",
+   "fonte": "Jurinews",
+   "quando": 1797521340.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jurinews"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:29"
+  },
+  {
+   "titulo": "Chuva deixa cerca de 2,1 mil desalojados no Estado de São Paulo - A Crítica de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcDVqWUNsalBLeDlHaFZUdzZLdEdpeGtYLTBmWmthYzRLTHVQeWNJdjJjU1ZUUTlVa09Jd3lxakdlT09IWlpZUldMMHJ4TUI0VXNldUZGR0plSzFyVmZMWUxhVERTUXFSRzVXZ285V0UxeXNybXQtUUhzRWJBajhRclV5X2Fqa3lS?oc=5",
+   "fonte": "A Crítica de Campo Grande",
+   "quando": 1797521040.0,
+   "categoria": "estado",
+   "fontes": [
+    "A Crítica de Campo Grande"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:24"
+  },
+  {
+   "titulo": "Lula anuncia Márcio Elias Rosa como novo ministro da Defesa a partir de janeiro de 2027 - Jornal Opção",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdmk5MEdJSVYxVk1mOEZjNF9fcDc0ZkJkT3RwRzRWaHdpWVgyNDZ0Y3F0R19sNXhXOFJBakl1d09sZUw2UnJOREdJX1phOHZ6Ym5pOHJTQ2h6SU9EWFBsaXAzaFhEcTB4ckVfNGptazlzNmVvLVB3VkVkVWdyX1BXVlpJZ1J4aTNGUjB4blJBQmpUVHF1S2RSbUY1d3NOV1pVUmNYbHpmOFlCUTZtTHJJZ3VDYTFWcWc2TUZwQk9pc2JuenNlMS0zVGxqeEdIdw?oc=5",
+   "fonte": "Jornal Opção",
+   "quando": 1797520860.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jornal Opção"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:21"
+  },
+  {
+   "titulo": "Lula anuncia Márcio Elias Rosa para Ministério da Defesa - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBabGZrMC1pc0F0SkNVcW4zRTJaNnRXWERoMlgwN3N6aWk4dnl0clREY3ZIM0RfQlZmd0Zadm1hczRNUF9DVHNIZHVWVFNoaEJYTGRMMWhhb0lnS2l0cF9mUENEOXdMZw?oc=5",
+   "fonte": "TradingView",
+   "quando": 1797520824.0,
+   "categoria": "brasil",
+   "fontes": [
+    "TradingView"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:20"
+  },
+  {
+   "titulo": "Lula anuncia Elias Rosa como novo ministro da Defesa em seu quarto mandato - Blog do Ricardo Antunes",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzVienlRQUd3ZkpnX18yVUZrMHdiaXBuekMzUEt5WWwtSzlHNjBRZ1JmQ3JUd1hEWm1Ya3dPME03aFZMbmh3bWw2TDdjbXVmZmxCSGM4VENLWDZtYlZ5YXVMN1EzSHhIWnVxZGdZdGRsQ3dwN3V6bDU5MlRPamlDZlVkMXlsY2xZeXhBcGo1QzFZbS1HQ3NobmVmQUFBUDliNUt6QQ?oc=5",
+   "fonte": "Blog do Ricardo Antunes",
+   "quando": 1797520668.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Blog do Ricardo Antunes"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:17"
+  },
+  {
+   "titulo": "Governo de SP mobiliza ajuda para cidades afetadas pelas chuvas - Portal ABC do ABC",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fUE1hLXdlcDU2ejdRM3FlanlidWFxUDVHYk56VG9GckJnXzl4T2FqYlAxUXVCSEFGNUZMUmRSVzZ5SXlvQTVYMlJOZlF5aEJaYklVeDZOczY1WndfcVdUdTRCd2Nobm0ySHM3Yi1TVlVSZ1E?oc=5",
+   "fonte": "Portal ABC do ABC",
+   "quando": 1797520533.0,
+   "categoria": "estado",
+   "fontes": [
+    "Portal ABC do ABC"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:15"
+  },
+  {
+   "titulo": "Lula anuncia novo ministro para liderar Defesa em seu 4º mandato - Terra",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRmZkU25WZVZhNkFVempzcWR4MlBMalRCNFAyVzJKbkVybW9JSS1YU1NGeUFJSnllNUlYWV9IN0lKREJzZmhPZHo4OHBOdDRaVWhXUmJUQl9yejJIdWZIemRkVzF2UmxLN2ZTaG5VbVl4VzlaS0Y5ZEQ1SEduRGZFQ3BuN3BObkFrNHRKRVVhc1IydTdubUZOeHpYOW9UR2JtUjZMXzhJRFdDeXAxUlRWZlV0ZzNGbktVUFFONzE5OE1qZmVuRTJqUTZ2Nmlyckl2bFZYdHZPWmVIR1Vyel8tRjN2QQ?oc=5",
+   "fonte": "Terra",
+   "quando": 1797520440.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Terra"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:14"
+  },
+  {
+   "titulo": "O governo federal decidiu manter por até 60 dias a alíquota de 12% do Imposto de Exportação sobre petróleo bruto e minerais betuminosos. A prorrogação foi aprovada nesta quarta-feira (16/12) pelo Comitê-Executivo de Gestão da Câmara de Comércio Ext - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXOWFlLW50eWliWVRkRkIzMU9YTU84TjN5Nlg4MVpNQzlkdWszeEtTWVNHQnBRQW9hcDdBTkZwQ1hWTjFYelhJYnNTaHRnYXlMSUE?oc=5",
+   "fonte": "Instagram",
+   "quando": 1797520335.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:12"
+  },
+  {
+   "titulo": "Governo anuncia Márcio Fernando Elias Rosa para Defesa no quarto mandato de Lula - Opera Mundi",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUDRCMk9CRlRONmMydVQxaDU1cURLU1U5VzU2YmtkV3VXaUoxSVpFWHVOOU9rVndYWU42dFY3aFliRFVtZnZscXQtaDUtQ3FLb3FweHp6LVpXaDFKLVdXV0lXYnJzQ3pVTml5VzBzYV9pQkFYcnMwMDRlM0ZmUFNjRmJiV2IyajBIaWV5dTZ2dnhablU5ZS1BRzY2UlNBWW5ldEJ2WFZtM0ZINU9pbGlScFM3SGhkeEI2Umc?oc=5",
+   "fonte": "Opera Mundi",
+   "quando": 1797520265.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Opera Mundi"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:11"
+  },
+  {
+   "titulo": "Carro cai em cratera na BR-393/RJ mas ninguém fica ferido; rodovia tem interdição parcial, em Vassouras - Estradas",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnZaU1FvZ056QnhpUjVEcW1hRWRDQ1NiTFBvOGtjN0pEYVZXV1dPaFV5THE4YnNDSk1KdjAzcU9SdVRqRUE0WmxiVV9NaEl4ZUVuTDhuemRic0tKMWt0XzZfU29qcHRIcEtsYWI2ZElTNWxNSzI5Q2lMckd5NFFDQnNFV1NyLVBLaWZ0dFBQUWVleC1JVUl2d1JQUXVYUE1FVXBGWjJxZTVCLTdoOGhlOEhfNGxJcGwwcVhJWk9UQklWZHk0?oc=5",
+   "fonte": "Estradas",
+   "quando": 1797519992.0,
+   "categoria": "estado",
+   "fontes": [
+    "Estradas"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 5,
+   "hora": "17/12 12:06"
+  },
+  {
+   "titulo": "Feiras Livres De Vinhedo Terão Pausa Durante As Festas De Fim De Ano - Jornal Terceira Visão",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oVjZxZlRoOFBENkNhYXFSb29ubzVQZFpoZ1V2dlp4NnVMSlVzMWcyTlVYRC1GY2pScnNJMGNkaGZCQzdwakpFbFRCOGhXOE54aDNPYW1YRk1ibWdYOV9HbmdZR2JmM0pTUFh6Ug?oc=5",
+   "fonte": "Jornal Terceira Visão",
+   "quando": 1797519868.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Jornal Terceira Visão"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 12:04"
+  },
+  {
+   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por mais 60 dias - ISTOÉ Independente",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80MjZVNkk5dkVmX2x6QXhxWkNxTTc3clEyZlpPdUR1MHVhcW85MG5zMFBpbUg2Y013QzJQRGp0ZFJLYTBsd2U4NldqQVB6RG5iWDNUYXcwUTVkNmF5cTY3cUFsYUZaVGxGQ2NZQjUybVl4cDhJQndV?oc=5",
+   "fonte": "ISTOÉ Independente",
+   "quando": 1797519415.0,
+   "categoria": "brasil",
+   "fontes": [
+    "ISTOÉ Independente"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 11:56"
+  },
+  {
+   "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa - Jornal O Sul-Mato-Grossense",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTFodHNIZzBOM1FzSDIxam9Dc0p1bmg4bGdDa1RHZHNaSnZWZTR1SzFkWl9QVWdvN3pMMDA0QVBjN21NcHVQM1docy1pc3hydENlZmhLLXNLWnNKT3BXOWNYaHJtZWlwWFloTUhMblRoZTZ1UHh2OUI3dlN6YkcxUHBfOC1faUI0QldQaE44VFJVWEpmTTdEQTRDLWtuUTJJcXkxRG95akkzSDh5ZGVHT3lNTQ?oc=5",
+   "fonte": "Jornal O Sul-Mato-Grossense",
+   "quando": 1797519312.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jornal O Sul-Mato-Grossense"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 11:55"
+  },
+  {
+   "titulo": "Orçamento: relator propõe recorde de R$ 68,7 bi em emendas para 2027 - SBT News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNWR3WGN4MzJMY2dkOHRfYWN1REs1NkM2T3dEbnBudzAwOVVSSTZqZHNKOGthZUY4Vkh0LWVqQ0pTNzdvMUhNLVROaVlId0FldTFELU9HQ2pSNFZ4Y01VMEozWWwyOVgyY19acGhOdzY2R1Q0OGdidVlPclQwRVRRbUgydWxrT1Jqc1RaRk10TmoxaktfMmx5UXVxT0dkSTVNdUVKOGNqa241TU5qdFY0?oc=5",
+   "fonte": "SBT News",
+   "quando": 1797519102.0,
+   "categoria": "brasil",
+   "fontes": [
+    "SBT News"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 11:51"
+  },
+  {
+   "titulo": "Governo Lula anuncia Márcio Elias Rosa como novo ministro da Defesa - Diário do Nordeste",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRURLWDIxZGx3dlpmRVR1SnhyMk5kdjY3LWhiT0Zxc2F3WmZLbWVMcDVpdWpWZ3pia2xKTndSdmdYTWx4blM2RFd3SHZoZ0NkUlRjNGJfclpiWktsNUpyOThnZ05YTmpKRE53SFF1ckZLRFRYRFdtbWtjRk5aSUluZUlHdk1XbHZ5aXdra3dNQW5FaWRRZmE3TGR5Zl9qQ2N6Q0xyNEQwZ1ZKQ1lrMDhPdUJrMXE4bjRCRHpXR05KV2pkX2RwdHlnTXJyQ3E?oc=5",
+   "fonte": "Diário do Nordeste",
+   "quando": 1797519025.0,
+   "categoria": "estado",
+   "fontes": [
+    "Diário do Nordeste"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "17/12 11:50"
+  },
+  {
+   "titulo": "Leitora agradece atenção de fiscal no Terminal Colônia - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDY2djlsc2NHZ1hyZ1lobFJNM0NaMk1IajdKZW1pUVhlSG1BaVh0UmpTa0prNFFnUlZNVmVoaklVN2tEaW1CeS1rVktlajItcDY1ZURQQ05hdnRCdkFlRlV6YzFWRFkxQUMycTFTNHduRVFrR1lYM0U4dmpKenZVb2Vsd0U2SUk0U3JuRQ?oc=5",
    "fonte": "JORNAL DA REGIÃO",
-   "quando": 1797511007.0,
+   "quando": 1797518747.0,
    "categoria": "regiao",
    "fontes": [
     "JORNAL DA REGIÃO"
@@ -937,103 +806,59 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "17/12 09:36"
+   "hora": "17/12 11:45"
   },
   {
-   "titulo": "Homem morre após suspeita de choque elétrico perto do Terminal São Paulo, em Sorocaba - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQXzRkMmN5cUI0R2NONEdxY3Zla043TEZmczRzekxqSi1JTmQ4SFNIWGRIcWFaRV8yQzNEUmdrWEdjM1JZZUpuUmx0MWI4QkFrbnk3dDBVV1ZhOThSNi0zbkRESjBOMm94cThrck9ZS1pLb0J4c3htdDFVX1QyeHNSZzJ0RjVDR0RIeVRlWWRNcnVnaXRGV3FoMy04THkxbG1oTmtMTGV0YkF5ZzdBeHVXZGln?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1797510761.0,
-   "categoria": "regiao",
+   "titulo": "Governo prorroga imposto sobre exportação de petróleo por mais dois meses - Plantão Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmtsdFpCdjVvQzhoYkpxWGVrZU9hOEM2TmxJRXl1cnZNSm8wb2pGX1FzR29LTWhHWlltVWZQMzQ4WGZ0OFNKeHhlTGxEY3BXck9EbUppQXFEQ1VuSHVrVmRFampwZEtBel9YTW1zdjFoT1h0X1MyS2tOcTlCZnpSdVBuMklQcHZvczVFUkhuejg3ckl5eEk3Wnd0TzJfTFAxOXJFanZvSWhsSTVqOU56Wnl2Vnh6ZUxnSFhz?oc=5",
+   "fonte": "Plantão Brasil",
+   "quando": 1797518695.0,
+   "categoria": "brasil",
    "fontes": [
-    "TVS+ SBT"
+    "Plantão Brasil"
    ],
    "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "17/12 09:32"
-  },
-  {
-   "titulo": "JJ: Professor Amparado vira lei em Jundiaí - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFdPNXFkYkJTUXlZR3UybXlUak5NLXR3d1VCUG5rNUlVMlUtM292SnNrNmR3a0V5UnhnNjRuX1l3by00QXR4WExTZlRjdWd2Z2gxU2FiQ0FfOWlIczV1UjR4eFFLeGR4YlpaTVZOVUVMRWlIdElyNVBlcl9NZzNkd0N2blk0NFRoM2cyc0N2WHVWZU11UVlzc1FHaFpLSWQ1WlRj?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1797510600.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
+   "assuntos": [
+    "politica"
    ],
-   "urgente": false,
-   "assuntos": [],
    "pontos": 5,
-   "hora": "17/12 09:30"
+   "hora": "17/12 11:44"
   },
   {
-   "titulo": "Pórtico na Castelinho em Sorocaba: concessionária diz que estrutura é só de monitoramento, sem pedágio - Correio do Interior",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxeU1wVTBqUzBOT2JCaHVGRk1MY1ZsVHhDSm52c2hoQzlOZ25JUWJ5ckgtT2dvMmg0WkFlRGc2QW9FMTJ2cVcwTC10TUlrenY4T2xkTHhrS1lZbXI4cmF0NjVlcFhtVjdCWDFIc1JkaXlqRVN4LXBxSWR3?oc=5",
-   "fonte": "Correio do Interior",
-   "quando": 1797510480.0,
+   "titulo": "Pedágio na Régis Bittencourt (BR-116) vai subir para R$ 5,10, mas ANTT não define data - Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWloxcDRaZTBDNGMyVXVobi1uX0JFLV94U0ZWM1ZTWllWTmhYRWRiNFhVZlprZ0llRnpSRDZDMm1sN0hBTFpCMml4Unk3WXpmcmpncC0tLXNOcDltejBVb2Nxb3FqLVN5SWlKTVlhZzJTSEFlVjRCTURDMFFiRVdvWmJGbHVfMWdyb0p2M3Z2SVgycTZpbF9xQ1ZiV2lheWcxV3NPNkp3ZkExQQ?oc=5",
+   "fonte": "Estradas",
+   "quando": 1797518577.0,
    "categoria": "estado",
    "fontes": [
-    "Correio do Interior"
+    "Estradas"
    ],
    "urgente": false,
    "assuntos": [
     "transito"
    ],
    "pontos": 5,
-   "hora": "17/12 09:28"
+   "hora": "17/12 11:42"
   },
   {
-   "titulo": "Jovem levado por enxurrada em Cajamar é encontrado com vida após buscas dos bombeiros - UOL",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGZVS2FFYXM4cERaZjRLUE95TXYxOVM2YlV3TEJnanZOYmlBb3VVRUNCSDMySDFIVzNyLWc0OUw1aHV5ckZYQTBPa2t1RFBSVU5xd29sd3U0clRoei1nNmtDR19EakVYWklYcGdwbmVNMkVDenF0ZEl5N05UOTRSRlRFTV9MMHdQYmZ2QWVXNkdvNkJsVDZIdGgtcXFCTG9XZ3VmbUx2RkZDM1JGR3VRYklCZGxZOXM?oc=5",
-   "fonte": "UOL",
-   "quando": 1797510019.0,
+   "titulo": "Atacante do Corinthians se torna alvo do Novorizontino - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNEtXZXhzWGR3YUZsUmphbUZFX1JWSUpUbVUyTUs0dUE3SXRhb1EwMFhtYkNiai15QnFadzhTMFZSUVdjemk2YUg0ZzdSRU5vN2l2V1dLRm54c2J2V0tCYWNmcUxqVFd1b2JYT3NGNWI4VXJ4WTFyY0l0UldNbEFVekltcklEWmhMbXFaSDEyMFR5Q1dZa0ZURGlZRmVEM1IzV3FV?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797518413.0,
    "categoria": "regiao",
    "fontes": [
-    "UOL"
+    "Tribuna de Jundiaí"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "17/12 09:20"
+   "hora": "17/12 11:40"
   },
   {
-   "titulo": "Justiça determina reserva de 100 vagas para PcDs em concurso da PM/SP - Migalhas",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2JlRGdJdTJtNnpuUFNfa1lKUWJVNUNBNzNVRHFwQWN6RmNrZTBHQXhzRllDWGo1c2lxaTZjRFVERzRhNmVyek5GT1Z4Z281U0otTnplZFd2U0xqbU9DTnROY2psb0E4a3ZjYlRhRjlUcDNKVXZIbXkyc2piMElOdmhtSG1SWXk4Yk5rcFFZZWVOaTlVTlVJcEdadW92WW5lelpRUVBQRk5YVDltQzNBRFh3?oc=5",
-   "fonte": "Migalhas",
-   "quando": 1797509820.0,
-   "categoria": "estado",
-   "fontes": [
-    "Migalhas"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 5,
-   "hora": "17/12 09:17"
-  },
-  {
-   "titulo": "Governo de São Paulo aprova orçamento de R$ 411 bilhões para 2027, o maior da história - www.bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMW9YbVFTckVka3V1RE1RM0Z4c2d3eGRBWlhIRm5HdEZ4ZGk4dXdmNlNTOGhhXzF0WGVvS2g1aTljbG9QVDNBb2F5YUhMQTVDU1F6RE5kdHNZcTh0T3RPTTgwcnlZRWlqbElELW1qYkUwaUVZZ1ZEZk5ONlVIbHQyWmtRSEx0QjZ4aFQtTWxPdlNQaFhvcWE5MlFDZzlFRjQ1b0prNWRGU0RPSzRfdmFFU3NKNHB4U3N2NVczcWRFSExWcWFRYUJxMw?oc=5",
-   "fonte": "www.bra1.com.br",
-   "quando": 1797509453.0,
-   "categoria": "estado",
-   "fontes": [
-    "www.bra1.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "17/12 09:10"
-  },
-  {
-   "titulo": "JJ: Seguranças são ameaçados de morte por dupla de ladras - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWU00cDRwSG10bVpyYTMzc0tQZW9mNmEtWGV3UW1kdkZ6eGpJUmV3NkhjRGRjVkhWaHMzYTFYY2lpZkRFOUFLZzdoSXUyTy10MFB1M0ZiMTFXT0VrcjNST09QRWd4RjlHNkN4bW00LTdFOUJYMmxBTDYwWTVUNGpNb2VEUWRjbEZnZVhKT2xWdDEwTVVsdHZza1lLUWFJcTFjQnhOT3hGVkdBVm92ZWtnSXl3a01FUQ?oc=5",
+   "titulo": "JJ: Várzea Paulista diz que a população não ficará desassistida - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMm10YS0xY1k0TVR2QWRYVGtUTUR2RUJROGhOVnI3dmczS0VKMkV4bE1QMnVWOUxKbGdBSENnZ2Jhdi15dnJROHhjclNJNUhlQXZNOWt6MURsOU5IWTlWbjlZbEdGR0pBYjNiZDgyUEJYT1FyY3NQYXpQU1JVR3MxamJiSno3VWdZeVVXMzRPVW1BT3JlTkhxTERZTDBraFg1Qld1SWlQVWZuRXljdWpudFZISTBZNXRPb3JVRg?oc=5",
    "fonte": "sampi.net.br",
-   "quando": 1797509094.0,
+   "quando": 1797517351.0,
    "categoria": "regiao",
    "fontes": [
     "sampi.net.br"
@@ -1041,125 +866,157 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "17/12 09:04"
+   "hora": "17/12 11:22"
   },
   {
-   "titulo": "Governo de São Paulo Declara Fim da Cracolândia, Mas Usuários Se Espalham e Denúncias de Dispersão Forçada Aumentam na Capital - Repórter Maceió",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYnJ1RlRZV2QzVkNTOTdNUG9RUDc2dmViMGZLZzJyU2VzR1F1V3lja041Umxmd0NfdlFZaGlybTNPV2NzWnc4X1pzNC1VY2syTjQ2a3lzMXhmMXVXZnVKbGUxS1dmeTB3bGM3dHMyTW1FTlpMQXZVeHV4R2E5ZDV0b21NbllKWUhvbFgxb0xLenlZbjNyck4zM296RUdsZlVHVDQ5Uy1uTU1YaFVjS1hnV3hnV1ZqRC1TbGd6RTN0azc4UjdQeE1UZE4tU2hfdjktLW5sUEpRUDluclV5dUMzMzVfLXJtX25KQ2E3OQ?oc=5",
-   "fonte": "Repórter Maceió",
-   "quando": 1797508860.0,
+   "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa - Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkJKbUFybndVdFZ2MW5wNUVYQzV1SVRCWE5BcS1fTmhOamRyQW1uOTJnYmpBTjRLdWpsQ1F3MTR6NkUwaXIybmVmSjZ0V2c4OEhWYVhJZEhxazNsLS00VXp3SmdvUHY3T1BUaXZqeG5idWt0dTd3Y0dpYXJzWERSQWRSenpIbWFTWUg4VWJFSGVCRVJQRXJuQXoyMTdWYlpNWEtFbHpFdF85SmtuMG5xOFUxbHlQN0NFWVZBM0R0VHZwQQ?oc=5",
+   "fonte": "Agência Brasil",
+   "quando": 1797516900.0,
    "categoria": "estado",
    "fontes": [
-    "Repórter Maceió"
+    "Agência Brasil"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "17/12 09:01"
+   "hora": "17/12 11:15"
   },
   {
-   "titulo": "Governo de SP mobiliza ajuda humanitária e intensifica monitoramento após fortes chuvas - Jornal Digital da Região Oeste",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVlxUDFZeURnT3A3bHV6d1hCMEdwX3BHWnJNaWhvR1I1N1pfWjRTU0Y4Q2VwXzdFV0FnVVZLMXRvWUFJRmVHYU1QdlV1UWtzaXdOLUJHSVpEcFhDVG5SQWlScTF3akpESUJuT0lIT1FEaFFNVGgxSVB6QXlMa0RnVmRhT01NRU15WXc0NVdtVktQOGlTdUJ0cC1ueTRYd29fQjJEaG1Xd1JSTVhhamRvUkdDc1RkR1NpUkpDWmp5d2ktMjZiUk9uTEx3?oc=5",
-   "fonte": "Jornal Digital da Região Oeste",
-   "quando": 1797508609.0,
+   "titulo": "TVTEC transmite ao vivo a Noite do Esporte de Jundiaí hoje a partir das 18h30 - TVTEC Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeVlJcVdNZEZkQVo4MFJFakl4VEh1czI2dTEwTnR0cVJpYlh0cjdlZjQ5SHBjZFZ6Z0FsdUtoa2xrZ21jV3RmaloyamRidjN5bUV3Z0RCUi0yVGhUaTVEN3Y4LWlidVNyZElWTk42M19lUUhwZ0lodGRFQmN5elBaRm1ORUFCNVF4ZnVHb2VMb0hKNWUzcUttZHg4ZW1FMjhtcTQwYm1jRER1UEpwVmY3U0o3QUt1Z05U?oc=5",
+   "fonte": "TVTEC Jundiaí",
+   "quando": 1797516660.0,
+   "categoria": "regiao",
+   "fontes": [
+    "TVTEC Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 11:11"
+  },
+  {
+   "titulo": "São Paulo registra terceiro maior acumulado de chuva em 24h em dezembro desde 1961 - Climatempo",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkxKSG5NQ0dXS2F1ZV9raC1RSlF6RGdHcUdJMFB6d3lFcEtwWjI4amRJVFFWeHNvVWo5SkkzZFdZWmtzcHlkUGRPOXZTMVVtaXVibzljU096NjlkVmpyQTB2eml1WVpsWExhR29SR1FXaWR6dElBRGg3NjNPaDBIcnVyZWhNLUpFX05ZN3Y0YWJadEFGa0dlS1FwbXJkZU5DeWMtWndKU1Q4dnpKMUtvT281NDZzaW5WVzhzakJfbVQ1aXFDV05Pbg?oc=5",
+   "fonte": "Climatempo",
+   "quando": 1797516240.0,
    "categoria": "estado",
    "fontes": [
-    "Jornal Digital da Região Oeste"
+    "Climatempo"
    ],
    "urgente": false,
    "assuntos": [
     "clima"
    ],
    "pontos": 5,
-   "hora": "17/12 08:56"
+   "hora": "17/12 11:04"
   },
   {
-   "titulo": "Governo estadual intensifica apoio e monitora estragos das fortes chuvas em municípios paulistas - Fato Paulista",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VSzVXczhlZ1RZMkJHS0dfVDJkVDlqcHc3SU5RdEJBYjZic1R5aXVNODZLSDNtRGppb0VBNW40VDhWQ2tINXVaMlpsWDlZTzZZWEF5OU9SUjljSThvM28tZFhXbEFSSUVtWjMtc1pn?oc=5",
-   "fonte": "Fato Paulista",
-   "quando": 1797508475.0,
+   "titulo": "Jundiaí recebe reconhecimento da OPAS e do Ministério da Saúde pelo trabalho de prevenção ao suicídio - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0Z3MHU5anloLWUwSTJJOTgxY3llQWVuSkljVnQyMFQ3ZzY0SXdncVhXV2ZQVUpxVzNET05jdXRtSXdVdVVicHRTeEUwcTF2bTZQd0VJWHNoZTRjMlQ4STZzWEhEeXBUTlZSZmZPMWRfX2xXRWhWMkplV0hrN1NFWndDMk9IOW55UjB1THlWaTZJbGFHeFpYY3hqNnEzTTBv?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797515784.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 10:56"
+  },
+  {
+   "titulo": "Vinhedo informa horários de atendimento para liberação de veículos durante o recesso de final de ano - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYm5CWVBwTHN3YjlHa19ZQ0NRbUN0RGVvcG1MUzFXek54RFpobnZXQkFCbmZUVmx0UDI4NkZIWXg1MDNWa2NnQUtsT3RaSkt0dGU5dU8tOUtHZnpKOXY5dUFBUVJ2azhxOHEwN0wxM255empaYWZrakpvZG45cTRKVzBjUk1tTk5UZDVjNU1aUDRWUjlLbWRJNHVURGh4YXB4cS1DM2tpSzBQUW5td04zMEhybTRUc05DMjYyNGgtZGg2M0hXZ3hfc3dsY3hzSWVQRGE1RWxB?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1797515780.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Portal VV8"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 10:56"
+  },
+  {
+   "titulo": "Caos: Marginal Tietê é liberada e rodízio segue mantido; SP tem mais de 2,1 mil pessoas desalojadas pelas chuvas - Click Guarulhos",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWgwRGZEOVIzY2FTWkFHc09FZ1Vwd3ZTa1VSZ2pXTE95OTJJVGhObkdoOC03MHR6WmVONHBud3hBMHlwMGF2MHRVZXRQZlpRVTE2Q2ZFWGJqVGNRaW5lVWtKYnFwRUY1VVNYdUt6bnBJRUFCUU1jSGNFbll6NlhGSnRBMk1ONS1LWXl5RlpKaVZ1YTR5TTVMOTBMNVV5S2dsWmk1UmhON3RLOG5EMFJaWTdUTEw0cnRXaVZLVVJHaHhEdXJ3QmZvZkFydHNmdkpCemk1OGtoODl3MmNiWU5XOXp6U19Dam5BMmlJ?oc=5",
+   "fonte": "Click Guarulhos",
+   "quando": 1797515531.0,
    "categoria": "estado",
    "fontes": [
-    "Fato Paulista"
+    "Click Guarulhos"
    ],
    "urgente": false,
    "assuntos": [
     "clima"
    ],
    "pontos": 5,
-   "hora": "17/12 08:54"
+   "hora": "17/12 10:52"
   },
   {
-   "titulo": "Homicídios dolosos caem e atingem menor patamar da série histórica no estado - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWl3SEhlcFhicWF6WlRIa29pdm5SZ0phQUlTNnZpX0lZR0tyUW1uTGtDX21hSmRvX0N6TGpkQ2Nnd0E0aXBKYkdXM0oyRGdoWldSS1o0TzJ5Z2NQWkZNM095LWI3c0dzVXJXNDFoQ0dVc3dfaE1FZDRxbWptd0NxSnVJWFF3QjRRVUxJZFVDdHZZcmVyS0dDM0ZXMlY5QUtUbS1VTEZ4UzloWjhNQjRvYTZXVG9YazUydHVZbGJmNDFXeXcyM1E?oc=5",
-   "fonte": "agenciasp.sp.gov.br",
-   "quando": 1797512460.0,
+   "titulo": "Rota 2 de Julho atrai dois grupos para leilão de concessão de R$ 23,4 bilhões - Movimento Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTVZud3J3OU1sdTBDTGRPcHFWT1NrYVZSckhpSV9BS1ZCMGplSk8wNjZWc0l4VUtVWEFhbTBFeWVVaS16T195X3ZtcDJyZzc5V1kzc0t5c1pnaWJYMmZDODNnVlY2LWI5TWNVUEticzVTQnEyVWNUZFQwb1h1Nm42NGRhYnVuX19SUjRKa3dPeVNQMTRJeDNIdC11ak1IVzZQa3pLdnNDam1DQ3A4N1JTVTd3RkhCNjJTZ1ctT3hEaFJ1Q2xxY2NSb3RmdmpaNjNH?oc=5",
+   "fonte": "Movimento Econômico",
+   "quando": 1797515476.0,
    "categoria": "estado",
    "fontes": [
-    "agenciasp.sp.gov.br"
+    "Movimento Econômico"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 5,
+   "hora": "17/12 10:51"
+  },
+  {
+   "titulo": "São Paulo confirma segunda morte por mpox; veja onde público-alvo pode se vacinar - VEJA",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGZxRFpMd054djNYb0lHcC00MVgxNmZKRUN2UzJGVlg5QWp6SERrRW8tQmFVMzRtNUltSlE5V3lyeDVwdE4xR09ueG9WUGR4eEdyQXZzS2pjNEN0WkNFTUY1UWRiYnJuWXB1NE5ZNDJxeTQ5ZVh2dFN3VDhOZjE4QVFHNmQ1UlFJQTI4cVlrVzc1M1d1V2JmRldlWlQ3aW9oN2ptQUZCTDQ3SFUwRTFubjJxOA?oc=5",
+   "fonte": "VEJA",
+   "quando": 1797515361.0,
+   "categoria": "estado",
+   "fontes": [
+    "VEJA"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 5,
+   "hora": "17/12 10:49"
+  },
+  {
+   "titulo": "JJ: Samu de Jundiaí tem reforço de equipes e novas ambulâncias - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUt6ak9xQWJHN045a3RtTnhaUFFRdDdEY2Vha2lzakllR25xZ3lBNVF6ZGFmVF9mZkMxeXFiekRBWlFMZE9ONjZfTVRkOUxBSDc3TnZTSGdaTm9ycVNJZUdhVHZvUU5OaUdqWm9XX1FYcHNVUEd0SFZGU3htTVNYajFranNuX1ZoSUFFT0VRQzZmRnZQZzVEMXJGYkZCMEFlRHFvRzhvTTUtcGtuamxINVJ3R0FnbjlmR0R2OQ?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797515072.0,
+   "categoria": "regiao",
+   "fontes": [
+    "sampi.net.br"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "17/12 10:44"
+  },
+  {
+   "titulo": "Sob El Niño, primavera foi a mais chuvosa na cidade de SP e em metade do Estado nos últimos 29 anos - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVm5seHNJWFJwWXNCV0h3Q19YcjZrQlJtU0o2LV9qcll1UzNLVGZackpBdE9UNlVuc2piTlV0VGRVam44QXpyLXRSeHN1UmRiQllqOGk2VWtmdDFLYnZzYlNLM0FQZ2xzSnZQQnNDdVVZMjFYZUdkMU9sSjZYTE1nS1o5NjY3WDJ1RWl2czRWTF8zN0VuM2pwV1FDNmxGQnVnOWhsQ05CNzltVUlLcXQyM2d0ZUJyelIyUGl0RWlHaWo3NEhyQ1pYemNIZlhXY2lYYXNVN052NNIB3AFBVV95cUxQWnVsYnExLTFOYUlrUTBMY25CWHpaVm5FdUVrQW1mZzdmbURqMGlSdWVXRkdPYmNaRFh0YU4tMy1ld2RhcjVmaDNVYktUY3dLUURyQWQ0Nno3TVdpMTAyR1g2dV9aZkFSUnJTZVZTMjk1R0xjVDBJWDdhNklVSm5ETGcxVDhhUUgwLWNjcmlxNTY2TjB0RXRxenNfVWhzbjd4UVd5R0o4RDR0em9HNGFvbmV4dGw2YTF1YmwwVDdQWjh2SEx2QzBWQ3F4SDRueU5VSVoxbXNjMnNfcnRX?oc=5",
+   "fonte": "Estadão",
+   "quando": 1797521100.0,
+   "categoria": "estado",
+   "fontes": [
+    "Estadão"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "17/12 10:01"
-  },
-  {
-   "titulo": "Entrega 176 apartamentos do Minha Casa, Minha Vida beneficia 704 moradores de Teresina nesta sexta (18) - vamos adiante",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT2U2UkNZRFJpd2ZvNkxjUTRLVkpSdUMzbFFFTDhtNDJla0FPal9LZkJsWFVNWEswdkI0YjdmQ3dGVDJBd3UwM2pIa080UVRUdUROam5CZkVpbWdCdHdSOGY0Qm8zTmFrRlYtUm9GblNhN0V1MnB1aV8tN0ZubEViN3YtZ2hCdEJxdUlhZ0pBUnNaaGZGNjNlTHNEUDBuendsSGV6elZjY0Q5ZWY2SkVQb08zbmxoLUhURjNpUnZnby1ua01aSWthQU1ITmtGUFBma1lEUjcwLUNEZXha?oc=5",
-   "fonte": "vamos adiante",
-   "quando": 1797510734.0,
-   "categoria": "estado",
-   "fontes": [
-    "vamos adiante"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "17/12 09:32"
-  },
-  {
-   "titulo": "SP ultrapassa meio milhão de matrículas no Ensino Médio Técnico e dobra número de formados na gestão - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUm1zZEZPb19zY0xUa3U2X2FSblZKempSejlwUHA4c3pyZGFNeGJ0YzlrZHBrc0U0aUpzb3BheXhvX0NlWC1SV3NTMWktX1pQcHM2ejhhN1M5OXVOVVVsVEE2LTFIYjE0WC03QmtjTDRVZ3Y5c2JEd244SXlZSHQtenlCZ3RZOTM0WXFZSGdQdGhtWTRBd00zbnJueHd2di1lZllyWVROVDlINlFkanI2Y29wNEl0YXVZcWlMNFBxc1kyRUlFSXZRR09WS2R3OVg0V1dYcmJ2ZW8zZw?oc=5",
-   "fonte": "agenciasp.sp.gov.br",
-   "quando": 1797509640.0,
-   "categoria": "estado",
-   "fontes": [
-    "agenciasp.sp.gov.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "17/12 09:14"
-  },
-  {
-   "titulo": "Duplicação em concreto da PR-412 entre Matinhos e Praia de Leste chega a 28,75% - Tá No Site",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHVNeEFFd2RPSW1GOEIxRm1ITlVWbWQtMDVrSGhVYm8yX3dmbkRYSE1NMmotTkM1a25XNTZVM2xBMjFLQmFzelE0M09kUVhjRXA1NnppYlN1XzhzUlluclZUdDluQURkbWtlaTU5TERNekhRZ2RQSW1mREFBaGpGN0lrOWp1MFBNQ2ZMZzNQSzhwaW0zMWhCV0dNVjBwdVhkX1ZmSi1TT3l6OHpWSEV0LTN6NFpYZFdRdS1GcDJwM1BnZms?oc=5",
-   "fonte": "Tá No Site",
-   "quando": 1797509289.0,
-   "categoria": "estado",
-   "fontes": [
-    "Tá No Site"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "17/12 09:08"
-  },
-  {
-   "titulo": "São Paulo e o desmonte da inteligência do Estado - ((o))eco | Jornalismo Ambiental",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2JKTmpRVm52TWgtOERCUUZ4d0xpZUltb0xXdkJlejU4aUdmZzU3RmZyTlFpa251bTM3c0lldHNjc0NlQ1NhMWZVaHY4T0ZabElHX2FxTUFVYVZhWE1lX2N1ZXhTbHJsd1U4X19pWGt4dmN0bEpuRXZGd0lOVm1NS0FZaw?oc=5",
-   "fonte": "((o))eco | Jornalismo Ambiental",
-   "quando": 1797505623.0,
-   "categoria": "estado",
-   "fontes": [
-    "((o))eco | Jornalismo Ambiental"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "17/12 08:07"
+   "hora": "17/12 12:25"
   }
  ]
 }
