@@ -1,0 +1,70 @@
+{
+ "pedido": {
+  "id": "2026-12-14-tce-sede",
+  "termos": [
+   "Tribunal de Contas do Estado de São Paulo",
+   "Avenida Rangel Pestana São Paulo",
+   "TCESP"
+  ],
+  "evitar": [
+   "criança",
+   "child"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Av. Rangel Pestana .Sé, São Paulo, Brasil . 31 - panoramio.jpg",
+   "descricao": "Av. Rangel Pestana .Sé, São Paulo, Brasil . 31",
+   "tamanho": "1600x1200",
+   "termo": "Avenida Rangel Pestana São Paulo",
+   "credito": "Foto: joão Scarpi / Wikimedia Commons (CC BY 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Av._Rangel_Pestana_.S%C3%A9,_S%C3%A3o_Paulo,_Brasil_._31_-_panoramio.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Werner Haberkorn - Av. Rangel Pestana S. Paulo Fotolabor 90.jpg",
+   "descricao": "Obra que integra o acervo do Museu Paulista da USP. Coleção Werner Haberkorn",
+   "tamanho": "1600x1102",
+   "termo": "Avenida Rangel Pestana São Paulo",
+   "credito": "Foto: Werner Haberkorn/Fotolabor/Museu Paulista da USP / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Werner_Haberkorn_-_Av._Rangel_Pestana_S._Paulo_Fotolabor_90.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "São Paulo Antigo - 1860 - 21, Acervo do Museu Paulista da USP.jpg",
+   "descricao": "Obra que integra o acervo do Museu Paulista da USP. Coleção João Baptista de Campos Aguirra.",
+   "tamanho": "1600x1067",
+   "termo": "Avenida Rangel Pestana São Paulo",
+   "credito": "Foto: José Rosael/Hélio Nobre/Museu Paulista da USP / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Antigo_-_1860_-_21,_Acervo_do_Museu_Paulista_da_USP.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "São Paulo Antigo - 1860 - 19, Acervo do Museu Paulista da USP.jpg",
+   "descricao": "Obra que integra o acervo do Museu Paulista da USP. Coleção João Baptista de Campos Aguirra.",
+   "tamanho": "1600x1067",
+   "termo": "Avenida Rangel Pestana São Paulo",
+   "credito": "Foto: José Rosael/Hélio Nobre/Museu Paulista da USP / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Antigo_-_1860_-_19,_Acervo_do_Museu_Paulista_da_USP.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Werner Haberkorn - Vista aérea da cidade de São Paulo-SP 4.jpg",
+   "descricao": "Obra que integra o acervo do Museu Paulista da USP. Coleção Werner Haberkorn",
+   "tamanho": "956x673",
+   "termo": "Avenida Rangel Pestana São Paulo",
+   "credito": "Foto: Werner Haberkorn/Museu Paulista da USP / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Werner_Haberkorn_-_Vista_a%C3%A9rea_da_cidade_de_S%C3%A3o_Paulo-SP_4.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Muralha do carmo - biblioteca mario de andrade.jpg",
+   "descricao": "Muralha do carmo",
+   "tamanho": "707x438",
+   "termo": "Avenida Rangel Pestana São Paulo",
+   "credito": "Foto: GustavoEndres / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Muralha_do_carmo_-_biblioteca_mario_de_andrade.jpg"
+  }
+ ]
+}

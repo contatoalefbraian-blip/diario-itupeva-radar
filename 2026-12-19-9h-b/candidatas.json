@@ -1,0 +1,73 @@
+{
+ "pedido": {
+  "id": "2026-12-19-9h-b",
+  "termos": [
+   "rain",
+   "rain clouds",
+   "storm clouds sky",
+   "umbrella rain"
+  ],
+  "evitar": [
+   "vitima",
+   "flood",
+   "body",
+   "child"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Purple rain on roof.jpg",
+   "descricao": "Hard rain on a roof covered with felt and tar paper in Gåseberg, Lysekil Municipality, Sweden. The black and white version has been altered using a monochrome purple filter. The color chosen is the Pa",
+   "tamanho": "1600x1040",
+   "termo": "rain",
+   "credito": "Foto: W.carter / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Purple_rain_on_roof.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Château Frontenac after a freezing rain day in Quebec city.jpg",
+   "descricao": "The Fairmont Le Château Frontenac, formerly and commonly referred to as the Château Frontenac, is a historic hotel located in Quebec City, Quebec, Canada. The Château Frontenac was completed in 1893, ",
+   "tamanho": "1600x770",
+   "termo": "rain",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Masks in the rain.jpg",
+   "descricao": "The main feature of the Masskara Festival is the street dancing festivity in which groups of dancers wearing happy masks and colorful costumes dance and gyrate along the city streets to a Latin music ",
+   "tamanho": "1600x1067",
+   "termo": "rain",
+   "credito": "Foto: Michol Sanchez / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Masks_in_the_rain.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Falling rain in mexico.jpg",
+   "descricao": "Falling rain in downtown Leon, Guanajuato, Mexico.",
+   "tamanho": "1600x2037",
+   "termo": "rain",
+   "credito": "Foto: Tomascastelazo / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Falling_rain_in_mexico.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Rain in Malta 08.jpg",
+   "descricao": "A heavy downpour in Marsaxlokk",
+   "tamanho": "1600x1067",
+   "termo": "rain",
+   "credito": "Foto: Kritzolina / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Rain_in_Malta_08.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Rain in Malta 06.jpg",
+   "descricao": "A heavy downpour in Marsaxlokk",
+   "tamanho": "1600x1067",
+   "termo": "rain",
+   "credito": "Foto: Kritzolina / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Rain_in_Malta_06.jpg"
+  }
+ ]
+}

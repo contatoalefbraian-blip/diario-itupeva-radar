@@ -1,0 +1,76 @@
+{
+ "pedido": {
+  "id": "2026-12-01-plano-clima-carne",
+  "termos": [
+   "gado nelore pasto Brasil",
+   "Nelore cattle Brazil pasture",
+   "carne bovina açougue Brasil",
+   "Brazilian beef cattle"
+  ],
+  "evitar": [
+   "abate",
+   "slaughter",
+   "sangue",
+   "blood",
+   "carcass",
+   "carcaça",
+   "morto"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Nelore cattle Brasil.jpg",
+   "descricao": "Campos Belos, Goiás. February 2014 B l a c k M a g i c",
+   "tamanho": "1600x1060",
+   "termo": "Nelore cattle Brazil pasture",
+   "credito": "Foto: Carlos Ebert / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Nelore_cattle_Brasil.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Nelore cattle - 12704276665.jpg",
+   "descricao": "Campos Belos, Goiás. February 2014 B l a c k M a g i c",
+   "tamanho": "1600x1060",
+   "termo": "Nelore cattle Brazil pasture",
+   "credito": "Foto: Carlos Ebert / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Nelore_cattle_-_12704276665.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Trays of beef in the butcher's counter of a Carrefour, São Paulo.jpg",
+   "descricao": "Trays of fresh beef cuts with price labels in the refrigerated butcher's counter of a Carrefour hypermarket. São Paulo, Brazil, July 2016.",
+   "tamanho": "1600x942",
+   "termo": "carne bovina açougue Brasil",
+   "credito": "Foto: Wilfredor / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Trays_of_beef_in_the_butcher%27s_counter_of_a_Carrefour,_S%C3%A3o_Paulo.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Butcher's display case in Taboão, São Bernardo do Campo.jpg",
+   "descricao": "A refrigerated butcher's display of sausages, cuts of beef and chicken priced in reais, in the Taboão district of São Bernardo do Campo. São Bernardo do Campo, São Paulo, Brazil, November 2016.",
+   "tamanho": "800x928",
+   "termo": "carne bovina açougue Brasil",
+   "credito": "Foto: Wilfredor / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Butcher%27s_display_case_in_Tabo%C3%A3o,_S%C3%A3o_Bernardo_do_Campo.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Brazilian beef tongue.jpg",
+   "descricao": "Brazilian beef tongue",
+   "tamanho": "1600x1200",
+   "termo": "Brazilian beef cattle",
+   "credito": "Foto: Vcohen / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Brazilian_beef_tongue.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Gado de corte no pasto.JPG",
+   "descricao": "Beef cattle. South of Minas Gerais, Brazil.",
+   "tamanho": "1600x1067",
+   "termo": "Brazilian beef cattle",
+   "credito": "Foto: Mateus S. Figueiredo / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Gado_de_corte_no_pasto.JPG"
+  }
+ ]
+}

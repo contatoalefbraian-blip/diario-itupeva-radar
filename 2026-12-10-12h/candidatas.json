@@ -1,0 +1,71 @@
+{
+ "pedido": {
+  "id": "2026-12-10-12h",
+  "termos": [
+   "tempestade nuvem cumulonimbus",
+   "storm clouds lightning city",
+   "temporal chuva forte céu"
+  ],
+  "evitar": [
+   "pessoa",
+   "acidente",
+   "logo"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Strong and large summer thunderstorm in Sao Paulo, Brazil.jpg",
+   "descricao": "Panoramic view of 125 degrees of a strong and large summer thunderstorm in Sao Paulo city, Brazil. This storm discharged 76 mm of water over the weather station Helipark air taxi, Carapicuiba - GL: 23",
+   "tamanho": "1600x240",
+   "termo": "tempestade nuvem cumulonimbus",
+   "credito": "Foto: Lauro Sirgado / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Strong_and_large_summer_thunderstorm_in_Sao_Paulo,_Brazil.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Lightning Storm (63669379).jpeg",
+   "descricao": "500px provided description: Lightning Storm [#city ,#night ,#clouds ,#lightning ,#storm]",
+   "tamanho": "1600x1071",
+   "termo": "storm clouds lightning city",
+   "credito": "Foto: Rolland Anthony / Wikimedia Commons (CC BY 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Lightning_Storm_(63669379).jpeg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Summer lightning storm over the City of Kamloops, BC. (19414081884).jpg",
+   "descricao": "Summer lightning storm over the City of Kamloops, BC...",
+   "tamanho": "1600x900",
+   "termo": "storm clouds lightning city",
+   "credito": "Foto: Murray Foubister / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Summer_lightning_storm_over_the_City_of_Kamloops,_BC._(19414081884).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Summer lightning storm over the City of Kamloops, BC (19999745418).jpg",
+   "descricao": "Summer lightning storm over the City of Kamloops, BC...",
+   "tamanho": "1600x840",
+   "termo": "storm clouds lightning city",
+   "credito": "Foto: Murray Foubister / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Summer_lightning_storm_over_the_City_of_Kamloops,_BC_(19999745418).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Summer lightning storm over the City of Kamloops, BC (19414087284).jpg",
+   "descricao": "Summer lightning storm over the City of Kamloops, BC...",
+   "tamanho": "1600x900",
+   "termo": "storm clouds lightning city",
+   "credito": "Foto: Murray Foubister / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Summer_lightning_storm_over_the_City_of_Kamloops,_BC_(19414087284).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Summer lightning storm over the City of Kamloops, BC (20036732905).jpg",
+   "descricao": "Summer lightning storm over the City of Kamloops, BC...",
+   "tamanho": "1600x900",
+   "termo": "storm clouds lightning city",
+   "credito": "Foto: Murray Foubister / Wikimedia Commons (CC BY-SA 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Summer_lightning_storm_over_the_City_of_Kamloops,_BC_(20036732905).jpg"
+  }
+ ]
+}

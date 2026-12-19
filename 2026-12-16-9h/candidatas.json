@@ -1,0 +1,18 @@
+{
+ "pedido": {
+  "id": "2026-12-16-9h",
+  "termos": [
+   "Parque da Cidade Itupeva",
+   "Itupeva Natal iluminado",
+   "Itupeva Parque da Cidade lago",
+   "Itupeva SP"
+  ],
+  "evitar": [
+   "crianca",
+   "menor",
+   "acidente",
+   "vitima"
+  ]
+ },
+ "candidatas": []
+}

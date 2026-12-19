@@ -1,0 +1,72 @@
+{
+ "pedido": {
+  "id": "2026-12-09-ambulancia",
+  "termos": [
+   "ambulância Brasil",
+   "ambulance Brazil",
+   "ambulância resgate São Paulo"
+  ],
+  "evitar": [
+   "acidente",
+   "vítima",
+   "ferido",
+   "sangue"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Ambulância - Brasil 03.jpg",
+   "descricao": "Ambulância",
+   "tamanho": "1600x2133",
+   "termo": "ambulância Brasil",
+   "credito": "Foto: Sintegrity / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ambul%C3%A2ncia_-_Brasil_03.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Ambulância - Brasil 01.jpg",
+   "descricao": "Ambulância",
+   "tamanho": "1600x1200",
+   "termo": "ambulância Brasil",
+   "credito": "Foto: Sintegrity / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ambul%C3%A2ncia_-_Brasil_01.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Ambulância - Brasil 02.jpg",
+   "descricao": "Ambulância",
+   "tamanho": "1600x2133",
+   "termo": "ambulância Brasil",
+   "credito": "Foto: Sintegrity / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ambul%C3%A2ncia_-_Brasil_02.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Ambulância - Brasil 04.jpg",
+   "descricao": "Ambulância",
+   "tamanho": "1600x2133",
+   "termo": "ambulância Brasil",
+   "credito": "Foto: Sintegrity / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ambul%C3%A2ncia_-_Brasil_04.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Ambulância - Brasil 05.jpg",
+   "descricao": "Ambulância",
+   "tamanho": "1600x1200",
+   "termo": "ambulância Brasil",
+   "credito": "Foto: Sintegrity / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ambul%C3%A2ncia_-_Brasil_05.jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Ambulância do HPM.jpg",
+   "descricao": "Renault Master II ambulance (#7804) in Paraná State, Brazil.",
+   "tamanho": "1600x1200",
+   "termo": "ambulância Brasil",
+   "credito": "Foto: Guilmann / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Ambul%C3%A2ncia_do_HPM.jpg"
+  }
+ ]
+}
