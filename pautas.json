@@ -1,5 +1,5 @@
 {
- "gerado": "21/12/2026 15:44",
+ "gerado": "21/12/2026 16:36",
  "desde": "21/12/2026 10:35",
  "pautas": [
   {
@@ -215,29 +215,6 @@
    "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/policia-prende-motorista-bebado-que-matou-adolescente-de-16-anos-em-jundiai-15352934.ghtml"
   },
   {
-   "titulo": "Motorista é preso após capotamento que matou jovem de 16 anos na Rodovia Dom Gabriel, em Jundiaí - poptvweb.com.br",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNHoxSnN0Mk1uNjEwUlgyaXhGR0dfU24yeG5McjF4S0xDSnB5ZEpZSkkxVDZTSkhXMVdhS3Q2ZWdrQWRfejlqWTlVeHhGZXp6blZJZWkxUUxGSjlsbjl2a1EwZ1BxckRiVVp6eXBSRHN0UGNYSnVYd0g1ZERCU25STlprSXlUSWVjdHNfQXFtZGRPeTd1UEpIanZXckhjcUNCbUlCU1BWcGJoWlJxd2pIWld0eFplVTNBcS1GYQ?oc=5",
-   "fonte": "poptvweb.com.br",
-   "quando": 1797867170.0,
-   "categoria": "regiao",
-   "fontes": [
-    "poptvweb.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito",
-    "seguranca"
-   ],
-   "pontos": 9,
-   "hora": "21/12 12:32",
-   "foto": "2da22fe985ef.jpg",
-   "credito": "Foto: poptvweb.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1320x724",
-   "foto_qualidade": "hd",
-   "materia_url": "https://poptvweb.com.br/motorista-e-preso-apos-capotamento-que-matou-jovem-de-16-anos-na-rodovia-dom-gabriel-em-jundiai/"
-  },
-  {
    "titulo": "Sebrae - SP abre seleção para Advogado Sênior com salário de R$ 17.263,00 - PCI Concursos",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjZOSDRRTGpNa3JkV1Y4dGFlREJnRFNjV2s2STN5VlU4TmJmemloaVg2cVRPNUE4VzdRRTFNelZWczh3QnRqdHRwOVZNMnVQbXpIbERvSFl5dm1aVzRndUVBRUVFbEZpQTFTX0RYdHVQRVQ4QkhMSEFtRnA1SkhvS0E1MXFlYWRsc2RNNDJsOVctOVNLVkZxeHFST05fRFk1bGZIaVg4OF8?oc=5",
    "fonte": "PCI Concursos",
@@ -258,6 +235,29 @@
    "foto_tamanho": "640x480",
    "foto_qualidade": "baixa",
    "materia_url": "https://www.pciconcursos.com.br/noticias/sebrae-sp-abre-selecao-para-advogado-senior-com-salario-de-17263"
+  },
+  {
+   "titulo": "Câmara dos Deputados aprova projeto sobre associações de assistência mútua - Página 1 MT",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1BrcVQtbE0tSENlVHhxb1VTZUhDaUVhMk9YSU1rQXozRzV6U1JnNGtFVkRlTnpJSGtDTTFDZmR2c3RmSUJOQmRUcC1kWWQxT2NKZnVjbmh0SUVMdXZDQjYwVmlBNmN6M1gtTnU0UWxQVXFOU3V1U3NIU3pmeE1pemV0dC1yUEV2UGl4ZnpudnlXRkhjdmxILVRUdmFKVWZ4UlBXUzdxRGVtRE9pY0E?oc=5",
+   "fonte": "Página 1 MT",
+   "quando": 1797877860.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Página 1 MT",
+    "Vanity Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 8,
+   "hora": "21/12 15:31",
+   "foto": "6908ce16067e.jpg",
+   "credito": "Foto: Página 1 MT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "768x473",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.pagina1.com.br/noticia/camara-dos-deputados-aprova-projeto-sobre-associacoes-de-assistencia-mutua"
   },
   {
    "titulo": "Fundo Social de Jundiaí entrega mais de 900 brinquedos novos à ONG Paraíso, no Morada das Vinhas - TVTEC Jundiaí",
@@ -302,27 +302,109 @@
    "foto_tamanho": "1600x900"
   },
   {
-   "titulo": "Guerra de liminares: Gilmar vota pra proibir ministro de anular decisão de colega no STF - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUUJHSGRJUjI1QXNhLU8xcnFMRzFtVDhCZF92NlR6amNmWEVOQVhaLXBnQzVuelZFTTAwd3BWWjl3bXNsOW12VG9zcXhVMTV4TzhBcTE2N2VxeGcyaUNHcHBxOXlMWlNKTXVUWWJWLU91aXhIbFRyTko0X2RSdXlpVjVkeEMtWkxRVDY2LW8xV3JlWHVsVTBuYUxHVlRHa0JtSm1ORVZUWnlIdm1SSVNudURYNGlTUDZDRW9qS0NEYWZTRFI20gHKAUFVX3lxTE9oRnRnWTBXZDNtVHpSVTB5Z1d1Nm41WlFBdWJzR0xQNW4ySGRQT0VxZDZFWURqNWdDSDZ4bW1TSmVYcHVBWjFfeFNHbWhIUng0b2lYWXpLXzBEYjN2LXhGUTNOWnpJc2FVMjhFdGtCUktXSDItWlZNZ28ybllINV9icFpkd3QwNWVWZTVyXzNGdThTellpNk1MY3ZEMEE2LU02bzhzS1ZmdFg1dnBkYl94R2FXMG5YQ1VRWjYzU3RHNzdXcFFBS0FVbXc?oc=5",
-   "fonte": "Estadão",
-   "quando": 1797860268.0,
-   "categoria": "brasil",
+   "titulo": "Verão começa com calor acima da média e chuvas na região de Sorocaba - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFZhamt5N2JidGpYRmxtUTJtcWRpelpXa1I4RjBmbXh3TW9iZ29zQWRYU2o1Z3JJbHpxajFYX2hQZUhhRG1OOEVIdXYwdVJvSjI4VEtIRDF4ZlduemJraXEwMmd4ODNPSXpXdnRWSEZXUnY4NjIwZVR5amFTOFNINUM3Ym9pell3OVNhM3V1TjkwOVoxblZoQndnNTQ?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1797881460.0,
+   "categoria": "regiao",
    "fontes": [
-    "Estadão",
-    "Terra"
+    "TVS+ SBT"
    ],
    "urgente": false,
    "assuntos": [
+    "clima"
+   ],
+   "pontos": 7,
+   "hora": "21/12 16:31",
+   "foto": "d44d5c52bb44.jpg",
+   "credito": "Imagem ilustrativa: W.carter / Wikimedia Commons (CC BY-SA 4.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1600"
+  },
+  {
+   "titulo": "Aluno-soldado passa mal e é intubado após treino com gás lacrimogêneo em Sorocaba; família denuncia escola - G1",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzFkVFVfMGU5S0JIV0dib2VXYUNIbTdoWFlwTzkta0ZIc1ZDbzZzOWF6UWF6SFhxX3JSb0VJNHE4bEdxWGxyWXdqc2V0dVY3QkRJV2ZwU3RnVTZhRXpRTHJlUEN3dUZWX2t2a0tMakVmeVRQTzVqdXZlUzJTc1dUc0dfc2dHcUNSdnU2bHJyUHpTTVlUYTdZNWVVSjJQWXlW0gGvAUFVX3lxTE80X1NrcWhWeFk2QUpMbXJPODlzR2lXZzZQd3pXdVR2dXBvUWVGNUdRR2VBRjNya0hQVlM3T0ZUZWFHSGRSdXYyN3RCT29qbEY2VEpUdEtmdDY5MjBzT3RheTVQamlEVk0xdHRacEh0d0pZbmpvdWNoYUlsZWlIdUU3NTN4M3NObzE2SWtZblk3ZjBWcTgwbHBITHY0Q0JfbTBqSExNcU4zbVV6eHlWZjQ?oc=5",
+   "fonte": "G1",
+   "quando": 1797880017.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "21/12 16:06",
+   "foto": "4cf8578809d0.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x700",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/aluno-soldado-passa-mal-em-treino.ghtml"
+  },
+  {
+   "titulo": "Morador consegue filmar lebre em estrada rural de Itapeva - G1",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTjJEdG8tTHZIZ2JiT3l2TEZ6TThsNnZhMGNDT3diekhvYlpjTklTWjRPdTVESzNwRi1RLTZKTGdPME9pZUtBV2pWenpSbm5vWGJlZVBOYWs0TXIwdC1KSUVqWFdyc2JORU5obmhOXzhvSGJ1WU9ZWkhpcmZZeUFqcjFFQVJ1OE9ZLXdxemtYU0o0aTVCT0NkWlp0bnNtTGdTNDB3Y1ByN0ZUaWFCeURkR2JaODEybFJTemVj0gHKAUFVX3lxTE5XejdlSlU3bjN0N3M4RmhHUE9RenI1ZGgyUkZzTC1QdHA4ejJCcHk4bk9lTzVpQXJQR1V2QXlTX0dzVk04YUFzWXBkdmlwd2xYOE5fckFEbmIxR0tCNDJaakZZajkyX2xSdElpZW1KeDVhR1pBMV9MVXBLemNpOFNaQkV2cHBjLXlkdEtqeGI3bnFsLVVtcFF1aUNyMl94S0NKeG1DTmYtWUFRZXNjUUs5RTJUTV9RNlQxc01OUzhOZTlXbTlfMmlCT3c?oc=5",
+   "fonte": "G1",
+   "quando": 1797879885.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "21/12 16:04",
+   "foto": "4e6271bc6fc7.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "405x720",
+   "foto_qualidade": "media",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/morador-consegue-filmar-lebre-em-estrada-rural-de-itapeva-15353789.ghtml"
+  },
+  {
+   "titulo": "Governo de São Paulo envia Poupatempo Móvel para auxiliar moradores do Jardim Pantanal afetados pelas chuvas - Fato Paulista",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HaUdNUGpSNW51NWFWeUtoYXdhdWIwZGFtWFpxTGpqQW1PanRCX1hMNllmbTltUG1nakdDVy12U0xIYVczQ3BMY19SdmotdVZLdFZGYjhxcGY4WUc2b0pTOWFUS012VEtuaFNwYzVpeDJkM253bi13?oc=5",
+   "fonte": "Fato Paulista",
+   "quando": 1797879883.0,
+   "categoria": "estado",
+   "fontes": [
+    "Fato Paulista"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima",
     "politica"
    ],
-   "pontos": 8,
-   "hora": "21/12 10:37",
-   "foto": "59eadf730d83.jpg",
-   "credito": "Foto: Estadão",
+   "pontos": 7,
+   "hora": "21/12 16:04",
+   "foto": "b8dae6c9ea75.jpg",
+   "credito": "Foto: Fato Paulista",
    "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.estadao.com.br/politica/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf/"
+   "foto_tamanho": "1600x1066",
+   "foto_qualidade": "hd",
+   "materia_url": "https://fatopaulista.com.br/poupatempo-movel-jardim-pantanal-chuvas/"
+  },
+  {
+   "titulo": "Motiva abre 26 vagas de trainee com salário de R$ 10 mil em Jundiaí; veja como se inscrever - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSkR6VWE0RUZ4X1dyTFBXRkEzejQxRS1WNVp4eDAzNzVlTXl2cFRkUzNiRUxZR19tYm5lbGtnQ0dvVW9xZW9VQXd5Q2YxSXZ6Zkc4bVh0dkRyMjNpTzR1UGlHUTROZDVnbWFheDJUdWRFRXEyakxFcEVUeS15NmV2TG92RmdUSEFZdHlfMXlMOWVYZElod1E?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797879276.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 7,
+   "hora": "21/12 15:54",
+   "foto": "7bf805316af4.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://tribunadejundiai.com.br/economia/empregos/trainee-motiva-2027-vagas-salario-10-mil/"
   },
   {
    "titulo": "Várzea Paulista cumpre meta de aplicação de repasses da PNAB em projetos culturais e garante nova parcela em 2027 - Prefeitura de Várzea Paulista",
@@ -367,29 +449,6 @@
    "materia_url": "https://tribunadejundiai.com.br/policia/motorista-preso-capotamento-sp-300-jundiai/"
   },
   {
-   "titulo": "STF adia início da nova tributação para março após falhas operacionais das empresas - Plantão Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHdNME5Sa0V3Q01GQ1c2LXRIME95Qm1vQXRQUlFZLWhDV3EyX0x6WVdYblZhWGNyUTRGUnZ6UkFUMVl1ZDIzemk3SW5ORFZ0MkdONWVySTdJYVVJNmJZcVItenk2VEVSanZtdzB2eGhrbmowb0lVWmo3cXI2TG1pOVVhb0tsWFNJT3p5bkN5LS1KVjdTbTdWR2EtSThiN0FUTVU1bFd1T0VaeEZKcmFFVHVJS1o2QXgwZFltbDh5bUUyUlBWUWVVXw?oc=5",
-   "fonte": "Plantão Brasil",
-   "quando": 1797876174.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Plantão Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica",
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "21/12 15:02",
-   "foto": "f3f0d2b04468.jpg",
-   "credito": "Foto: Plantão Brasil",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x801",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.plantaobrasil.net/noticias/170441-stf-adia-inicio-da-nova-tributacao-para-marco-apos-falhas-operacionais-das-empresas"
-  },
-  {
    "titulo": "Governo de SP monta grande operação para instalar bombas e escoar água das enchentes em Mogi das Cruzes - agenciasp.sp.gov.br",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRERzYVhRMFB4QVhVZVRCR3ZwUlhVM0sxUXV0c1VmdC1Ua0JEMFRkaDdEMmV3aDN3djRmN1lzLVRkazFtcVotWDhXZVoxNERibVFjalJHS09zTmhEUHJ0QTlLMV9pa2hWOHVNdFVtdG0wNWI1VHhvT2ozR2piVWdYbmJfRk1DX0UzY2d5R2VRMDRNZzVrbEZVRmE2UHV1cFFka3FoVk1ZLXViQTUwVVFhTlNrZ3BNNHVnaHhacFZoNk5vNkdJVjh2c1pkZ05PWExXaExvblYzaG5ZcTlQWWlrX2pXVGU?oc=5",
    "fonte": "agenciasp.sp.gov.br",
@@ -404,13 +463,7 @@
     "seguranca"
    ],
    "pontos": 7,
-   "hora": "21/12 14:58",
-   "foto": "e45af436b02c.jpg",
-   "credito": "Foto: agenciasp.sp.gov.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x854",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/"
+   "hora": "21/12 14:58"
   },
   {
    "titulo": "Governo Federal anuncia R$ 20 milhões para recuperação de rodovias no Piauí - Cidades em Foco",
@@ -427,13 +480,7 @@
     "politica"
    ],
    "pontos": 7,
-   "hora": "21/12 14:54",
-   "foto": "85902034c806.jpg",
-   "credito": "Foto: Cidades em Foco",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1098x749",
-   "foto_qualidade": "media",
-   "materia_url": "https://cidadesemfoco.com/governo-federal-anuncia-r-20-milhoes-para-recuperacao-de-rodovias-no-piaui/"
+   "hora": "21/12 14:54"
   },
   {
    "titulo": "FMJ abre inscrições para especialização médica em Ortopedia em Jundiaí; veja como participar - Tribuna de Jundiaí",
@@ -449,13 +496,7 @@
     "servico"
    ],
    "pontos": 7,
-   "hora": "21/12 14:44",
-   "foto": "864e7507afcf.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/fmj-inscricoes-especializacao-medica-jundiai-2027/"
+   "hora": "21/12 14:44"
   },
   {
    "titulo": "Descaminho em Presidente Prudente: Helicóptero águia flagra fuga e prisão - G1",
@@ -486,22 +527,6 @@
    ],
    "pontos": 7,
    "hora": "21/12 14:03"
-  },
-  {
-   "titulo": "Ministro Dias Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027 - G1",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUZtcU14UU5Iel83S29JaEluc05ocDhIX2dBNXpRUDFZTG1GMFRfNkNQTGhhS3BBNUx4SUhYVnlYZjRYZWdiRTVna0lmWEN1eVY4bnNrY3pWRHZRUGpCUkZHQXFaTWhWa2xmTTF0WndCSjZxa2lCcnBwdUdFYlJ0RkJOMDIwNTh2YVF4SHRublhOMEVILVVIdVJfR1A1Um9KMlhzVUtaOHBaQnVWYWRSbkpmRGF2Z1pk?oc=5",
-   "fonte": "G1",
-   "quando": 1797872412.0,
-   "categoria": "brasil",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "21/12 14:00"
   },
   {
    "titulo": "Vai viajar no fim de ano? Veja os horários de pico na Anhanguera e Bandeirantes - Tribuna de Jundiaí",
@@ -536,6 +561,20 @@
    "hora": "21/12 13:23"
   },
   {
+   "titulo": "Sorocaba tem 80 pontos com risco de inundação com a chegada do verão - G1",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT19vY1U4UlFfZExjREk2ajVYTVhhSTBXTXJMRWYxZEVYTjN4V3o0RTVjNkdsSHBfQVRHTkZtckpZX0FDSXEwMjVUeDlLbmNIYURJUDZkbE0zcTdvSDBjbXRRazZkeDlwQzBJVFJnMm1XMWw5VHFKR0dubjlQY0ZGY1R1S3ZBM1M1czdQcXpEdlNJaUp4alFSR1BBNk56SE16UUc2aTJsWmtfRXdPeXplQ0E0V3BHM0hHSkNSREgzdHprLTV2YWU1V3F0Z082dTZ6RVNJY1A4eDlqRExYemF0X3YtUkVsWE1MRG1VeHlfSDnSAf8BQVVfeXFMUC1fVlNTcGVYbnh5N0dNWVZJRW9jcmduN253Q3Z6TzFpQXNjd2NlLVVuVy1pYm1QWi1WaXU4RUg5aEZxSU51VVdIU2RuSnNpTHAwZDRNSDhOUGdzd0hLSXE2eG1aUkJRMzNPc3Bmakt3NHZqWlplZXJXR3lGdENJNGdvOVdWbHBqaFB1UG5sVjgwUURrdk43V2otMExEcTNMNzUtUEZrbWNWbnBzc3ZnTXlNN20ydDhhU2RrSUtmQnhvVm95Y3dPV1M0SnpIQ3NONDZpd0lRazlzWnJ0SXJwZXNIT3ExdlZKeHBtOUtNc2oyYVhuSDBZRzFqRVZIQjlz?oc=5",
+   "fonte": "G1",
+   "quando": 1797869650.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "21/12 13:14"
+  },
+  {
    "titulo": "Vítima de atropelamento em calçada recebe alta e três seguem internados - G1",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU3Vkd1psTkJzMkQ4dU9MLVhjZjlaNEVpYmVmbEkwT3JJSGtTZGNTX2tvc21Id1FhbVdYM2tfM2p6dm1nVTJEVWd0UmlwY3RQYkxtcXNxWnhkYVVLLWZENmlLRUpkU1hZaHJEUC03TWZXdWxmd0FoN29Fdl85OUlwWDN1OGI1SG9YRE42bS1uTmlUcVp5aFp5ZGtpdVRNVkFmSGFZNlhmbGlqWGp4U1NTVGJNbURkV1JBT0JTemE3bTJRekhFYnRQUjJva2Q0M2J2Ukp0QjdBS1pvN3A0NkdLODljVzl2N25uV2tZX0JYb3lMN1dm0gGDAkFVX3lxTE15eGJkM0liQzhHT3lKUTZxeGRsOEVCejZKXzFwbnFuclpZOW5sTkVQaEhrX1hObElDTzlrQ09TMWxRMEVmT2tNYU56b2YyZ1l6TC1nSHozb1ktNGxqVFNickpUNlMxX1NqZzY1RUpmd1pSc1JuQ1IyZ0tPUUZmbi1uZGI5TmZ3Nk9JSnRxQkw0dUdncEU2aTdGa2lHZkpRUlJqSlNSYlZuVmxVQjE4VzBXNV9Rb2lZSzBodmEySGEtWHFYMDdzdEU3bnlKVGZnc2EwTHRQR3YyU3V5TEZMVHVvTGVHX1hhWnFTeG9wWXZ1d3llbTFHbUVWdjJSZnhibHZBNHM?oc=5",
    "fonte": "G1",
@@ -548,22 +587,6 @@
    "assuntos": [],
    "pontos": 7,
    "hora": "21/12 13:09"
-  },
-  {
-   "titulo": "Vacina contra a mpox ainda é restrita a grupos específicos; entenda quem pode receber - G1",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQblhONjJ4M3hmS1U2aTVVdEliMVMxS0o0dmpwbFBpNFlUMDBKemN3RXYzUnJ0UzNpcWRjZUxIWlhlbHJ4OFpoNVhob21xU3JBVGtoLUdoV3daV1FpbkRsRDkyYXJWX2h6bjJYeGtXbTZBVVdFVldPaEplVUxrMDJxRnk2V2JONDN3ckJIOURpWUZVWTQxTnc3bWtPZm5nVXRkMHFmYjBSSjhHUTZkTm43amZlcU9PYmRRUHRUU3dzaWE2ajlUd2NuTmZTUE9FLVlha1FLRm9kNXTSAecBQVVfeXFMTURYZk9MYnBGNjFVQ0Z0TTZKNzNaNVJEVW5NV1IweVJyTHBhYld4X3VCZFY1ajY0Yy1GOTl5Q2lqYUlwRmRLZXBuUThhUDFXMjRmQUtudzZpQ0s0UzdLMV9RUTVhbkphc0NqcGxaTzM3cUtYQkE3Q0JyRW9QWVc1VzIwMi1Ud3E2bENhcl9mV3Q0LXJpRnE3eHk3Tl8yTnFodkxhdUs0MzVMUnpQa2dmMXVzOHFmZk9aaXBSSHZIX0pyUUR6UExoQmdjQUM1S0J6MUhyWFBvc0RHaC13ZFp6SEVSVU55VUow?oc=5",
-   "fonte": "G1",
-   "quando": 1797869051.0,
-   "categoria": "brasil",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 7,
-   "hora": "21/12 13:04"
   },
   {
    "titulo": "Projeto Desperdício Zero premia 12 unidades escolares de Itupeva",
@@ -642,22 +665,6 @@
    "materia_url": "https://jr.jor.br/2026/12/21/com-mutiroes-de-castracao-itupeva-realizou-procedimento-em-mais-de-1-mil-caes-e-gatos-em-2026/"
   },
   {
-   "titulo": "Ceasa Campinas publica edital para concessão do posto de combustíveis na Rodovia Dom Pedro I - Prefeitura de Campinas",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcXpPZUFLelMwTUV1SC1GVUs5NHpnS1dEYk9zaHdvMWw3X0F2cXJEcWsyc0J5dDlNblR1cnhHXzRWTHp0RlVDRVNzeUxORC1jcEwyRjk5TV9USUM2OTV0Q3dENTA5bDhiUmhzeEFVSjc5Zi1TeWNaaUlaNERWVkR4ZzRtU3dXekRnVjNuNVN4Z19oaG4zRW1pdndmejVteHBLWHlhWEdfS3Z6Q1Nqa3VNelEzN0kzazRhWmJCNU91T1YxdmZPanhHV1dfOEV1MmZt?oc=5",
-   "fonte": "Prefeitura de Campinas",
-   "quando": 1797867080.0,
-   "categoria": "estado",
-   "fontes": [
-    "Prefeitura de Campinas"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito"
-   ],
-   "pontos": 7,
-   "hora": "21/12 12:31"
-  },
-  {
    "titulo": "Coleta de lixo noturna será antecipada nos dias 24 e 31 - JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlZMcjdoZDFJRnkzZ3dRNXFaYjVhMUtlUTdQTkg3cnhTUHViT1YxTlZ6dHZpblc0WFcwTDdCWVB2aThjQTljTFJqcTJvWV9KV1EwQ2Y3LXZsaTBmWHRQYThxOFlQX1NEY0M3eEc4Z194UlF2RS1ONTZ1VVAxWWNfUGd6bk5rV1VVVGtieUVPOHE?oc=5",
    "fonte": "JORNAL DA REGIÃO",
@@ -726,36 +733,6 @@
    "hora": "21/12 12:04"
   },
   {
-   "titulo": "Pilotos da Mila Moto encerram 2026 com títulos e pódios no Brasil e exterior - G1",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeGlEMHRhOEo5UXJudW9yVTdLaFg2cEE5WVZ2N0ZKNy1iT1l2bDVmNVNzT2VNdHFPc1Y2aUJTbXNhd1JWWVQ3NEpnQ1dTdFFLbU5BSnJDM2I2VjdxU1RqbHJLUk02VDRrMlJQM3Q0bHZpRjZKRWFvN0VqUHd4akdRNWh4U3EzVlJrY3Y4NGcwVldlNVJ4bWtSY3ZYSGVJQlE1dEtTQU11QU9MS3FwRGQyY0NPc2FLU3BCeW1OS0lVTnRRaTZ1SFdKOGxHbmRJTTRsYXVpTFQ3M2dhd0pDS1RrNVVGakZaZm5ZcmptMDNMRnhqZGJRd1g3c3Y3X0xtMjVmTmQ3X9IBkwJBVV95cUxQbmlJYTEtbEhSS05ob2o1QUdNaXJVZGluTExpMC1FMVFFWW9SWVYxRkwwdnd2WmxqeUZfcWFxR3ViNEpRdDBvRnBHRkZCd3VzNHplLU9DZUVpWDlmZEpoUmJnaWFEa3lxcnh5NmVIMkoyLUIyTm9MTW84RGZIM3lhbGZBbzk0TnB2VjJyMlE3dUVXWXBqSFpvRWVxdlNUbWxSTi1MSVJtR1FpQU1ScnFIcUFGNlNEb0xZY05Vdi1zaUZMS3RKNjVzd0wyaHB3T2xhR182Y2ZWR3h6cHZiSi1HeXV2VjZvaklVXzZ6Q2E0MFhmMnhlSlBRVEtseVJNSHNoNDE3U29FSWg5OU8xUnEzS2hQcw?oc=5",
-   "fonte": "G1",
-   "quando": 1797863188.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "21/12 11:26"
-  },
-  {
-   "titulo": "Motociclista morre em colisão com carro em rodovia de Ibiúna - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXJZenFWNXlmRmVoU0Z1ZUd3eVBZdTluQlgyUnRFWmZRbFhrVjlBaUZ1cE11d0FKVXVYVFlUR2NlbmVMc3JjaGpPa1JVOFpLVjd1WWc5cGtXWVFfNDhPbUV1bGxET2pkUFV2U21XMS1jblJnbTRhQTkxLTAwd0pDU3VvN0ZXaTdVUmNYOWVvSXAwQQ?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1797862911.0,
-   "categoria": "regiao",
-   "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito"
-   ],
-   "pontos": 7,
-   "hora": "21/12 11:21"
-  },
-  {
    "titulo": "Lula anuncia novos nomes para compor ministérios do novo governo - G1",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2IwRkJhSW54VkFkMWVoOVdJdXJTTmFHRUZ2LU41MmszT0VrbGphMzVpaFBIZHhxV1lyQzVpSFNZZFBPanZEa1pkVHpyNDF5cmt6R0pJUFotOFlPbFdQVWt1cXhSSGJYX1NURnd4VVJacWlLc1h2blVfQTRJclNzQm80aElsbUNXMzNtbC1lc05jeFVJdHJHb3dPSDJ0eEtZRHhLdy1UVy1zdXJOaERSWWNDMjlpOTJ0VG15MW1n0gHMAUFVX3lxTE9FY2M5LWhHeGpURXNlZDVvRmRQNDJ4RDNlc0pINzJ2cVJuRjUxZXQ2MlNYZmZ6enRVUlVkTGM2MkEzRlZLUEV5clVxeThudjF6MzZ3UXRIYks1amNOSGcyZHdCc1hKUEppbXZ0eU5DV2JOX3ZnYUIxMWpJMFd1STkxQVZTYlhSaWVjWk1scm5jSEoweVIwVzVNMGpxdlpfTVRmTktaYUMxMXJzV2JCM1BpWlcxMndrb3dBM0NRcXhEMkM4UmVtd2VxYWUzRw?oc=5",
    "fonte": "G1",
@@ -789,18 +766,292 @@
    "hora": "21/12 10:43"
   },
   {
-   "titulo": "Notícias - Secretaria de Desenvolvimento Urbano e Habitação",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOcVpyTmxmODY1RjNycnBZWVAzUzdnT1RWSk5qenZuMEhxdUdGUVJFa3cwX1JldTN1YWhiTDEyaGZqSFVoS2p4aFZlU0VpdFZrcjd6RVlxTFI1QWJpN2VnN0VQa050YTR5cVVpRjdxWExFR3RZWHBBVGxVQ1JVVVV0aktoQjVnVEE2QUh3bkJ3ZWNzc3ppeGxKS2xLRzB0NnFLcldtSGRud09QWEJRaG1Kc3Z0NldnUTB1X0NfMENWN1ZBbTl0RzJzX1ZXYnJuOVhiZDJxd05zRjVtSDBnZkxoRjBmdmZaZE5JSGwtem5PODVLV3dNajRZaERuajl1ZXBnYWlSR0thNUFEYnJvLUVFZnh3TmJId0xnN3BRYWpaVFhiRTU1dVFtdzN3ZzAxRVRza1AxWGpHS19lQnYtQnNZVFZDSUtRUmRVWVo2elplY3dDdG9aa1pEWA?oc=5",
-   "fonte": "Secretaria de Desenvolvimento Urbano e Habitação",
-   "quando": 1797878275.0,
-   "categoria": "regiao",
+   "titulo": "MDB terá três ministérios no quarto governo de Lula - Rádio Centro Oeste",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaUE1bEEtb1gwc3dnaURDMmU1NXRNVkMtSmRFQTE4M0ZORnNwN2dQOVhEOW5tTUpPQ2RQU244aUJpeGFkVHVpNkQ1cTRuMVBvSUVfNGl2dUpyNDZrSVJwQm1sOXR1NzQyeTFiNXc1RWREYlluNEpheXdMTlZVU2x1UHctLVV6ZVp5U0xaenc3Mk9HUQ?oc=5",
+   "fonte": "Rádio Centro Oeste",
+   "quando": 1797881317.0,
+   "categoria": "brasil",
    "fontes": [
-    "Secretaria de Desenvolvimento Urbano e Habitação"
+    "Rádio Centro Oeste"
    ],
    "urgente": false,
-   "assuntos": [],
+   "assuntos": [
+    "politica"
+   ],
    "pontos": 5,
-   "hora": "21/12 15:37"
+   "hora": "21/12 16:28"
+  },
+  {
+   "titulo": "Câmara dos Deputados define membros da comissão representativa do Congresso - Ubiratã Online Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX28zR1UzaEd1N3dTd19RaFU0RURJdXlfdERzeXVfbW5TYjFCMDY5dkJsdEJyMENmck1EY3QtV3BzMEpLc1FqdnFvRmZla25mcnp2RWhDaGpPTV9rTWsxVkVockZzNm9DY1p3WDh5cWNlMFdiSFZaSy1kc2x3VW9nWnZqRkZ3d2JYenRIdm4wVHRmcktzRVZOT2ZKZk5sOGRXdmRPaTN1ekI?oc=5",
+   "fonte": "Ubiratã Online Notícias",
+   "quando": 1797881168.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Ubiratã Online Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:26"
+  },
+  {
+   "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox - Portal Rondon",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY25qeVJiV2I1S1BiMkhLRm1oZFlkZ3ZiTlZwTVd3bk1QZzZoZVFLa0U5RHhjZkJEQjUzMkNhdFJWM3lpRmtSUnc5SkhsRlZQbUhOLUlld2IwdG13MzNpRHg0bnlFTDl1YXFFY3FPOEdVWm1fREs3UGZHY1IzYjdXN0tn?oc=5",
+   "fonte": "Portal Rondon",
+   "quando": 1797881117.0,
+   "categoria": "estado",
+   "fontes": [
+    "Portal Rondon"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:25"
+  },
+  {
+   "titulo": "Toffoli decide adiar início da reforma tributária e envia decisão para revisão pelo plenário do STF - Bei Notícias",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX0R1cWpwQXRJc0FLYkF2Und6a3U4T25KRmJZQUp0Q1EwQS0xTlpsZERza01UZ2x2M0ZaNnFBUXY3UHhXRUtyRTVDRzNvcUhBQzZZQXpSMlZsS0NrRzZSRFpRYm9EalMzVkNOYW8yTklNN1pVWXVHVkdDWnVqWkVyZHExYWJ4T05aX1UxeC1ybFptRElYWWx3eVB5SkdYbFZCNHNOV2xjN2g0VWNYU01IUGc2NnVJdXlwaEVVbWtvYU5ZUDFhbG9TbHJ5XzhsYnM?oc=5",
+   "fonte": "Bei Notícias",
+   "quando": 1797880560.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Bei Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:16"
+  },
+  {
+   "titulo": "Poupatempo Móvel atende moradores atingidos pelas chuvas no Jardim Pantanal - O Repórter Regional",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEVsWWZISzczQmxsVTFGN1F4MHVucjVfOWw2RFM5cll4TmZERENQZENFU2RCX1lkb0ctTER4dUdLZWFNVE1TV3dFWXJtb19ZUmkxYjJCcHF5QTNnMTZhWVBHcDEzS1ZHMGF1WHFIbVU4NHQyZEx5LXJ6QW92MzZQUGZxR0gteTlPTWNYZ0RCUERpVTlCbS1HWFY5alF1LWt0alhMSUxiR2xsS0RKd1JqdTNfNk1lNDNLdWlrRTdMRFluNkQtbFE?oc=5",
+   "fonte": "O Repórter Regional",
+   "quando": 1797880324.0,
+   "categoria": "estado",
+   "fontes": [
+    "O Repórter Regional"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:12"
+  },
+  {
+   "titulo": "Lula sanciona lei que muda tributação de passagens aéreas e projetos culturais - Portal 98 FM Natal",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZVV6S294eno1MFNUTVVDNS01REtnSDZ6c0FTY29pOW9XalR2b21Nd3F4emF3NE1zYUJPT3g2WU82M0hYbXd4aHNmWV9TMUExRFZaZWNuWlVDTFlsc194WDhvTWV1QXZXcXlRUHU4UV9aTGJzaVQxVGRkRHNwbDUzaG9QNThTV3BCTU9yWV84N1pWcjA4ZTFUM2otb01Hd2YzWF9YSnRNbnpsY2hOdkFtUk1RUWJfT0NVdUpV?oc=5",
+   "fonte": "Portal 98 FM Natal",
+   "quando": 1797880260.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Portal 98 FM Natal"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:11"
+  },
+  {
+   "titulo": "Toffoli homologa acordo que adia início da reforma tributária para março de 2027 - Perfil Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU01EbmVOb1Y1Q0hkd2gzdV9nRWJaajM5NHZvR0drMXdPTjhsQnU3aUNlQVVPei1TVXRwaGhxUjRkWFJWWXhxcTZFQkNtU1prMHptXy1LTEwtTFczMkw3WFlHQzc5ZDl5Ui1fQ3VHQ0ZhSE1rVTBEczE4UVJPNFlxYXVCM0pGUDhKWTVTZTdyTmdRX0l3UjAySmotR0RvdUtBdEVrOUZLM0F5cm5YQWNsdTZqMi1fMGh3cDFnaUNR?oc=5",
+   "fonte": "Perfil Brasil",
+   "quando": 1797880052.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Perfil Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:07"
+  },
+  {
+   "titulo": "STF: Toffoli homologa acordo que adia reforma tributária em dois meses - SB24Horas",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1R3Z3JuOTR3SVN6ZVlmVTk1d0pKeFFITUhrSjB4czJ4aG9jRjhtWFFLWWNHM1pweXlody0zS2NmakU1MGxEMEducVZGbEN5dFdvTHBLTjRyODQwWEF2d3JTMTdHM005Y2hLc3NmYjJBR09xS21aX2dOTjdqVlNxRURDREpRTkRoUjhadXFQdE9sUDloM3BGTmFNRQ?oc=5",
+   "fonte": "SB24Horas",
+   "quando": 1797880048.0,
+   "categoria": "brasil",
+   "fontes": [
+    "SB24Horas"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:07"
+  },
+  {
+   "titulo": "Congresso da Colômbia aprova reforma fiscal que dará poderes extraordinários a Espriella - Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ1FZTlc4M3djZG5fTkR2ODJ4d3lXb1lfckhzblNTcjg4RTBaN2lnMEtVM1JoX2V1SkJvX2dxczNPNUZwRG9jaE9kRzRfZEtSUmM3cTBnOG9NWS1jMVd5VmI2NXNLWlFFdEhVWTV6MTAwdTJoTkFTMVZYQVpUZXdmQ1laTnFnd1JhZW1wQ3dtZjZWT2lKNHowWEI1SC1kdk9rNU10OXNkdXZjZVdiMW5QVlhXSy1yelJVTDN0LXlvYy1seWhncTVvTDBWREx5R1ZpSHU2a1FIc9IB5gFBVV95cUxNUjNOSDdfNzMyeGc5REkzamRiU0VBUDJmc2djNm5oekJMSWxVYldwVk1uR2xwRzlXVkl6bUpDRnh5a0U4ODZqWVIxWEp3czI1aUxKc19yc1EzMFJqTmszbnJmemVrU1g5WE5Ecjl6RGtiNDNtZVZ4bmIxZVBzRFFoS2VjWG4tQWhxa1dEZGU2dHRHOF9kMERndmN6aUR1UW5uZmowM0tNdFFvdWYzaUJPZXAzcUloRFZNa2llVFBuSlJ4bVFkUFVoei12ZFpicldiZHo1UWJwenp5M1I0Rzh1R3hUd2RxZw?oc=5",
+   "fonte": "Valor Econômico",
+   "quando": 1797879793.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Valor Econômico"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:03"
+  },
+  {
+   "titulo": "Senado Federal aprova Medida relevantes para a saúde brasileira em 2026 - Ubiratã Online Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjdVMzBZMG9McmxoUVZuNDBiaEhJa3RRdE53Tjdvbl9wd1I0UHp3eU52d18xeWlfTVRGaXh2anRDaktBeEhIQk9MOWN2NDJacDRaNlpmZWgyLWJmZk9aUkxrYjAtRHhqV0dOcWxhWi1WREhyWng5VFdaSjZFVG85TEJNS1VBS0IwdkE0cm5QSWlBOHFXZnhsT2dsZWEtaUR0NU9r?oc=5",
+   "fonte": "Ubiratã Online Notícias",
+   "quando": 1797879733.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Ubiratã Online Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:02"
+  },
+  {
+   "titulo": "PCDF apura ausência de policiais em escolta onde agente foi morto no Distrito Federal - Diário Goianiense",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdm9RWlBDQ05hUmY1Si1IbU9vbkZfMHY3WFd0Y0pnMlNFV0ZyN0gtdDB6bllkdDNDTE9UNDVYazBIeEJPNjV6WVNab2RqTkdiZ3VPb1ZqMWtRWjZDZ19GUC10Y0h5SjZXRDI5bjF4VGJWRHBTVTZ0bWxVbVhpUHNIZjBWYU03b0JzcjlsQzNFSVdwdXRHZVA5Y1IweFZzalFIdElkdndzX0dsVndUM2lhYWhmZE5qdGtRTnpqVWp0MDNkOVFsTE54RQ?oc=5",
+   "fonte": "Diário Goianiense",
+   "quando": 1797879600.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Diário Goianiense"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "seguranca"
+   ],
+   "pontos": 5,
+   "hora": "21/12 16:00"
+  },
+  {
+   "titulo": "Governo Tarcísio injeta mais R$ 3 bilhões para finalizar Rodoanel - Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYl9wOEZJUDBUTFhjUHB5cEFOR05wVnhrUUNWeHVvbzBqRlRDdmtkSkc2MmRySmE5dE1IaHNsY3NDV1JWb0FuUERMc2ZvSnFMaWh2ZWxxdGw0eEpqN2JhUUdoREVOY09FaWkyNkdlV0FzaFZsRFY0ZUpzaVBPVmY0TXVQVWcwdVFPY3FwX1IzdW5Cbjl0azVkRDdsZzNSTUc1WWRB?oc=5",
+   "fonte": "Gazeta do Povo",
+   "quando": 1797879540.0,
+   "categoria": "estado",
+   "fontes": [
+    "Gazeta do Povo"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:59"
+  },
+  {
+   "titulo": "Secretaria da Mulher abre 500 vagas em cursos gratuitos no Distrito Federal - Diário Goianiense",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnRMSFN0Sk1wZTA5Y2ZyMmpOTVRaTnBPT0ZzWjhoUldiZnhhZWwxZ2FsN3l5N0poWHV0cmZzeVJDcmpfSi11VzV0cVU4cjlYYURHYUNKaUgwQlpPay05bGVXbzdZb1pLWmxCT0VxVGVvTkVMNkxDdElQemgyRVJ6TjE4ZU5pS1lMUk9ZdkZ3RUhiOFI3THZJYXFoY0R6NkNwM1FZNDZvT044TFIzTDNVV19tN0RtbWNQc0I4?oc=5",
+   "fonte": "Diário Goianiense",
+   "quando": 1797879540.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Diário Goianiense"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:59"
+  },
+  {
+   "titulo": "Colômbia aprova ajuste fiscal com alta de impostos e cortes inspirados em Milei - VEJA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRVh5Um96S21fNGc5ZWdmbDNDTk55Y3ptZExNalZpNG9OQXpHOGpJX1BOT0ZxU19RWGNXYTFuN1hXLVRwakdUNzRIczFxSElxWTBtc0dPQV9FeFdxYWh3NlFCYkxIU1huUmRiZmx4QWRjWTlXQnZOZnhlNFhaLWpiUDQ0Qi1Ib3RRbG1zanFFTF9oOFFGX2lBeEduaEpSTWtEZmhtNWxhTXFyQ2ZOdnhlY0xn?oc=5",
+   "fonte": "VEJA",
+   "quando": 1797879075.0,
+   "categoria": "brasil",
+   "fontes": [
+    "VEJA"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:51"
+  },
+  {
+   "titulo": "Governo de SP mobiliza Poupatempo Móvel para emitir documentos a vítimas de chuvas no Jardim Pantanal - Jornal Digital da Região Oeste",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNenJLdV9IWFVQZDVjSDlMYVNXZlBueGNvREsxUVV3YWFtYTVYNERhaXJrT3Nwcl9qUFFvbE54WXFYY3hWN0lUQzF0TmNYQmlNaDJ4MkEyMjBuYllmaWt0ZlpYU2psTUk3aHcwbVE5YjZGYWJpeHM3ZzNuanBmU3B1Qy1FbjNnVl9tcWVYekdKM2dSV1dPdHdJcmtBNEsySmJwaW16TE1jTnJjRjVSVzg5R1I1RXpiOUF0NzRDX1ZlRkE5NzNCR3BrTjNIRDhzSGNnWWxaSzlBQ04xVk9K?oc=5",
+   "fonte": "Jornal Digital da Região Oeste",
+   "quando": 1797879061.0,
+   "categoria": "estado",
+   "fontes": [
+    "Jornal Digital da Região Oeste"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:51"
+  },
+  {
+   "titulo": "Câmara aprova integrantes da comissão representativa do Congresso Nacional - Portal São Bento Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHRtalZMSGpGYjI2WFlicDZyRkQ5NDBWUnF0NXNnemhETFpRbDNQLTBRQVZlVEhFVVJXY29haEFyWUJ4Sy1UN0pfOUk0WnZNWUx6dnQtMEwzM19ic2E1bjRXS3NuSnR5OUdIQWUxdVNqZzZsNkRwTl9TT2hubXBJOVR1dWN1MnEyNUV0TVlOdkpLbE0xanh1NmxJOUNGOUdDaE1HX01HeGFYM3cycHljRXVJN1pVR0FVSkhRRlFwSWJLQQ?oc=5",
+   "fonte": "Portal São Bento Notícias",
+   "quando": 1797878880.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Portal São Bento Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:48"
+  },
+  {
+   "titulo": "Lula anuncia mais quatro ministros - A Tribuna RJ",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIeXNTX2FBblNMT2N6ZnhuSnRfdEFOU3o4MTNCbzBIUW1qd1Jja1o3VmJWMkdnQmJIT2h5UDU4OExBQXBMeTlXSWdBZS04LTl2WDloMlJ3LVBpeWNZY2F0X3BRbndMWkxnakpCbVozVHNwazVIUEEwQVZnLXY?oc=5",
+   "fonte": "A Tribuna RJ",
+   "quando": 1797878880.0,
+   "categoria": "brasil",
+   "fontes": [
+    "A Tribuna RJ"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:48"
+  },
+  {
+   "titulo": "Janja anuncia artistas para a posse de Lula; Roger Waters gera reação - Claudio Dantas",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGszU19tQngwcW05WUJQX3NxdHhJVlVTQ3JwY09qaUFKbFZBV1JBblBBY0tiWUs4VVZ5NnRyUk01QVlkWUhhYlppa2E0ejhsLUp0YVpjUHVGU182SXBTTE9WRlhjZWVraHhTa0k3d1d2UW9ZX2RVWVhSeVRmWWxHMTZqTWNNNWNzM1dla2kyUExfMTRwZklRSm11SVJLblk?oc=5",
+   "fonte": "Claudio Dantas",
+   "quando": 1797878528.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Claudio Dantas"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "21/12 15:42"
   },
   {
    "titulo": "Âncora Fiscal avança na ALMT, mas orçamento da Defensoria provoca impasse - MT Econômico",
@@ -819,116 +1070,6 @@
    "hora": "21/12 15:36"
   },
   {
-   "titulo": "Poupatempo Móvel atende moradores atingidos pelas chuvas no Jardim Pantanal - www.agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEZSTFlZYUZVM2dlcnlBTVg0VmxCRnFKRmcteWZoQ0k0TmYzcU41aWhwTkd2MGhZYkdGZ1RSTXZrcGJJQTB3dXhGYVNHMEFaNFJUU1FkT3Ytc1BaYUtUNUVxaURuS01acUhQdXJqcEx6NEQtT215WUF0N1BZQzhtdmJocGx6QQ?oc=5",
-   "fonte": "www.agenciasp.sp.gov.br",
-   "quando": 1797878163.0,
-   "categoria": "estado",
-   "fontes": [
-    "www.agenciasp.sp.gov.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:36"
-  },
-  {
-   "titulo": "Natal: Comércio de Jundiaí tem horário estendido até esta quinta-feira (24/12) - Sindicato do Comércio Varejista de Jundiaí e Região",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMFRFekFWTDFQUWs3OGJQUkZ3U3JfOXZwRUdiOXFDSjNFd1JmdVVkTFJuWk5GeGFwcUhEdWtiQlc0V2JSTy1GMTQzT3pfUTlXM3BqM0R3UEVudkJhVVA3R256UWxpTzhQMXBLYWV2NnFmZno3RGRYRDR2aWZxcDRud0FMaE5vZmFRdGt3eGZIQ2oyU3ZWVm1nY1drWTJwSDhDSEtad0tqQTBLQnR5VkNj?oc=5",
-   "fonte": "Sindicato do Comércio Varejista de Jundiaí e Região",
-   "quando": 1797878132.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Sindicato do Comércio Varejista de Jundiaí e Região"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "21/12 15:35"
-  },
-  {
-   "titulo": "Dias Toffoli homologa acordo que adia reforma tributária em dois meses - Diário Goianiense",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVlnOTVpRExiS3VBU2xpZlo5QkVPSFFkWS1RSml1emhvVjJDU2ZEalhuc3M1R1VBTUtWVmx2RUFrZ01CRjBLRFY0aFBKa19jRUY1SXlzM29RbU11bWdfclRHNXMzeDdnZ3RBMGdXNTRNakdwQURyc1lxem84REFwQTFtcVY4aUJIcUR6cnNQQy12ZTBTZHRtSUs5RnkwcVd2d0h6bEpiYVdHN1RnQ1NRSkZOZTQ?oc=5",
-   "fonte": "Diário Goianiense",
-   "quando": 1797878040.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Diário Goianiense"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:34"
-  },
-  {
-   "titulo": "Toffoli adia cobrança de novos impostos da reforma tributária - Marília Notícia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVQ2VndUejBTbkIxY29saGktWDI4bTdISTJsc2pYUlFxbl9XXy12T19ielZjQXZVZmV2cmxQZHZRaGZsM3BJTFFadEl1bjBac3BkREI4UnpxUVdscjZHeU5sbzVxOXAtajJ3UF9MU1BHOHhGQjQ4eS02R3FaUWt4eGxOLTJtTzF5S1hxYkE2YTJIUQ?oc=5",
-   "fonte": "Marília Notícia",
-   "quando": 1797877907.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Marília Notícia"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:31"
-  },
-  {
-   "titulo": "STF começa julgamento; Gilmar vota para vedar que ministros derrubem ordens de colegas - ICL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVVZPc3U3ZVJfOS0zMHpnazJxeHI0MzhJbjBiQ3IwaXBMNUFILVdObjhGSE42TXRMUzZQNlIzckZlaUpWUkR2MW1lVkp0bE52Zm44Sy1HQVRTZ3ZhY29oTGc1NXRSalJPWFVlWFlzeWRYT3VJRERz?oc=5",
-   "fonte": "ICL Notícias",
-   "quando": 1797877857.0,
-   "categoria": "brasil",
-   "fontes": [
-    "ICL Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:30"
-  },
-  {
-   "titulo": "Câmara dos Deputados aprova regras para associações civis de assistência mútua - www.conexaoes.com.br",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbE9FQ3JKRnRJN010a0lhajFPOGY4bGJFMlVraEwzSzItMEw1cnVYZG16ZVpiMVQ4dUlVeVUyV3lhZ2E5azQtY25Vd1hKTjRRVi1iemxuTGFTZzV6bTV4djRGME9jTHloYldsT2lFclBYRE1abDlWYnRteUNoV3lybWdqQXFXVmhzVVpDQktYbFM4azkwRXNCTkhlZmlBbktabEFnT19vd1hHZEMtdk9FVERzMjdaQQ?oc=5",
-   "fonte": "www.conexaoes.com.br",
-   "quando": 1797877680.0,
-   "categoria": "brasil",
-   "fontes": [
-    "www.conexaoes.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:28"
-  },
-  {
-   "titulo": "Maioridade penal, criminalização da misoginia e teto do MEI: as pautas do Congresso que vão mudar sua vida em 2027 - Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Qb0xvcnRiazJnMnVzNk5iS3BVN3ZvVlBUanBIQ2VCdlFxMjJ3SGtMSlY3RzY3aEJKYkhWRXVRckEwYTBRM1ktQkNVRmY1UU5SLTZoOEplRmxwNTYxdm9XdTRYMDJlZGlSYUNB?oc=5",
-   "fonte": "Revista Fórum",
-   "quando": 1797877645.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Revista Fórum"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:27"
-  },
-  {
    "titulo": "Governo Tarcísio começa verão com 195% a mais de praias poluídas do que em 2025 - Revista Fórum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFJLUVgxZ0ZJTGdFb1dVbzhtOGthLXNMRHRTRldJeXBlcEQyVlpJVzAzYWN3THY4OUJaX0tMdmxZTkpxUWNDNENfcWtYb2VqeEdHOWVjYXJtV3hFc3c0UUpUeWFMWFNnSlVuZTA4RVkyUXViem9BS2VaMUgta0tENg?oc=5",
    "fonte": "Revista Fórum",
@@ -943,118 +1084,6 @@
    ],
    "pontos": 5,
    "hora": "21/12 15:27"
-  },
-  {
-   "titulo": "Adiamento da reforma tributária pode custar até R$ 16,9 bi; veja de onde o governo quer tirar o dinheiro - Francês News",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbEpHR1lZVWR6cDN6UFFPZ2hNc0tOZjdWQW1yN2dFVGdlcTRMWnlVdV9GcVRKU3NpbmR5N3dBazBWcnhDVXhCd1FMbU9ieGtKekR3RWdjSkRSWE9rNzZ1VDN6S19TWGEtQS1sSUxzX1BMWDEwVG9IVnhjYi1vNmo1eFRnQlBtU2o1d0pQbWtVODNtTXdIeU5Id2hGYW00Zm93eFRuV2toaHBfZ1k3dldrVV9LajR1ZzlrQTltaWNTNVZrVVBzMzZlTWxQQW5tZVJxX24zbnZ5cHVVNC1BUjdBWC1oYm0?oc=5",
-   "fonte": "Francês News",
-   "quando": 1797877560.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Francês News"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:26"
-  },
-  {
-   "titulo": "Governo de Sergipe oferta 772 vagas de emprego nesta segunda-feira, 21 - TVC Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3Q4THBmNWh5bzRTUzZFV0YyVTl2ZFZaTWQxWFlDOXJtWFRocnoxQ0lNWVRROXM2WjQtR2taTlNla2I3cmNldkYwRVNuZGxKX1ZDWEJFYk5FcjFxNjZ1OEhsbXRhWmFsUTVOUlJLTFBUcGJ3LWFJMUotcUs3a3U1cmVoaHZGZDJRVXVwVVBmZDhqeEY3bU1MSHZVWm9iWGJXbjBPU0o3aDhyemRV?oc=5",
-   "fonte": "TVC Brasil",
-   "quando": 1797877204.0,
-   "categoria": "estado",
-   "fontes": [
-    "TVC Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:20"
-  },
-  {
-   "titulo": "Câmara dos Deputados aprova flexibilização na distribuição de emendas de bancada estadual - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHRUOXJuVTFjVzgzeGYwNm1mNFdnNThfMEU4TkRuWGxOQzNrN0Z4NlpGNE5XSUN5emFudWFvaFNVZEp5c0QteURTRWYtV05DeE5GRzZ1YURYN2MtcldSODhES3B0TFJPNHpNakNsSlQ2dzRjdkZuNGFpdFVXeUNIaEZXNUJ1UzdWMktiZ29aYzJhTEU1b0Z3RVRJY0JZcUxKWGpUUHVpSnFXcUR1WUtPOVZWNFZUSnRxalVrbzdZbC1uMEVKZERN?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1797877009.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:16"
-  },
-  {
-   "titulo": "Câmara dos Deputados aprova projeto sobre associações de assistência mútua - Vanity Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDhwTFQwcFcxTFZORUFTLTM5M3BLMnRLb0dSNzdTeVdDZHZubEc3ZnZ0N0dfUDJVTWVJOFBMSVNCeG9XMV9JTzNRMUctRU1USXEzck1xMExCUmhDaFNvOHkxT2dQc3VWS2JMSHVXMnlBNkx0TV9ta0t6V1B5bDRRQ2ZObmF5MGtvZzFvdVZtcDROSndrSEY3YnhMYUR3Z3J4OGE2djZn?oc=5",
-   "fonte": "Vanity Brasil",
-   "quando": 1797876750.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Vanity Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:12"
-  },
-  {
-   "titulo": "Gilmar propõe ao STF vetar que ministro derrube decisão de colega - A Crítica de Campo Grande",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0RkQmhka21Dc1VXS3BrYXg0NnYxWmVfWHQydy14ZVRwMjlwbFlYWGhkbDZPekZpZ3RacHZpeDBEdG9Cdkczem9CNjU5TXVjNlEyUl9vdWEtZTdFY2lVU1hVM19RYXhPeUMxd0dZYjM4N2RnMW1hT3FBRW1SRkR3V2VXTW0xdV9FXzJ3ZzJJSlhQZjQ?oc=5",
-   "fonte": "A Crítica de Campo Grande",
-   "quando": 1797876725.0,
-   "categoria": "brasil",
-   "fontes": [
-    "A Crítica de Campo Grande"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:12"
-  },
-  {
-   "titulo": "Reforma tributária: STF adia cobrança de novos impostos para março de 2027 - 4oito",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMk5sclNnb0pOWUVLUDhhYlQxS2Z5YUJMdUw0RmFYb3loQjVxTFA5OXFLWVVZZmNXc3VQM3lkMDJ5MjFhTVJpNW9rYmctT2JmVklFaU9UXzVaQkY1bm1mUm1pZDFDYlVaTUtFemNCUDNOZGJyNjJJTkZMTTB2VlBsSlpiUGlMMnRtb0Y3bkhCaS00d3ZESjRaRldKOVdyR2hXb21tYzNkZDIzNVhIeVBYUTVB?oc=5",
-   "fonte": "4oito",
-   "quando": 1797876720.0,
-   "categoria": "brasil",
-   "fontes": [
-    "4oito"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:12"
-  },
-  {
-   "titulo": "Toffoli homologa acordo com governo e adia início da reforma tributária para março de 2027 - Exame",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZkVmpEbWszQ0NpZlRweHVOMlRtWEsxbk9rMXg4S0hVazJIbHdzSEVhdTVkdkxGUF9mMUFxSDRCazhWR3FPODUzMTR0UkZxZ2c0RkNJRG5tblNDbUZfdjlqVl9NeU9NcEpMNmVianFoaHhuOXQxUUY1c3pTaXpIYklFNHFmWjFhdjlTWVNSajlUUkN1UERkUTBzYVNpMUFkb2diTlVuS2xRWkwzVE9sTDhR?oc=5",
-   "fonte": "Exame",
-   "quando": 1797876675.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Exame"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 15:11"
   },
   {
    "titulo": "Governo amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê - BNews SP",
@@ -1089,22 +1118,6 @@
    "hora": "21/12 14:31"
   },
   {
-   "titulo": "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox - Governo Federal",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT1BlVUlVdS1GMGpLNS1UM1d0Q3Y3V1ozQnR2dUpZTl9kT1VPcVhXejNoeF9QVEhNUjAyNi0xQUtzYmFPODRJRG9sUHJMbnN1QXdhMTZLa2xFakxoeVEwTlRLeWkzUVdOUWU2Q1pOMTY5RWNCUlVzUDl3cWtBZUJRUjZlLU1WRmhWLWxOQmlXanRaVUd1ZEJuc3JsXzExeW1sdUhXNmdncjFNT1Y1UXFQemU4RHY4ZmFHeUlJQm9SbERJZkZSNW9WU0NCLUpFM3RoS2pNREZLT2tKbi1RZkZLelZSZWRtOVlERGc?oc=5",
-   "fonte": "Governo Federal",
-   "quando": 1797874174.0,
-   "categoria": "estado",
-   "fontes": [
-    "Governo Federal"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "21/12 14:29"
-  },
-  {
    "titulo": "Governo de SP intensifica operação com novas bombas e aporte de R$ 230 milhões para combater enchentes em Mogi das Cruzes e no Alto Tietê - Jornal Digital da Região Oeste",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQODd5QUJFOGhTSVFHZnI2VkZiZ1A2clJTa3FMS2ZPRl8wd2p2UHhwdHRWYmxQV3ZqR3plc280NHc4b2lKc05nZ2Q2aEpobmdfZnY5NFY5MDhTYXJEYkljWE9lTFdzTDhVMndxX19Vak1hZVk2WUFxRlRzb2t4UDZEZGpWSmtac2k5OW05RUhrLW5oUDl3dnd1MDRvSXRPVldFVkotTFltUTlBMmxscGRPOU9MZTYwNGlXNkRLcnoyVFUyUVVHMjRQZHFtQXdxS0RiZDBpd2NhNjdkSEI1TkVVa0NSdHVCN3B5andBeFdEV25nNVNQcXBaZFIzOWJDc1AySHd2QTVFcmEyaE0?oc=5",
    "fonte": "Jornal Digital da Região Oeste",
@@ -1121,36 +1134,20 @@
    "hora": "21/12 14:20"
   },
   {
-   "titulo": "Ceasa Campinas publica edital para concessão de posto na Rodovia Dom Pedro - Zatum",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVF4elRkQlNjZDdzaXZoT1dvY19HekNlZXVNc0lCRDNyR1FCU0o0dkM0NEpVLW85V2R5SVAydV9CZjEwU2ZRYzlyaVd4aDc4THZjYzNONy0zXzJqeF8ta0pZN1JnaXVXbHpCc05xZFFKRDh1NS05LUs0LVlRbmFMa2ZmcVVmUU1fUERCZjhuUjEzSGFYUUxRQjBoYmxial9wb1pFMEtQMUw2OWozWkRiTVpGNA?oc=5",
-   "fonte": "Zatum",
-   "quando": 1797872945.0,
+   "titulo": "Lionel Richie Encanta Público em São Paulo com Show Memorável e Energia Contagiante, Mesmo Após Recentes Problemas de Saúde. - Repórter Maceió",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS0RRQ0h6T0F1LUxvOUJUUDN0VnA2b1BzT1FDWlk3eFhRNkluRkJHMUxXRkZDZzBEbGV6eTBEYWdRb0Y0VGtpSlM4THJkaTY0VUZMTi1kWWVKVjU3SVVNN3dvTEFpUmhnRXpGU0s0QlRPQlUyZ3BCQ0doZ19LZ1gza1pKTFNXZHFuczdUdC1oVUFyNTlhMFZLQ0tfR3NLQjZTQjBxaFJ5VHljSFZMX0hDRmtMNVlzX1lnWkdPVVIzWl94bDdicUNUZWhHejJVNi1MNUNhakJDU3hoSFlrbzFsdF9PSkM3N0Zq?oc=5",
+   "fonte": "Repórter Maceió",
+   "quando": 1797873300.0,
    "categoria": "estado",
    "fontes": [
-    "Zatum"
+    "Repórter Maceió"
    ],
    "urgente": false,
    "assuntos": [
-    "transito"
+    "servico"
    ],
    "pontos": 5,
-   "hora": "21/12 14:09"
-  },
-  {
-   "titulo": "EPR Paraná divulga horário especial das unidades itinerantes do pedágio eletrônico no fim de ano - RoyNews",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0xsYXZydmtIa1duaHgzN3RHYmVrVkg1bGpHY2diSU45SU9FNUJRcmJFNHg5dmYyVlFxVUFPeml0SFY3VXJ4bUJabTg2VEpvV0tiWC1SWUNhWEs3U2Q5N00wUWRTSk4wSFg0eDVDcG13eXBxTGhHbnFpR0QtUy1pTC1jeDhjZnlEQlNRR0NMMW5WSFo2THNZNTNkS2JWYUFXRlQwOUtocDFyRWJqanZyTDBoNkhPbmJsSnRWWFJlYmhfZFlrUnFnQlJ0Z0QyUQ?oc=5",
-   "fonte": "RoyNews",
-   "quando": 1797871664.0,
-   "categoria": "estado",
-   "fontes": [
-    "RoyNews"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito"
-   ],
-   "pontos": 5,
-   "hora": "21/12 13:47"
+   "hora": "21/12 14:15"
   },
   {
    "titulo": "Governo de SP prevê novas bombas e obras de escoamento para combater enchentes na Grande SP - G1",
