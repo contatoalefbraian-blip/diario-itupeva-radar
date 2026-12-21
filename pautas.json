@@ -1,5 +1,5 @@
 {
- "gerado": "20/12/2026 19:41",
+ "gerado": "20/12/2026 22:35",
  "desde": "20/12/2026 16:35",
  "pautas": [
   {
@@ -7,7 +7,7 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHRJTDg5dE1sMXM3cHR2TTZpbjNIQzdncEMzd3JOS2haM1RWU3p0MmN0SHdVYmVSeVVBZkNONnJnWldaaHM3NDR3NVYwZWNRUXVtTmRHeWdWTUtqMlNuV3IzNkhTUGxlUXhGUktHSXRkNHpUVWxHc0kzVVN4WmtrQ2J4ZDZSZVBzdzNnMVExeTA4X2R6TU94ZUY2bWcyWng4aEx3YTBGN1JpZ2Q3OUM4T3g0MHlJc1NRVzhXaEZYbw?oc=5",
    "fonte": "JORNAL DA REGIÃO",
    "quando": 1797800039.0,
-   "categoria": "regiao",
+   "categoria": "itupeva",
    "fontes": [
     "JORNAL DA REGIÃO"
    ],
@@ -16,7 +16,7 @@
     "clima",
     "servico"
    ],
-   "pontos": 14,
+   "pontos": 16,
    "hora": "20/12 17:53",
    "foto": "eda650d962e0.jpg",
    "credito": "Foto: JORNAL DA REGIÃO",
@@ -24,6 +24,94 @@
    "foto_tamanho": "800x447",
    "foto_qualidade": "media",
    "materia_url": "https://jr.jor.br/2026/12/20/eletricistas-da-cpfl-enfrentam-temporal-e-devolvem-energia-a-mais-de-15-mil-casas-em-jundiai/"
+  },
+  {
+   "titulo": "Hospital São Francisco de Assis - SP abre seleção para programas de residência médica com 7 vagas - PCI Concursos",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVDhpYml6bGRFYTdxbkl2aE80OGpIYW1IOFFJbTNZS0poQjd2VVpxaXNrem5VbVR4NF9qXzRCRTRQdnNBejZvVHNST1dLbldoVnVGMXliRldmNEJKX090WGloZDlSMHNUWmJFSm5ZazVDOU10ZHAyUThCbFdyR2ZoR0N1OEpodk5McEtRQXE4WVV2UEk3NHVObHNQRGhwZzBxbkdVWk4xUkNyWHd5YkpoaEc4MDZjYzd5WUtPY1FiN0hPR1E3UGpTNGk4bWFvUUt6cmc?oc=5",
+   "fonte": "PCI Concursos",
+   "quando": 1797802580.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "PCI Concursos"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 9,
+   "hora": "20/12 18:36",
+   "foto": "95f19e9393a8.jpg",
+   "credito": "Foto: PCI Concursos",
+   "foto_tipo": "materia",
+   "foto_tamanho": "640x480",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://www.pciconcursos.com.br/noticias/hospital-sao-francisco-de-assis-sp-abre-selecao-para-programas-de-residencia-medica-com-7-vagas"
+  },
+  {
+   "titulo": "Hospital Regional de Sorocaba - SP abre vagas para residência em Neurocirurgia e Cardiologia - PCI Concursos",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdjdJM0xQQldUZmxrNFI1dTdVLXRjbkVaZm9VQmJCemVSeWJfWlUzR052MDFsbVpQbkZsUXA2Z29qSEN0WFV0bE5xNkRzTV92Zm5UUzhaWVFjVm9Rcm84TUN3Y3h6SGZmOGFhWTlPVGpRQ0tWajVsWFlDWjJFTjJnTGRhbG54enR2UlJQQndNRU14RW9YVlFXRmxHMkRRcnVRRlpMeHFVSGswS256dU1YWW9GN1JlUVdPRDBIWjJQT29IQ3l5cVNCWkItSQ?oc=5",
+   "fonte": "PCI Concursos",
+   "quando": 1797802286.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "PCI Concursos"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 9,
+   "hora": "20/12 18:31",
+   "foto": "d98e8e327758.jpg",
+   "credito": "Foto: PCI Concursos",
+   "foto_tipo": "materia",
+   "foto_tamanho": "640x480",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://www.pciconcursos.com.br/noticias/hospital-regional-de-sorocaba-sp-abre-vagas-para-residencia-em-neurocirurgia-e-cardiologia"
+  },
+  {
+   "titulo": "Hospital Dr. Arnaldo - SP abre vaga para residência médica em Oncologia Clínica - PCI Concursos",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmlSbG14V0lyZ1dBelBaX2xaREJxZXVQRE4yV2E0clNqSzVUSjgyYkpwcUZZam1FY1NvSE1SWHI0LXhfaU5OU1Q1UlVKQzhrVjlLUTdiTU1VM3Bla3YtN2cwVXUzdnA5UEhFZHJDci13QS1sa3UtZUpqdmtteTRoSzhNVzFhbGFVd0kwa1U3cFZOTnBUcm1ab2YwbzZhdV9uZU1LQXZvRldRQVdiTGZoV1B1NkJjQ1hR?oc=5",
+   "fonte": "PCI Concursos",
+   "quando": 1797802264.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "PCI Concursos"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 9,
+   "hora": "20/12 18:31",
+   "foto": "c539bb3d44bf.jpg",
+   "credito": "Foto: PCI Concursos",
+   "foto_tipo": "materia",
+   "foto_tamanho": "640x480",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://www.pciconcursos.com.br/noticias/hospital-dr-arnaldo-sp-abre-vaga-para-residencia-medica-em-oncologia-clinica"
+  },
+  {
+   "titulo": "Motorista morre após capotar carro na Rodovia Raposo Tavares em Araçoiaba da Serra - G1",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWG9UczZ3RmdkV2RrdlZRYTNZdE5jLXBEWkV1dGJwWWpBNkVUdXV4TVJlVG1pODRjWXc1RG9YMnZ2VXFaSnFEMFFGdHFYYWFNWVMwYzdqVHJsak9zb1FIOE91RENDXzlkRE8yTjNIM0NocjFpSWtKaEpFZXU2Yk1jLWFjejdnbTlPd0NITUh1Z0pBZGNOQ0p0NUl6SkNROEVVOWpBZmJqRV9xMXF6d1p3cVRYSU9iclloWjYzeGVvM3RTcll2cEItWXh2Z0RPUW9XTVhLSVZJMC1nck1MeG00NFpn0gHwAUFVX3lxTFA1dXp3cnI3SUlRbkl0dUI3WXJWUnZ1RS1JNFBTRDNBVmE1bFFJUGgzNWFrdGVsUUlTdWowVnRET3NpcXJTX2ZQUXVoNVlzcnllNV9qQ1FmUUdvZHAwaXJVNWFzMTJqdFpPNDRkSHNzb1ZnQkRrUGFPTVdjeDkwQ0haM09GejRHakV0MnBrNVd6N1V3REJZb1NlVjB3cExjZldLRkd1by05RWprc1g1NG5OM09XU3U4LUV3cHc4dTVIUjhUYms0OTN2dmpfcXVjRHBKQ1d0M0VBNkdpelJkMjUxRW50S21vNlBleEhtcDZ6MQ?oc=5",
+   "fonte": "G1",
+   "quando": 1797801023.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 9,
+   "hora": "20/12 18:10",
+   "foto": "7f530cf09768.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-morre-apos-capotar-carro-na-rodovia-raposo-tavares-em-aracoiaba-da-serra.ghtml"
   },
   {
    "titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento - Estadão",
@@ -68,6 +156,87 @@
    "foto_tamanho": "1600x900",
    "foto_qualidade": "hd",
    "materia_url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-escolas-combate-desperdicio-alimentos/"
+  },
+  {
+   "titulo": "Guarda de Itatiba prende quadrilha de roubo de motos com apoio da ROMU de Jundiaí - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkZqbHJoRDlUTDF1Q21Mb3JtWk1rWU1QMnVGODRJM1JoRkVZSjRCelFqUGhObXllWUNWeXRpVEF6NWd4dmp3bWMzajZKMW5oblFaQ2xUdjFIaEx5T0ZRSFpQNmhibzVSSTBNSmpWRjBRcXlHRG1mWTFtdldzNlNVR0JtUUJhdzExX2NqcTlIQzVBQjZXQ0JMVzVUVTlLNldtYUZ0MGV6OXhXVFZtc2pVZQ?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797816315.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "20/12 22:25",
+   "foto": "b457eecf98a1.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/20/guarda-de-itatiba-prende-quadrilha-de-roubo-de-motos-com-apoio-da-romu-de-jundiai/"
+  },
+  {
+   "titulo": "ROMU da Guarda de Jundiaí apreende mais drogas no Tamoio - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW1KaWFaZmtLRnhIamw0THk3TWFEVnNJTnlWR2trYnczWnJUaXFieDc3bjN1cUxQMW9QSHVpLUw5UDdNLXVFdXV4cEZoUkNoSkNkNHpsZFI4NTNYYVFuZ2NKdVpBMV9TcmRjQlRQdmtWVjkxNERmWjhuRm1WOHBZbG5WQlktdWZ4U1M1RF9Saw?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797815764.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "20/12 22:16",
+   "foto": "3f39d39bb907.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/20/romu-da-guarda-de-jundiai-apreende-mais-drogas-no-tamoio/"
+  },
+  {
+   "titulo": "SP tem manhã de caos com chuva, alagamentos e congestionamento - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2o1aFpjdlVha0gxQ0ZpbTNqYXByVjhWZk9MUW1qYTVWUGZmRk9ING5zU1lOODlOZU1hdUo1SWJiVjcwM2FnUzBtTEJFanJ2RTFoVDBOSmRNX0ZKRndhZUxacnRqMFVsa1EwSUxxY09nM1FGSmF6eURQa2R2TzdmcXI0cUVsLWxKRExMMXlueUZ4bEI3dW5kaUktUHVtemR6S01SUmpR?oc=5",
+   "fonte": "Estadão",
+   "quando": 1797808310.0,
+   "categoria": "estado",
+   "fontes": [
+    "Estadão"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima",
+    "transito"
+   ],
+   "pontos": 7,
+   "hora": "20/12 20:11",
+   "foto": "dc9fbefac5cf.jpg",
+   "credito": "Foto: Estadão",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.estadao.com.br/em-alta/sao-paulo/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-npr/"
+  },
+  {
+   "titulo": "Já estamos no Parque da Cidade aproveitando o último dia do Natal Encantado! Tem ... - Instagram",
+   "link": "https://www.instagram.com/p/DhL7nqmIBI9/",
+   "fonte": "instagram.com",
+   "quando": 1797804712.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "20/12 19:11",
+   "foto": "deb9f648ec33.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
   },
   {
    "titulo": "Lula afasta risco de nova pandemia de Mpox e anuncia negociação para ampliar estoque de vacinas - De Olho na Cidade",
@@ -197,6 +366,26 @@
    "foto_tamanho": "1600x1195"
   },
   {
+   "titulo": "Morador sinaliza buraco com madeira e tijolos em Várzea Paulista - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFhxRHR3WVpJWFJjME5LdGg3b01BR2lOTmkzaElvM0VYeHluYURYenhXUEV5dTJFQjU0a1piWEpZYm03VlY5VE5VTExaXzhRRW5NRm9lbmtjMGRBQVhCbkpxaXBvYWFaWlJBRklzMElObEEyX1pfS1ZPeG5JcUdydnJ0dVhJbW9OUEg2Z1ZQZVF0SGszS1pzZDRB?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797798914.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "20/12 17:35",
+   "foto": "636adeacd851.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/20/morador-sinaliza-buraco-com-madeira-e-tijolos-em-varzea-paulista/"
+  },
+  {
    "titulo": "Novo temporal atinge Belo Horizonte neste domingo - G1",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnRaelMyVVRabkpQN29CNnFINWZ6blpnZE5jMWhYNGxORUlRYWx3cldQQkNJdnJvR0haQ2h6OVBaT2ZvdzlPZzREM05BaDU1ZWRJZENSRlRYS1I0NTV5d0I2RS04dEZhYkFRck9PdlQtTTQ0UzIxRGVIeGtoMUphRVh2UEFhNmdNR2RGY0hSbjM5SHZiallIeVByQ252SENFS0RYY01yU0hRNXBzZFFpNdIBvwFBVV95cUxQT09tU01GSG9IX2ZkS29tNGNTQlJBWW5FZ2VCdkdHMkpVT0s3LWhVMDV2NmJnOTlGaC1Kb291MnlyTHBGMHdPVDVpaHdfMWZfa2NMeWNDZEdfN2Z4aXg3U0tScWIyQ0hpV1Q1WEU5OUpKcFBjUWFkekdEcW01bEo4ZkxNWk9xc2lJUXh5cXcweFQ2YzBTRThIa1FFSnlaX1c0R3Y4ZGpfVmZPTE52WE5LdE53LW1aLWI3T2czaVJYTQ?oc=5",
    "fonte": "G1",
@@ -217,6 +406,46 @@
    "foto_tamanho": "1600x900",
    "foto_qualidade": "hd",
    "materia_url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/novo-temporal-atinge-belo-horizonte-neste-domingo.ghtml"
+  },
+  {
+   "titulo": "Loteadora contesta relação entre suas obras e deslizamento no Jardim Vale Verde - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXhvbElTOWNNUXBTeXUzUHRNQ2VBSExrVDgyZy1oU2cyUVVyaWxEbC0yYmhmN1hta2tad0pNWUt0QktkTmxQLVQ1T0lzaklRMU51Rkd2MHlKWWtIaENvX3VIRWxveF8xalFITW9ReUthLXFDQ1ZWU2JKNUpBU1pBRG1IaTkyYTNmSXNOWWItbVhCSHVQalRiSGtoS1JIbDk0R2N5c1d1VXRXUXNieGc?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1797798418.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "20/12 17:26",
+   "foto": "70ba12a3c50f.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/20/loteadora-contesta-relacao-entre-suas-obras-e-deslizamento-no-jardim-vale-verde/"
+  },
+  {
+   "titulo": "JJ: Papa pede paz definitiva entre Rússia e Ucrânia - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaG5UVU5qMU9wZlI5VzF2RzMtLXR3aVc0SkZmNGRDYmlvakVLM3dKRU1rUzEyb210SWNJTjE5YTFyT3djQmxGcEVxNU9aWGM3T0dvaWFGbGZPZUxHQ0ZyMzBNRWl2UndkOVJwN3RFOS1tOWZ6MU5jbm52SGFKbXRsZ3dGcVQ1bHhPalJPalNRMXNCNzFHc0tIRVk5cW44RnZwelpWU2lrTlNWYnViSkE?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797796969.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "sampi.net.br"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "20/12 17:02",
+   "foto": "b878cc995bce.jpg",
+   "credito": "Foto: sampi.net.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x800",
+   "foto_qualidade": "media",
+   "materia_url": "https://sampi.net.br/jundiai/noticias/3026606/jundiai/2026/12/papa-pede-paz-definitiva-entre-russia-e-ucrania"
   },
   {
    "titulo": "Congresso Nacional derruba veto ao contrato de primeiro emprego com FGTS reduzido - Diário do Estado",
@@ -285,90 +514,324 @@
    "materia_url": "https://diariodoestadogo.com.br/congresso-derruba-veto-ao-contrato-de-primeiro-emprego-com-fgts-reduzido-2/"
   },
   {
-   "titulo": "Senado dos EUA aprova novos controles de exportação de chips de IA; entenda o impacto no setor - Seletronic",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEVfMjNJMXNITjF6Uy1BYzlxcnhMLTRrdVJ3RDU4ajB3UVRVdHFfaUtOWjZlSV8yWHRIMTlZY3gxdGZFMXMtdEFSaUhCVWhfTlloZERTdjUxQ2hsUXF0NzRMWWhkSDVHQUhLTjFTQ2c5NlIzcmp3RXhneUZkcFB6cDJIeFhCWEE?oc=5",
-   "fonte": "Seletronic",
-   "quando": 1797805787.0,
+   "titulo": "Governo pede ao STF adiamento da Reforma Tributária para março de 2027 - AU ONLINE",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUp1MmsxSno3ZGs5UEhyMlZkOGRIa2YyUk90UkNORDJBTk1kYnhCbllkYUZIN2hZZS1RNVgxaWszUVNVSWhydFNxYUR5M3FfRVpWLVlWdFlxQWxuOEZpN2R0UVFoVm5BejhMM0kzdkxReGUwQU1pX3A5RUxlQjRsQUdaVUJfanVXMy1idEIxTFM0cXVkUE82LVg3NkZaTUFXQXBJNWpJbUlOZExhcWc?oc=5",
+   "fonte": "AU ONLINE",
+   "quando": 1797816397.0,
    "categoria": "brasil",
    "fontes": [
-    "Seletronic"
+    "AU ONLINE"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "20/12 19:29",
-   "foto": "94beebfc8c2f.jpg",
-   "credito": "Imagem ilustrativa: Daniel Pavan e Silva / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x900"
-  },
-  {
-   "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária - Folha de S.Paulo",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMUgxeHl1ZWRrTXFUMllpU3M4anR3eVNTUWthcEs2cXhmNjAwSUpYcVlXSm1RYTBLNi1OTi1aYTktczNYanByZEpKUm9qZjMyU2ZtTVhHenhUSjQzaGp4Y1NUTDZKeWM1bGVSei1DRmRFWXhSczZ5WUczTmxvbzFwTWtQUVE4SWpmRjBtcjVOWFNETXVQWWNWQTRvQmpSbDBvbU5NNUlNQTdqV09ualRfUERlSjZ5STBHNU05dXBaS19VS1o4NWlISEk5M3FKeGs?oc=5",
-   "fonte": "Folha de S.Paulo",
-   "quando": 1797805020.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Folha de S.Paulo"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 19:17",
-   "foto": "044b83e48c3f.jpg",
-   "credito": "Foto: Folha de S.Paulo",
+   "hora": "20/12 22:26",
+   "foto": "caa411dbb523.jpg",
+   "credito": "Foto: AU ONLINE",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
-  },
-  {
-   "titulo": "Lula anuncia novo chanceler e confirma três ministros no governo - Rádio Centro Oeste",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN2UyXzk0bzhDdWk3cUNLQVdIdzV1WWoyNFZRUlFjS2NNeXZLa0c3eVZFTW55QXFBV0wzaXRBTVlsM2ctRGNrNVdENWJjUTdxVmExRGF4amhoZlNHQ2FKSEFQeHN4MjRCLURHSXpoMHB1U0VZcnhQSVZmRHpYdWV0VEl5VmRPTlBuT1N1VndnV2M2YVZPcl9Mck9jSG5TOUFEbnRF?oc=5",
-   "fonte": "Rádio Centro Oeste",
-   "quando": 1797804900.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Rádio Centro Oeste"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 19:15",
-   "foto": "af54280ec1bd.jpg",
-   "credito": "Foto: Rádio Centro Oeste",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
+   "foto_tamanho": "800x599",
    "foto_qualidade": "media",
-   "materia_url": "https://rco.com.br/noticias/politica/lula-anuncia-novo-chanceler-e-confirma-tres-ministros-no-governo"
+   "materia_url": "https://auonline.com.br/noticia/governo-pede-ao-stf-adiamento-da-reforma-tributaria-para-marco-de-2027/136782"
   },
   {
-   "titulo": "Após acordo para salvar BRB, Celina promete corte de gastos e mudanças na gestão do banco - Jovem Pan",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOTJRd2dOWGpLT2Y1MzFrUVFxREdhbWtlRFFEcWxRTUZlSFFQM19MWFptdDZmZGhLV3o5Y1N4cTRUZ1hrd0lnaWFGNlRZM3E5ZVlWYXpYZWFodkFkUlRTdWlCN0M1cmtmUXBTVWs2bHlCMVR6OXhBcG1NZTZJS2xVOUZsQ1c1aGNaNmhCUjQtNzUtMmJjMEJwWEVoNUZFc1VGX3kxd2ctamJEbXZSUGFlTVNIUlEwR1NDNjNGN0pOSQ?oc=5",
-   "fonte": "Jovem Pan",
-   "quando": 1797803356.0,
+   "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional - Jornal Ponta Grossa",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpJazREbGVQZTRaWS1nRTdPbnBmMU1pUTFaaXlkNnVkamJZVUhUc1dOb29weWM2QXo0eGRibHZES25Dd3FXTUF0Yk02cVl6TlNDTUpGY09OdkpaSTBNbUVzR1lJam9ycUlLbWpjM3U4UlN0ZURkblFKSzZqTTE1d1lMeEhwcjd2Mnd2XzRrUGtpdlFHZ19fR3dlZFpzNjJCZ3RRV0xiNVZjc2lXT0xJYTBYLTZ1TGhQY1c4NTVB?oc=5",
+   "fonte": "Jornal Ponta Grossa",
+   "quando": 1797815489.0,
    "categoria": "brasil",
    "fontes": [
-    "Jovem Pan"
+    "Jornal Ponta Grossa"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "20/12 18:49",
-   "foto": "99bbc560a723.jpg",
-   "credito": "Foto: Jovem Pan",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1100x583",
-   "foto_qualidade": "media",
-   "materia_url": "https://jovempan.com.br/politica/apos-acordo-para-salvar-brb-celina-promete-corte-de-gastos-e-mudancas-na-gestao-do-banco/"
+   "hora": "20/12 22:11"
+  },
+  {
+   "titulo": "Bruna Marquezine, Shawn Mendes e Sasha Meneghel curtem show de Xuxa de capa de chuva - Gshow",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUdVMkRzTERzbU9Fd290cmp3MzgwcHdIZDdxOG4wV0hMM25Ibk52eGRXRER0d05ObXRxU0RLejYzcllsZ01jVTJ6NW1WUlRPc2d1QTRTZEw0NzFzTUJjazVNNkdxYUhyTjNxTnE0dWllMkNxWVJDeWdOMFFsX0F2UFZsWTZMZmM1NU9Vb0x2cWd0UzBkUGVkOWowYUFCcUNPUWVXazhVb2ZOQTNIYUdtaFUxSHBJU1RKTE1mX3Q0ckxxaW1mV3lIeTBFLVktRy1oUGk1c3k0Y9IB5gFBVV95cUxPWndvTzBwMFNUVVVOeGpmcGhuSWNtM1dHR3I4X1I2ZlRvM3FtSWZyMDl6Mm9STVR5dnpNQXJOVjNIRVpDbV9GWUZVbkY1WG4wZE5EdFRzY21PZTFUN2dqempMQ1RmQU9za3BMcXNjNGFmX2sxUDhTZTdjQThuX0xpMTAwWm90MlV1X1VRZl8wWE53WWF5LXZxaEV1RUdnTnFZdTNoRjl6WWZrUWZic0lNTWFabWlJOFJfTGIyaFZIMFRNSHhtVVA4RHJzMmQ4QnM4Q0tIMkl5ZXpmdks2VFNtNXN3bmFVZw?oc=5",
+   "fonte": "Gshow",
+   "quando": 1797813136.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Gshow"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "20/12 21:32"
+  },
+  {
+   "titulo": "Margareth Menezes agradece Lula por permanência no Ministério da Cultura - Rede Onda Digital",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGtWdEtadVFwdEZMN2U1S1lfNWh2NHhHM3RRQm1BeU1mZXRsSmJuNVMzWVFqNEZsb1BCNS1PYmhFWUl4a2V5dVptQWtySU5fdk1wZm4wU2Q4bXpnRUg3OHVpR2RPcElnaGRUeEE2bE5PQU9nODJZMG9aQ0hZRDl2OHB6RERmZ2ozRWcxWURTYlJ1VW1nNnVhczZILXZrV2tKRWRQakU5XzFXdHl2U1JxMHFR?oc=5",
+   "fonte": "Rede Onda Digital",
+   "quando": 1797812580.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Rede Onda Digital"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 21:23"
+  },
+  {
+   "titulo": "Senado dos EUA aprova novas restrições a chips e desafia Trump - Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEhvUmNRb2lyblA4dmZTQVYtZkRoWVlVcmczRkg2cjVaNU5nYTN5TmNvVUd2Z1ZtRmtiM3pQUDFYMkgycmJpaFd6Rjk2ZFd0Q2dnUmphbkhmNzdhNUdwWTNyWW1oOE5DVFM0N1RENTVKZDRzQVZ2UjN2Vmd4eFpBRUJaQkg1QlZ1amJiSHg2NVd2V3F2WXh4VUZPTDNqVk9LaFh3NTZHdDV1VFFPOHlJOGVZdDBkaTB2?oc=5",
+   "fonte": "Agora Litoral",
+   "quando": 1797812142.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Agora Litoral"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 21:15"
+  },
+  {
+   "titulo": "Treze pedidos de amigo da corte disputam as sobras no STF - Blog do Esmael",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LMGdSZTNRMGd6dTdIaVVUNGE5aUh3ZHJWQzM2RndES2FFd1ZUNHhUTl9sMm9MaTRYLU1oR1RrczBJZ1dHRUUweGhWMFZBekNHRWZkQk5JOG1KYlFPbzJ0ODRWemtVZkg4MDRmamliR01RRHJzV1JtbGxsa1JkZw?oc=5",
+   "fonte": "Blog do Esmael",
+   "quando": 1797811969.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Blog do Esmael"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 21:12"
+  },
+  {
+   "titulo": "Governo anuncia quase 80 artistas para a posse de Lula em Brasília - Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRjRKZnhnejcyeW81bkNRTWd0X2d2YWhkb3p3eHI2QzdSc05ydWJ5V2ZxR3pEVV9IMGVYcUY3WkYxc0hGeWFaUm5iUE5IUG1mRFVHYWNkMWZNaUc0M2dQZGlEblRXZk1mU2JQRVJfekx1SGhyTmNyTHJRUFV0U09MYXpFZjMtNmNYMjhjWVJ3QXdGdTJTdkF6d2FaS3VNckY4Wnc3NnAwWW9yTG1VcXF5SUZndWo3R014VGhNTUJ3MzJSUjA2?oc=5",
+   "fonte": "Tribuna do Sertão",
+   "quando": 1797811366.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Tribuna do Sertão"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 21:02"
+  },
+  {
+   "titulo": "Verão começa nesta segunda (21) com previsão de chuva e calor acima da média em São Paulo - MEON",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWt0dnR4eUsxbFVtUlBRTW13OWdDX0UzVXllOVFUcWswMTBxSGREOGpERVpaaUw0b0xreGJiR2lqZWs5MUlEQjdWeW5kMndkc0JyaDJDRVlpOG40ZTB6ai0zQ1hHc0EyWUFZSlZ4UlRkdHZUREdrMFBKSzZjQWhEOEd3di0wV2VYbFRNY0Nvb0tZZ3NIcVBRTzFDOUIycUJiSUstaDR4SmRKWkxXZU1WWGp5R1h4dGF2?oc=5",
+   "fonte": "MEON",
+   "quando": 1797811200.0,
+   "categoria": "estado",
+   "fontes": [
+    "MEON"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "20/12 21:00"
+  },
+  {
+   "titulo": "\"Como que resolve? Não sei\", diz Tarcísio sobre enchentes em SP - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1BsdFA5SHhYc1BfTUZxY1Q0X29LWERCWDlXQ1FRSWdHd0JxS1h1NjNObkJEMjM3cDlVcHpSREx4dzljOTVnamx4VGdzWmtTZzJ5eHlyd3d1WG10eHp2clM4Wm1iM3pLeDA0U0pyV21jWmkyc0Voc0tXbU0wM1hxbndwM2h4YnljUHFMWmJ3UTY3VzBVbTZqb1ZlSDlTNmFPNXJF?oc=5",
+   "fonte": "Poder360",
+   "quando": 1797811088.0,
+   "categoria": "estado",
+   "fontes": [
+    "Poder360"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:58"
+  },
+  {
+   "titulo": "Com Seu Jorge, Pabllo Vittar e Ney Matogrosso, posse de Lula anuncia 77 artistas; veja atrações - Diário de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQanZxVFRDbU5zRE1aR0N2YmFwT0x4SHN0aDd4dkIzbmVXZU43NDNWcUlpX0tvUnhuR1BDOVA1QmhIbUVkMHlCdTJjaHppSjFnNjhUOHdIcmlTT3FBUnZoRFUyZG5ua0pXS1VCSkhqVVFnQnVZTTZKNkhRRVEzUnd2UlBqVlhwRXl1b3A1T1B1RnhoY20tMWJ6UUdKWmZId0lXcHNyZmV4YnNCWF9pOEJvVDMzY3dVRTRDWjRCQWxZdndJakY5NTF4MG9ERHRBOE14Vk81MnlR0gHbAUFVX3lxTE1mam5oVmtzbGNKTWFXTnlzVVNWVmhIRkRmMDh5SkdXNHdoS2lxb0lfbVBFQ09XRWNqVVoyVGRKalhFOWxZVUgzd1NOZHdkcGxoOXJrdzdweUluNWF1bWNxS1RxSVl0MlNyeV9wTmktVHR6SFptaGozeWtrbllSd0dqUkN3NjZzRWtMazd4amFXSktQcjZHcUxCYmpuWkNhSEhPaWRiREthUmtUdG9kY3FfWGMxS3MycDhGcVVGN0t3dGVCM1lCcEtUZ29ndXNjR01BSWhXOUZkb0Rkbw?oc=5",
+   "fonte": "Diário de São Paulo",
+   "quando": 1797810947.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Diário de São Paulo"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:55"
+  },
+  {
+   "titulo": "Lula anuncia permanência de Margareth Menezes no Ministério da Cultura - Alô Alô Bahia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnh6d2dMdnhlX0xub015Qk5mcXJtUURfZFE5Uk5Qdk1rMjZXd05RbnFHQjVHd2JWRjJYaGFWOHFjRkprYlVsRERKTzFra0RpaG1odWRTLWtxWmdZeHVybzF1ZHhNMmZzTXkwMXI0RjB4MWdOaFVTN3EyMmRVNU5XV1d5a1hHOVd6c3hjMWEzQzkyRk8xX1VpYWNPQVZUN19MVDRIaGJLODN0Ni1WU05YNVpNY1FVZw?oc=5",
+   "fonte": "Alô Alô Bahia",
+   "quando": 1797810254.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Alô Alô Bahia"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:44"
+  },
+  {
+   "titulo": "Lula confirma permanência de três ministros e anuncia novo chanceler - Canal MyNews",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMlVZNGZTWEVvQ0VGb2Zpd0hfRnZNLWhWMWxtLUJtb0FFQlc0Q1p2T2dRTUhHTi1yTTJHaXdzVGJpbC0zeEhPRENZeDg5WHRYenVZbGVTU0U3ak9vXy1zUVdhalltUDJrT0lqejRnLUU3Uk1wZkpRRGtIT1dQLWpLbnBxc3ItbzZGQ1YxNmJ0NVFjcjBBZlNjYzNJMVJQdHp2d0M5YnNBWEY?oc=5",
+   "fonte": "Canal MyNews",
+   "quando": 1797809580.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Canal MyNews"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:33"
+  },
+  {
+   "titulo": "Lula se tornou mais centralizador e passou a tomar decisões sem consultar antigos aliados de esquerda - Rádio Pampa",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjdvRGstUTJudUhwS2xQQWhNeno1Q2hPSUZKbExmTWVScVdJLU5lLUF4bkJMSGkzcHpfTFRaMHduRmJLWXJSMm8wSXlCQUFzV1FyS3hwU3JoUHcxZnpMZTdZZ1l1NzRBcExlbnE3Rk9UaVV1WnlRM2k2aUt1cHpldHpQN2lheG5oZ09aUG50dEdMaVN3SFhfLXkzVXE0amhDaUY3T0djZlRwSVUzOVVHN3BRa2JFNkY5aV9LUG05YktxNnNrNm9kV3ctWUE?oc=5",
+   "fonte": "Rádio Pampa",
+   "quando": 1797809492.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Rádio Pampa"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:31"
+  },
+  {
+   "titulo": "Governo Lula leva ao STF acordo que pode custar R$ 10,2 bilhões em fundos - Jornal da Cidade Online",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenM2X0hSSEoxdzV0REVwaGlxNmN2SkVhQ1pyZEJYallicl93UDJZbnZhcWItaHNKWEFJRTd6TGtfTEc4a0tLWjVrSHFLNkFwWEhnV3d4UXRiM0Zxbnd5Qk0tcHJ6U1FkcDJuRFlxdURnMUFsbTBUdUlBTjFDdzZzc2NZRGh1UV9jNm5FaDQxbzJ6aldaS2dzdjJrYkphZzZSTVBXQlBqc0x2QkR0cWRWSDlJeUZhcHpvMlRzX3pOSS0zLUJj0gHKAUFVX3lxTE9TbXVwM0t2NWJUSFpOWTJHZ21wSHFEaTh3TURPeWQ5bXFtV3hhb0xTUTJQaTFfTm9TWWRFNjBaXzMxaFFVSGkxODI5Z3pHcjJqNTNRQkl2VmlOTTBPb3NISjRNdTJyd0UtQmNBNk84T3VSUUFqN3BoMFJXdUhzZWFiQkNFVXdOMHlURVFEQlJVV203cUNvUGNsaXRhN3BvUFU2a2pqRzBOQm0zeWZRS01faVI1ZGZ2QV91b2F1LWVEQ0xiVmRNQ2ttSHc?oc=5",
+   "fonte": "Jornal da Cidade Online",
+   "quando": 1797808980.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jornal da Cidade Online"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:23"
+  },
+  {
+   "titulo": "Verão começa com altas temperaturas e alerta de chuva com possibilidade granizo para São Carlos - São Carlos - São Carlos em Rede",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZmJtM1Y2UHE5cmowQzJWZ0pJUklzaVE0eTBEYjFBR2xiVXliRERCM2ptU0JUQVY1c0dqdEgySTBsS1A5bThfVDJpSnJrOXFRZUNWN2lhY0ZyTC14cjNIamxiRjlMcm1JTHRNMzhhQ3RDUW5kZS1IcFJaMDZmVTjSAYQBQVVfeXFMTm1hazMySHE4MWE1Y1lOV0FhVW5Pb0w3ZzczV1NLc2ozcjAzNDdPSFh5ME9ZaG04RjB6Y0tTMVpPeVNGcjhBelVnMVBvS1lkakZLUlFCMWc2QWE1WGlHb2swXy1lSlp6NEV0TGlNUU5PWENyVUJBemNpNmM5aWpuWWxrd2FT?oc=5",
+   "fonte": "São Carlos em Rede",
+   "quando": 1797808564.0,
+   "categoria": "estado",
+   "fontes": [
+    "São Carlos em Rede"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:16"
+  },
+  {
+   "titulo": "STF prepara julgamento que pode tirar poder do Congresso sobre emendas de R$ 68,9 bilhões - Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVJNYXZaOEw0QnptdC1NbXlkcy1pd3RrOXhzSkdKTGoxMEpjOF9GZ3NVMjVOcDhmQXlaaktPYVdVSTc1TW1PNnNCQ0syRGtRN0EtVjhHVUhpNjJxamNyR1hGZTRFM3Rhbkp4LW5DR1ozcUIwV3BsV2FsVEZXX3FWWDRqTUlmLXdfek05UnJOcjN0VGxqV3plRzhIZ3hYUGxZd2tNa1lqUGZlOEh0LTZFVjZ2QnVkWnY4RHBzQmJBckNYS3c?oc=5",
+   "fonte": "Rádio Itatiaia",
+   "quando": 1797808365.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Rádio Itatiaia"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 20:12"
+  },
+  {
+   "titulo": "JJ: Delegada decreta prisão de motorista após capotamento - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzE0NUNESTQ1VFNNUzNfTVIzLUpQakVNQUxudTJ1NVpOb1ZMVlV5Q3E3YjZjTm5OeDc0ejJqc05RT1BmdFZZcF9VWnVxRWpobnF3NndFRmN4cjFPcHBvdFo5c0NGYXE1b0pPbTdLc2VIUjhNVDhjNnZ0YnFJOTJnQVBqSy1WVnJEWXNuYXhLQldESTJBNllmTXRrOEdqdS1JQnB1VGtvLXZxalJZUU0yQ1l3d0NxUQ?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797806765.0,
+   "categoria": "regiao",
+   "fontes": [
+    "sampi.net.br"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "20/12 19:46"
+  },
+  {
+   "titulo": "JJ: GM apreende veículo com restrição por estelionato - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzNkVUJKVzdqUkRqbjVudWMzdGZxNW4xVGF3V21wQWlGUDVYQ2otMmtUOGg1cWFRYlcxNnhwbGJHYWZkeU5OTHVGM3VhS1lzamw1ZmluZVRhZ1hUX21OdzhMUjdIWmpiUkhsTkRWeVdyNHNnZGs1SmltOGc3MjJjTWh1d2NjUWVNMlNkVllWeGRaUjVDRnNQekRDamJUdnNzTFFPTEtkMXpuMTBjcGRfcg?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797806049.0,
+   "categoria": "regiao",
+   "fontes": [
+    "sampi.net.br"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "20/12 19:34"
+  },
+  {
+   "titulo": "– O belíssimo entardecer em Jundiaí: - DISCUTINDO CONTEMPORANEIDADES",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkdtUUVHYnF3MS1zREgtYlg2REtGTHBObFhOelZoNFVJbjRITHNFT2M4VnR6bl9yYTRGTXpRU21EVWxnenhEd0h4Y0ViZG55TlZNd09QeWc2WTdrSmVCX0dPUXJBLWo3T1hoVGV0azhpQzdtT3hWVUxPZktOV1B2Yi1DY0xublN0SGc?oc=5",
+   "fonte": "DISCUTINDO CONTEMPORANEIDADES",
+   "quando": 1797806015.0,
+   "categoria": "regiao",
+   "fontes": [
+    "DISCUTINDO CONTEMPORANEIDADES"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "20/12 19:33"
+  },
+  {
+   "titulo": "Tarcísio e Adnet trocam críticas sobre verba para combater enchentes - BossaNews Brasil",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUZvQXhQMFRiSVVsaWZmUzU2d2tLZVNMb2tuTnQ5dzZKdlNjbzREUFFnSFc5Z3FKdjBVcnhMdDJhUkhXSVczOHNrb3VGMThzcTloUFQ4cmdBYWN6T0tXMUZFQll1eVNER2NJVU16RVozTTlaSTF6czI3V3JHOGRNX2FXQndVUkJjUzYxVUpPcjBPYXpTN2pJZ1hR?oc=5",
+   "fonte": "BossaNews Brasil",
+   "quando": 1797804558.0,
+   "categoria": "estado",
+   "fontes": [
+    "BossaNews Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 19:09"
   },
   {
    "titulo": "SP convoca população a atualizar caderneta de vacinação antes de viajar nas férias - Guarulhos em Destaque",
@@ -387,130 +850,34 @@
    "hora": "20/12 18:35"
   },
   {
-   "titulo": "Pauta da Câmara tem marco da IA e flexibilização de emendas - Congresso em Foco",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1pabTkzMHNXd3lIQ3ZfQmplaVdYeWVmenpqeFRCMGc1VHR4c0c2dExCNmNQVU8ySHg5b2NIcXRGNEd1YWhfcmJFb3dQcnFacnF3TF91M19STFBWYzNsTDFoT3ptU0RQYm9Xb0lNSDFPV0E1YjdvUFhFd3M3MjBSdTJTUEQtb25SU3FQTTVwZTY0NjMxNGxNQVNTVkNSX01BWG9NYjFTdzhWSUtPNWc?oc=5",
-   "fonte": "Congresso em Foco",
-   "quando": 1797802113.0,
-   "categoria": "brasil",
+   "titulo": "Corinthians e Yuri avançam para acordo - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPby1SV2s2bmNBY2NxbW0yUjRUR3ZETlhZRFhrX2NCdmVYRThBRURJRFdtblN2dmhteEt4SERLVE5EQkFEMElIMmtoQU12eENrYmdkb2U0dUt1dTkwWkdiX2dUTHF1SVo3Ri1heEJxY1AzeFNIV0ZhQ3NVS3IwdVdzRjREb1hBY3EzMkV3STZn?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797802280.0,
+   "categoria": "regiao",
    "fontes": [
-    "Congresso em Foco"
+    "Tribuna de Jundiaí"
    ],
    "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
+   "assuntos": [],
    "pontos": 5,
-   "hora": "20/12 18:28",
-   "foto": "d35807fc47c3.jpg",
-   "credito": "Foto: Congresso em Foco",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x628",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.congressoemfoco.com.br/noticia/132667/pauta-da-camara-tem-marco-da-ia-e-flexibilizacao-de-emendas"
+   "hora": "20/12 18:31"
   },
   {
-   "titulo": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China - Carta de Notícias",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWh3cHA0ZTdLUTJQbUNqU3lQNDVXcGVDc3p5WWJ2OHlHZnN0eWF4ZDBIYWxBRHlHamN6RXVYbExqUXI5WG91SlVLRjU0NDV1a2dHRngyTnR5aTFQWDNOQzVGN19KLVlzdG9hU0FfUTh3bjFpaklYZVgta1E2dzlhS3ZmX183Z2ZPdEFVcC1TTDViNTRnejF6TE1fNlBuVmNoYXpuTEs5VTQ5ZHdLT3ljR3l1amhxMG96SEJzUHhn?oc=5",
-   "fonte": "Carta de Notícias",
-   "quando": 1797801917.0,
-   "categoria": "brasil",
+   "titulo": "Fernando Haddad não descarta candidatura à Presidência em 2030 e prevê recessão técnica - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ1hXN0NsUU1xb3JPMEp0ZVg4WnExZEhVNzJZUmpJbHduV2hEVGMtMjZscmp2elI0cmd1YTN5WkpSMkxjc0h2N1pZRUFWblFsT2poT2NRMkwyTkI2UnprYlQ1T0JMTVZzOFlvcVVUa2pOVE1BWnN2TnRDdUVxdVFQd1laMDNFZFQ0dDU1S2w5WGFOWFlKd1hYTmxPUlNETjJRMXBpMjFXcmZjNWVCWU1qSjdKTGZwbzl4WmljYzJoMlN1cjYx?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1797801700.0,
+   "categoria": "estado",
    "fontes": [
-    "Carta de Notícias"
+    "Portal VV8"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "20/12 18:25",
-   "foto": "6e4854708a33.jpg",
-   "credito": "Imagem ilustrativa: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1200"
-  },
-  {
-   "titulo": "Lula Anuncia Festival do Brasil com Quase 80 Artistas em Sua Cerimônia de Posse em Brasília - Repórter Maceió",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHJsOE92ZlhIbEMxQlZBUFNYdExFbUpqU1BWN1k0T3dMV0o0bFVhbWhRb2RWZHZFNjJ0N01MYlNkU19xaUZnQjFZWVRRNHZwaC1XdE5oU1NsdDEtUGpRcDRlRnFiVjJqU3Y4clJxZm1ZbHhQTmxNOUp4TDJxOHlvWmpEOWsxWlJoQlh5amtDLWRlcUE1SEdSV09lX2hTQ1ZMRFRqWnU3REd4SFdyN0tjdV9ITHVhOHJsVURVaUFWQQ?oc=5",
-   "fonte": "Repórter Maceió",
-   "quando": 1797801840.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Repórter Maceió"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 18:24",
-   "foto": "2e31c99cb138.jpg",
-   "credito": "Imagem ilustrativa: Ridiculopathy / Wikimedia Commons (CC0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1600"
-  },
-  {
-   "titulo": "Governo propõe estender período de testes da reforma tributária até março de 2027 - Correio de Carajás",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUGYwUXZadEZsYTBoWENlQV8zUVIxdUZzQVloUF9yOU1iYVFwc3JTaWVaVnAweHRqbFFVek5xU3hCNDM3amVhajh5c1BFTWtCNlRNM2RlRFFKc1FGRzhJc216S050R1FNbnRaWTNHakJtTEx5cXR2Sl9WTS0wSGdDUVVwQ200cEpvVWVPSWVVWUs4MThuN1VEUklrbnh5ZGdHWk1sZ3Zvancxc05MRkpIdUZFZEY?oc=5",
-   "fonte": "Correio de Carajás",
-   "quando": 1797801540.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Correio de Carajás"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 18:19",
-   "foto": "99f02317c599.jpg",
-   "credito": "Foto: Correio de Carajás",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1170x700",
-   "foto_qualidade": "media",
-   "materia_url": "https://correiodecarajas.com.br/governo-propoe-estender-periodo-de-testes-da-reforma-tributaria-ate-marco-de-2027/"
-  },
-  {
-   "titulo": "Festival do Brasil anuncia mais atrações para posse de Lula - Billboard Brasil",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcDFlZTZWMU5mRlVyU1NCWGZPZzJiZFVoVzhtM2xjLTl4ZV9BeDBldDdhZzhzd0JGY24zcHRPOVJ6VDdOaXFNYktMQ2puTU0wU2s3bDFNSHhkbW5MZE84YmE0UjdjdkZ1aHczR2RZM2tCOG5fd2tHdENyYkdfUQ?oc=5",
-   "fonte": "Billboard Brasil",
-   "quando": 1797801261.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Billboard Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 18:14",
-   "foto": "c427b0a284f5.jpg",
-   "credito": "Imagem ilustrativa: Ridiculopathy / Wikimedia Commons (CC0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1600"
-  },
-  {
-   "titulo": "Congresso aprova Orçamento com recorde de emendas parlamentares. Recursos controlados por deputados e senadores chegam a 68,7 bilhões de reais - Jornal O Sul",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZUFiNnFMN2xneDczRkptVXFiVF8zMHVNeS00c2x1SDJOZkszcTF0VDBackJZMFhFV0tteHZWRXhvRkF5Y0JuOFBaQzhXdlM1UEZiOGp4YjdoT2JtdEFqb0pzWEYzU0U3M3A5NVdud19VaDRnOXhFa2dUSTMxdlF4amg4bDlWbzJoM0pWMGJKUjJZbGluOHRiTlh0Zlc1SG03dzl5eDVVc29nLWxlMUwtZWpNMEtGVHlaU3Q2REJVVE5CUEZ6R1ZaNEdfMnpyRFNHNUZkUW93ejRHQllBdE1pNS1ncURNcFJPN2VsUklrbGFHWWRNLWxUbdIB_gFBVV95cUxPT2pOb1p3YjJ6YjlaaG8wMEVFUmZoMk5CYlB1cWIxUHg5SDdHS05JWkJURV9CNnpwa3ZBSThRVTJUZzk0cWhfQ1J4Qkc1ZUl4S3R6ZVlCVlluX2RLXzFUdU0weXdYYzB3eVJQX2VNajAxTG56QlZlSXZMNzVveW5nZXlHZUVaMndqcGh3akxnbzlUcGp2OGhGRnZFS0xJTFd0bm9vSGE5NEcwTE9uR2JCYUM1ay1UM0pPNVA4Z1JQOTVCVHpULWNsSk50RjhDRVNkbU5qM1hOV0dzY0xYWWlqMExNeWp4RGM3TmtGa1dFaXVVT2I5MG5ZUTd3WTFJQQ?oc=5",
-   "fonte": "Jornal O Sul",
-   "quando": 1797801139.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Jornal O Sul"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 18:12",
-   "foto": "0aa817aa92a6.jpg",
-   "credito": "Foto: Jornal O Sul",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1025",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.osul.com.br/congresso-aprova-orcamento-com-recorde-de-emendas-parlamentares-recursos-controlados-por-deputados-e-senadores-chegam-a-687-bilhoes-de-reais/"
+   "hora": "20/12 18:21"
   },
   {
    "titulo": "Carreta pega fogo na BR-101, em Garuva, e bloqueia pista após o pedágio - Litorânea",
@@ -526,13 +893,23 @@
     "transito"
    ],
    "pontos": 5,
-   "hora": "20/12 18:07",
-   "foto": "ac8d4428add4.jpg",
-   "credito": "Foto: Litorânea",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x675",
-   "foto_qualidade": "media",
-   "materia_url": "https://litoranea.fm/carreta-pega-fogo-na-br-101-em-garuva-e-bloqueia-pista-apos-o-pedagio/"
+   "hora": "20/12 18:07"
+  },
+  {
+   "titulo": "Haddad não descarta disputar a Presidência e prevê recessão no governo Lula - Revista Oeste",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSi1rZWk5Vi01Z1k2WnNxRHBkSTlfVGRvV0x3UTJ5YmFIX1ctY1pPUHFNcUMyRjVYN19WZGg5ckVsZUtxblM4Wnk0ZTJrT1pTV3lIVDJmeTlFSXFrWm56S3dFVk1PbWZ4dEx6NUZPLVJpaVlYTkJLcXV0bGt4d0dadEo5aHFodE9zQ21PU181clBHbXhGT0lBdU9ZUzlGNkQybW1yekRKU3d2a2VSZGVv?oc=5",
+   "fonte": "Revista Oeste",
+   "quando": 1797800631.0,
+   "categoria": "estado",
+   "fontes": [
+    "Revista Oeste"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 18:03"
   },
   {
    "titulo": "Estudante de Vinhedo é selecionada para intercâmbio de três semanas nos Estados Unidos - Jornal Terceira Visão",
@@ -563,80 +940,94 @@
    "hora": "20/12 17:54"
   },
   {
-   "titulo": "Lula confirma permanência de três ministros e anuncia novo chefe do Itamaraty - De Olho na Cidade",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWm4xX1hYZFczZ1pWWHp6Y3VrS1pVVzJDS3JZS05OZzd0Q2hEd3BwRU5yeGRTODQ5d0xySHlKR1hPT3RqZDh4OWpHdk5yVXBzY1NYdWtYX2JpMVc4eFhWeVNiQ0ppcDUzbXlzbml3U20yTXhkdFN6M25UTG9BLU1raVFwZnJtdmVKYUdIdkRzUEp6N3p1Q2lZbzUxTUFLSWFqOUo5QXNOYkM2VWty?oc=5",
-   "fonte": "De Olho na Cidade",
-   "quando": 1797798927.0,
-   "categoria": "brasil",
+   "titulo": "Tarcísio rebate Adnet após cobrança sobre verba contra enchentes - O Antagonista",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzNhX0h2UWFqVm5aZml2NVZ2VHpIZHp5NklhR0xuVTdjNWxqNVEzbEVydE9tN19xLWtiN1VIcjU3MmJwQVlPSUhZemRjSHpwZ25XN0JZcFR1QXNNWldwZzM0MWlIWFU1c3p4cDNNVzBpdl9mbzBraV9oV2dEeUljYlFYdEdZRFlzU0kzUDd0cDVGMG5pSURMUkJNYlA5ODhsQlE?oc=5",
+   "fonte": "O Antagonista",
+   "quando": 1797799620.0,
+   "categoria": "estado",
    "fontes": [
-    "De Olho na Cidade"
+    "O Antagonista"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "20/12 17:35"
+   "hora": "20/12 17:47"
   },
   {
-   "titulo": "Morador sinaliza buraco com madeira e tijolos em Várzea Paulista - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFhxRHR3WVpJWFJjME5LdGg3b01BR2lOTmkzaElvM0VYeHluYURYenhXUEV5dTJFQjU0a1piWEpZYm03VlY5VE5VTExaXzhRRW5NRm9lbmtjMGRBQVhCbkpxaXBvYWFaWlJBRklzMElObEEyX1pfS1ZPeG5JcUdydnJ0dVhJbW9OUEg2Z1ZQZVF0SGszS1pzZDRB?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1797798914.0,
+   "titulo": "Tarcísio e Adnet discutem sobre verba do governo para combater enchentes - Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkllZVJNYURIMHBMbU01MTJXT3ZBNVZZWHhFWDBodm93SE9KTmlDMHh6WEkwdTVNTDl5SENpUkthY2FyTzRuSDJ0ZkxNS2tWZUxqb0kxWDRlaXRGQUNYSVhkc0l2eVMzSndoLTBQcHJScnhkZmU4a3A0TU9iUkJ3TU5JdFpsNGJCbGkzZXAzNmlaQ1NGY0Z6eVNjMjloMjNsV0NDSGN6T0JhVGJ6Znc?oc=5",
+   "fonte": "Metrópoles",
+   "quando": 1797798780.0,
+   "categoria": "estado",
+   "fontes": [
+    "Metrópoles"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 17:33"
+  },
+  {
+   "titulo": "Governo de São Paulo libera R$ 357,6 milhões em bônus educacional atrelado ao Saeb e Ideb - Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFZpcVZGU3JEZ2lKOGM2Vkt6TU1Pd01iMlJDeGxuNGNFaC1lLXZSNXZMMGZUSHUzN3ZiSU9uQmMzd1hjYnBsSm83c3R2TWd2SW0xOTVkVGtSeGNXODhranZsRExJSDdxN3V0em5rWERHOXpwd1ZpYmRQM2VXWjJBMDFGbENCN1B0Uk1UbEkxTVZQZ0NRbW0wZnd3NWJUZGhVRmdsdXBDWnRNZU0wUVhZUkUtWWh5T1hXU2c?oc=5",
+   "fonte": "Brasil Inovador",
+   "quando": 1797798306.0,
+   "categoria": "estado",
+   "fontes": [
+    "Brasil Inovador"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "20/12 17:25"
+  },
+  {
+   "titulo": "Coutinho comenta sobre renovação com o Santos: \"Meses felizes\" - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNXBLNV9xMzVZUUk5ZjA5U3NPWVNhRHdxNDRMNXcyMEdLWHdFWEZydlZWVUdFeUVCQ25nQ29kR1Zfb0puRV9FOTZ3NUZzS3o4Z1A5M29TRy1nVDBJLUlSeFhDQTFzZTJGNExCel9CaDNmYXZLbFBNT1VrRk1ZOGJtd2YxcHVzZ1JqYzlSaGlCVG1TNDlRcWJwRmZVODRSQzA4ZVZTQkRFWFhBdw?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797797531.0,
    "categoria": "regiao",
    "fontes": [
-    "JORNAL DA REGIÃO"
+    "Tribuna de Jundiaí"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "20/12 17:35"
+   "hora": "20/12 17:12"
   },
   {
-   "titulo": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros - O Popular",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSm5uNWdER3dpWkZmRVpfSE5BZ3NxbWJGc2ozZXp5aWk0dE9peUpxY1lmUHM5cE5qUGxoM25YRllXMlNSa0xEaV9CWE1yd2dyZDRPZ1JzOW5LaFNTdFM4LTJNclM4bVk0TllxT2FqbFJxMHl5RUpoRjQySzlkM2FRQW5pWDl2c1pkQy0wMHMxamF0WjR5WmQwTGlTQ0lfc1hQWHRGUGRpRGEwTmRZbXc?oc=5",
-   "fonte": "O Popular",
-   "quando": 1797798757.0,
-   "categoria": "brasil",
-   "fontes": [
-    "O Popular"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 17:32"
-  },
-  {
-   "titulo": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdEFsQ2JOTzBNVnByZWctU0ZQbXFyOGtzdjJzWFJwWldJbzZ6dWlKWlJOSlNoRkhGZTUzNnNIb2V3TDVyTVJ0eEJYRjdwLU5HRUx4VGRRYVg1ekZLalhlM2d6UDVmdXFvUVhWTk8xTDVFbDdMYUhtd1BQdURpSFE1bnN5ZnJsaThIT1RfM09NZVhkS3VXM01XVzA2cmd2MVFIM2RDX3hmZl84anZ6S0RGYTIwdTZyMlMyQ25hdGRlQUNFa3o30gHKAUFVX3lxTFBkTlBMaVFSNFdsSDZXV1MwenVEMmN4OE93eDg5UENCWXZ6S3NESDluSkRkZzRULUw2emlOR0NwWHBhVHJaZ19HVGc0aEtfVm1oeFBROWdUYVg4RXpKaFZfSkpjN3JpbGZkam04XzJhVnk5Ul80ZG5pYTNlNG9wZzRSSFVHV2lVLWlvU09kVHNUUVp2ZENRemRUN3BKb2tic3FnaDdKVVlLV1hiS0x2V0NLbVlXQ1lHZnZfYnNsMlotU2o2d1VRQWhMTmc?oc=5",
-   "fonte": "Estadão",
-   "quando": 1797798579.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Estadão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "20/12 17:29"
-  },
-  {
-   "titulo": "Loteadora contesta relação entre suas obras e deslizamento no Jardim Vale Verde - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXhvbElTOWNNUXBTeXUzUHRNQ2VBSExrVDgyZy1oU2cyUVVyaWxEbC0yYmhmN1hta2tad0pNWUt0QktkTmxQLVQ1T0lzaklRMU51Rkd2MHlKWWtIaENvX3VIRWxveF8xalFITW9ReUthLXFDQ1ZWU2JKNUpBU1pBRG1IaTkyYTNmSXNOWWItbVhCSHVQalRiSGtoS1JIbDk0R2N5c1d1VXRXUXNieGc?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1797798418.0,
+   "titulo": "JJ: Compras de Natal se concentram na última semana - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTFsYVIzU3lpdWRUaXdFTi1aMnd5eEwxUXdad2JVMHhSY0VVdFJvMjF3V3lRRFg3dUkyZmRfVFRyWmhZMXVLWTU2MnhpNlpWWk1CZjdmMEpzZjg3Q0hCT3ZfZVpVM3ByUjZyRUlrMXdNc0dqM1Awd0xoY3BBeFFXZXpRSjJsRzczZV9MVThtNDJDN3RQR1ktSnlRRVdVdl9CdUR6UTd4dUdqQVJZd0E?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1797797218.0,
    "categoria": "regiao",
    "fontes": [
-    "JORNAL DA REGIÃO"
+    "sampi.net.br"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "20/12 17:26"
+   "hora": "20/12 17:06"
+  },
+  {
+   "titulo": "São Paulo e Arboleda avançam para rescisão contratual - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcW9BcHcyeWJYVE5uVkRWajNJSFJHamFhaktsOVMzWTRyMWVJTXNXUmxGZVJqelNWMk42N0E2V3R0Z1I4ZEp3TFIzaXB2N2c3aTV3dDZCQlM3RzNmQjJORzFNcEpVekxvb3VDd0EyR2lYVXY0LV9XYzlRc2ZHRlhNWV9yQjA2ZmRTcTNTaFhJbi1NbU1PWGhaQlRBM0J4MHNNWHc?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1797795893.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "20/12 16:44"
   },
   {
    "titulo": "Inmet renova alerta de chuva, vento e granizo em regiões de SP - ACidade ON",
@@ -655,46 +1046,34 @@
    "hora": "20/12 16:42"
   },
   {
-   "titulo": "Estado de São Paulo deve ter verão mais quente e chuvoso em 2027, prevê Defesa Civil - Jornal Diário do Povo",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGh6Z1hyR3lDOEEyMzVyY2MydzVmeWNRQk9JcHlJbnIxdjZpVUw5RzBOWmRBYjNNemV3b3plZnFPOWwtVno0Vzg3eFJ0bGJXMTBqN2JXX1ZlSVRWMG9seXhheU5tQ3ZqZzY0OXFvR1pyUTdxLVJiZUZjZHZHVFJUMHdjdHBaTTZUQk05YjhlZmRRYmhyaEdRNGI5eUJXX2VkRHV0VzV2OUVIYjQ2ODRlbWZ3UF9DUERBOFRYWjFzMHhKQQ?oc=5",
-   "fonte": "Jornal Diário do Povo",
-   "quando": 1797804960.0,
+   "titulo": "Governo de SP entrega condomínio com moradia gratuita para idosos que também não pagarão água e luz - Âncora 1",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkF6UEFIZHVoVTV2VHExWnlGMWpDOTRFQ1c1a0tZOGlMMWZacHpIRTdoM0ZkR2h4ZXJTeVBpMmRseFVtUmRuaFB5ZkNla0Z5c25vU3hKT0txNkF0WHFKNnZCdzBrcThvYzJYajlDNGRvNkNKaEsxdGhfckFjOUpuRlB5Z2tGWnpsQ0k5cTVueVFnaVRVd0pVeHdFZTdvSVQ2emxIM1FvbmRMQ19oT1p4M010am9DT1dnb2xGREhaa0E?oc=5",
+   "fonte": "Âncora 1",
+   "quando": 1797795660.0,
    "categoria": "estado",
    "fontes": [
-    "Jornal Diário do Povo"
+    "Âncora 1"
    ],
    "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "20/12 19:16"
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 5,
+   "hora": "20/12 16:41"
   },
   {
-   "titulo": "Defesa Civil prevê verão mais quente e chuvoso que a média histórica em São Paulo - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWNsR3g1cENsSFdCZm9CNXFDZk81cEdHMFd4R1plQ202QzNUT3d0V3h1bTNFZms4OGhpYVdtUlVNcDhEWGdSTWNSekd2cllhRGdQdkQ0c1dxNFc2ZVAtVnIxR0ZqVHhTM051OExlVGNjbkE0Y2ZCa0VteHFvSklGODBYUDVobVhwM3R2TmVEanBGQnY0U1FtOFJ0T2dVdkdDWHhRcFNRbWhqbEc1SFRzc2dMa0tubnRQUnVXRHFjcmwybTdqOWc?oc=5",
-   "fonte": "agenciasp.sp.gov.br",
-   "quando": 1797804350.0,
+   "titulo": "O ex-presidente José Sarney, de 96 anos, apresenta melhora no estado de saúde e poderá deixar a Unidade de Terapia Intensiva (UTI) nos próximos dias. Ele permanece internado no Hospital Sírio-Libanês, em São Paulo, onde trata uma broncopneumonia - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40cTZGbUE3V0hXRE9DSjd2NU80VUZtUkpYMzVNT054aDA0N1NLMDVhc1FoMzRLN1R1NEhmQjBjOXJKaEVXVF84Z2tSUl9CamJLREE?oc=5",
+   "fonte": "Instagram",
+   "quando": 1797810012.0,
    "categoria": "estado",
    "fontes": [
-    "agenciasp.sp.gov.br"
+    "Instagram"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "20/12 19:05"
-  },
-  {
-   "titulo": "Banco de sangue do Hospital do Servidor Público Estadual funciona com menos da metade do estoque ideal - Notícias em Rede",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbUdqWjVfV1h5NzVyZE1xMFdBSU5nbkV3dE1tYnRwckFmTWlPOWNKTUpTU3dRNGg2Nkt1bTg4blpMY3RhUm9fblhEOTE3OVFtY3JydHdXcmVhT1RLV1o0b0lkQUZBN0EzQkx1d1c3ekh4QS1ZN0p6Z1l2Mzk3NXhkNWVQYzdEM1QyM0ZydWo0Y1ZSOVRWTU5fZGQ2SFFOMURITHVGLXo0TkU0WUtXX1A2UTdnb09xaXB0WUhCZlhVSDdtcnpWVUFveFFUMnBQS0pQSjFxU284eGJXMXMwUGVZ?oc=5",
-   "fonte": "Notícias em Rede",
-   "quando": 1797797406.0,
-   "categoria": "estado",
-   "fontes": [
-    "Notícias em Rede"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "20/12 17:10"
+   "hora": "20/12 20:40"
   }
  ]
 }
