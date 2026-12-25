@@ -1,0 +1,74 @@
+{
+ "pedido": {
+  "id": "2026-12-14-tce-camara",
+  "termos": [
+   "Câmara Municipal de Itupeva",
+   "Itupeva centro",
+   "Itupeva"
+  ],
+  "evitar": [
+   "Cavalin",
+   "Marchi",
+   "vereador",
+   "prefeito",
+   "criança",
+   "child"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Itupeva - SP - panoramio (3425).jpg",
+   "descricao": "Itupeva - SP",
+   "tamanho": "1024x768",
+   "termo": "Itupeva centro",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(3425).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "MNETO.jpg",
+   "descricao": "O Brasão e a Bandeira, são figuras simbólicas. Uma insígnia que representa a identidade do lugar, a sua evolução política administrativa e econômica, seus costumes e tradições. Ao centro, mostra a exu",
+   "tamanho": "810x936",
+   "termo": "Itupeva centro",
+   "credito": "Foto: https://medeirosneto.com/pagina/9/simbolos/ / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:MNETO.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Itupeva - SP - panoramio (1312).jpg",
+   "descricao": "Itupeva - SP",
+   "tamanho": "1195x1600",
+   "termo": "Itupeva",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(1312).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Itupeva - panoramio (93).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(93).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Itupeva - SP - panoramio (28).jpg",
+   "descricao": "Itupeva - SP",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(28).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Itupeva - SP - panoramio (3359).jpg",
+   "descricao": "Itupeva - SP",
+   "tamanho": "1600x1200",
+   "termo": "Itupeva",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(3359).jpg"
+  }
+ ]
+}

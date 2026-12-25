@@ -1,0 +1,56 @@
+{
+ "pedido": {
+  "id": "2026-12-11-12h",
+  "termos": [
+   "céu nublado nuvens de tempestade",
+   "storm clouds sky Brazil",
+   "nuvens carregadas cumulonimbus São Paulo",
+   "dark clouds over city Brazil"
+  ],
+  "evitar": [
+   "vitima",
+   "enchente",
+   "corpo",
+   "tornado",
+   "destruição"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Sweeping Saharan Dust Storm (MODIS 2021-02-18).jpg",
+   "descricao": "Strong winds blowing across northern Africa created a sweeping storm of sand and dust in mid-February 2021. The Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s Terra satellite ac",
+   "tamanho": "1600x1326",
+   "termo": "storm clouds sky Brazil",
+   "credito": "Foto: MODIS Land Rapid Response Team, NASA GSFC / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Sweeping_Saharan_Dust_Storm_(MODIS_2021-02-18).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Flooding in Southern Brazil (MODIS 2024-05-13).jpg",
+   "descricao": "May 9, 2024 April 28, 2024 Severe storms and record rainfall triggered widespread flooding in Rio Grande do Sul, a state in southern Brazil in late April and early May 2024. As of May 10, at least 113",
+   "tamanho": "1600x1184",
+   "termo": "storm clouds sky Brazil",
+   "credito": "Foto: MODIS Land Rapid Response Team, NASA GSFC / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Flooding_in_Southern_Brazil_(MODIS_2024-05-13).jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Storm clouds above Quebec City, June 2024.jpg",
+   "descricao": "Dark storm clouds above a band of bright cumulus over Quebec City, Quebec, Canada, 27 June 2024.",
+   "tamanho": "1600x1067",
+   "termo": "dark clouds over city Brazil",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Storm_clouds_above_Quebec_City,_June_2024.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Raining in Quebec city, Canada 02.jpg",
+   "descricao": "Dark rain clouds over Quebec City, with chemin Sainte-Foy and tree-lined streets below, seen from above, Quebec, Canada, June 2024.",
+   "tamanho": "1600x1067",
+   "termo": "dark clouds over city Brazil",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Raining_in_Quebec_city,_Canada_02.jpg"
+  }
+ ]
+}

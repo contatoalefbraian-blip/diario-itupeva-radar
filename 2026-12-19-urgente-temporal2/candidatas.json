@@ -1,0 +1,75 @@
+{
+ "pedido": {
+  "id": "2026-12-19-urgente-temporal2",
+  "termos": [
+   "tree fallen storm street Brazil",
+   "fallen tree power lines",
+   "Jundiaí",
+   "chuva forte rua árvore"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "funeral",
+   "morto",
+   "ferido"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Hazard tree on power lines (23401124293).jpg",
+   "descricao": "Hazard tree on power lines",
+   "tamanho": "1600x1068",
+   "termo": "fallen tree power lines",
+   "credito": "Foto: Oregon Department of Transportation / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Hazard_tree_on_power_lines_(23401124293).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Surveying fallen trees and power lines.jpg",
+   "descricao": "Tree down #3",
+   "tamanho": "1600x1200",
+   "termo": "fallen tree power lines",
+   "credito": "Foto: MaxFrear (talk) / Wikimedia Commons (CC BY 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Surveying_fallen_trees_and_power_lines.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Fallen tree (23732226750).jpg",
+   "descricao": "Fallen tree",
+   "tamanho": "1600x1068",
+   "termo": "fallen tree power lines",
+   "credito": "Foto: Oregon Department of Transportation / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Fallen_tree_(23732226750).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Hurricane Helene, Valdosta, Tree down on power lines N Ashley St.jpg",
+   "descricao": "Hurricane Helene, Valdosta",
+   "tamanho": "1600x1200",
+   "termo": "fallen tree power lines",
+   "credito": "Foto: Mjrmtg / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Hurricane_Helene,_Valdosta,_Tree_down_on_power_lines_N_Ashley_St.jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Fallen trees and power lines on Mulberry Street (10 June 2008).jpg",
+   "descricao": "Tree down #2",
+   "tamanho": "1600x1200",
+   "termo": "fallen tree power lines",
+   "credito": "Foto: MaxFrear (talk) / Wikimedia Commons (CC BY 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Fallen_trees_and_power_lines_on_Mulberry_Street_(10_June_2008).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Hurricane Helene, Valdosta, Tree laying along power lines Bemiss St Northside Dr 1.jpg",
+   "descricao": "Hurricane Helene, Valdosta",
+   "tamanho": "1536x2048",
+   "termo": "fallen tree power lines",
+   "credito": "Foto: Michael Rivera / Wikimedia Commons (CC0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Hurricane_Helene,_Valdosta,_Tree_laying_along_power_lines_Bemiss_St_Northside_Dr_1.jpg"
+  }
+ ]
+}
