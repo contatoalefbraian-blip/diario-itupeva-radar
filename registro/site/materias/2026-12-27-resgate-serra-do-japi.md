@@ -1,7 +1,7 @@
 ---
 titulo: Guarda Municipal resgata 13 jovens perdidos na Serra do Japi
 subtitulo: Grupo foi à cachoeira de Morangaba no sábado, não conseguiu voltar e pediu ajuda
-data: 2026-12-27T18:00:00-03:00
+data: 2026-12-27T14:00:00-03:00
 editoria: Região
 cidade: Jundiaí
 urgente: false

@@ -1,7 +1,7 @@
 ---
 titulo: Hopi Hari: troca de fraldas por ingresso pode ser feita nesta segunda em Jundiaí
 subtitulo: Entradas valem só para 28 de dezembro e a doação é recebida no Funss enquanto houver ingressos
-data: 2026-12-27T12:00:00-03:00
+data: 2026-12-27T09:35:00-03:00
 editoria: Região
 cidade: Jundiaí
 urgente: false
