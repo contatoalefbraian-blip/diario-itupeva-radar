@@ -2,7 +2,7 @@
 titulo: Lula confirma Kassab como ministro das Cidades
 subtitulo: Presidente do PSD assume a pasta no próximo mandato, a partir de janeiro de 2027
 data: 2026-12-29T14:58:24-03:00
-editoria: Brasil
+editoria: Política
 cidade: Brasil
 urgente: false
 slug: lula-confirma-kassab-ministro-das-cidades
