@@ -1,167 +1,244 @@
 {
- "gerado": "31/12/2026 16:36",
- "desde": "31/12/2026 10:35",
+ "gerado": "31/12/2026 19:40",
+ "desde": "31/12/2026 16:35",
  "pautas": [
   {
-   "titulo": "Morre uma das cinco vítimas de atropelamento que ocorreu após briga em Várzea Paulista - G1",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYjZramhZRlNNSEt0cWliTzl6OFdxczdmN1d5eUdJSzUtQW1kdm5nX2lneWl1elBGMlRsQXJZV1YyUnZDZ2d5N29HZ3JTUk56YTZLckU4cGhZbnFSVUlpTFU0T0tiV3FuLXJsX2R2WkVWclc5VXRUcF9SM25fbUFxc0p6RHZUNGwxOGNYaGRoTm9WblExV3k5bElhZkdfOUZxZTZfNHlpWlN0ZGRleXd3YXpfRzhMYVpMSnFLNUkwRktRaWgtREhTYWJmZ096RjDSAd4BQVVfeXFMTUV5NXBJR1UtTjFLenhuQ3N6bTZPTTQzZlcyWVI4V0NxX2huR01EZk9XTms1WUsxTFdLS2pUbVo5Yk1FblVnazlLeDlwNk1tZm15Ry1iTFBZa1ljUVRWMmVzMERSdTRpallpMThfSnZaZHhfWk1BWnFIQ3A0bm1JNmxxOUJUNmdVdkMyREs2RTJNQU5KQnN6cU1KR1o0SV8wbEVDNkJOYVRRQXFZM0l0N2dxS1Zpd3FkSG4zemtvajRhZXRRME1qLUxkMW02MnBnWjJ1cDdvN1A3ckk0aEVB?oc=5",
+   "titulo": "Carro pega fogo e interdita Rodovia João Cereser em Jundiaí - G1",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlp3c0k2ZW15NF9pZjUzbEdLd0JXNUFSaDJkT3VOMnZwUDJUQzBJcC01clZoeTljWG5WcXBFc2ZXSll5MjVtM3Z6VXNFUEVtMVBubEZEWTBwOTlTamU4M3R4dU9jMzE2Qy12VERGOW5JQnUxaVVPTXVwWXRmaFdadThyVjZNV0Zabl9xSUd0QXI2N3JZc094N2pxaHl3UUg5WDlTQ0NNZVM4a2NJLVFOQVdmdVowTjlXaGNIRGpGMi1ycmPSAdIBQVVfeXFMTmZ0SDRMenNGV1B5enFMNVY4ZzlJNVJZUmRGb0xWTmJKWE9KRVpIR0FnOWhRaDItZDh4RHVrY0N3ZEV4dDRzNVdqcFZwaEJOTFdleDMzTW95YVNma1RPLU1ZV05abl8weGx0Q1dpVFlTTS0xLThBTE1zVXQ3SHdIbDhDR0NNd080ZnEzelBTS3V1SVgxWGhPMXNvRDhRNEJlTUdMcHp1ZXFMTF9UVFMyN01tbHdFOUxhUzR6OXE2UDdZc3Jlb2Z1Sk9aeFdxTHZNd1Bn?oc=5",
    "fonte": "G1",
-   "quando": 1798733042.0,
+   "quando": 1798746835.0,
    "categoria": "regiao",
    "fontes": [
     "G1"
    ],
    "urgente": true,
-   "assuntos": [],
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 14,
+   "hora": "31/12 16:53",
+   "foto": "187380f441cd.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/carro-pega-fogo-e-interdita-rodovia-joao-cereser-em-jundiai.ghtml"
+  },
+  {
+   "titulo": "Carro pega fogo e provoca congestionamento na Rodovia Constâncio Cintra, em Jundiaí - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeUNXa0NiSFVFZE1zMkJCMktsbHhrbWNsMkNYQ0cxNzc2VWRFdEkyYmN1LUR1V2VYelotQ2VSWUpKejd5Q2M2Q1BnOWxDZDNoNndQb2tmeGZxUG5GUHRuRndkczNLYm5waWk4S2JUNXlfUEZXQVQ1dnVwcWVQc3JZUmkwV0I4Y2ItRDdURlo1UGtYanRQbGpYZkhQaWllaTlzRjZmSW9GUG03YlhnMzRR?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798749827.0,
+   "categoria": "regiao",
+   "fontes": [
+    "TVS+ SBT"
+   ],
+   "urgente": true,
+   "assuntos": [
+    "transito"
+   ],
    "pontos": 12,
-   "hora": "31/12 13:04",
-   "foto": "4d3b288cef88.jpg",
+   "hora": "31/12 17:43",
+   "foto": "531b5ba7ecd8.jpg",
+   "credito": "Foto: TVS+ SBT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "700x500",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.tvsmais.com.br/carro-pega-fogo-e-provoca-congestionamento-na-rodovia-constancio-cintra-em-jundiai/"
+  },
+  {
+   "titulo": "Cobrança dos novos pedágios eletrônicos da SP-250 e SP-079 começam nesta sexta-feira; veja valores e descontos - G1",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU3BOc2FPX28zbkFCNkVncXR0UzZLd3VyN1pXR05kdG5uNER4SkVRdHlybnZmMVFQYnVQaGl1TUtGQWpWWnh0S29wdGRaVWlqbEpjd2pMX2Jacjh5R3YwY3J5bVhTTV9OQkJpWGxQMldPdTgteUl5c1BGaE5WcXRoUElKdDhGREN1SFZTamIxbmo0NTIwR1VWNWlLaVZuNTkzRU9YTGp4WmFpQnpCYWE2MHFjYXBycjRzQmlOMm1udVhDSTlYeUlPS3RkbkxBV0RBelhQT1hRZWhrdjdZYzdnOG5mQmF4MDdoMWNycWc4VExpUmdpQ0hJa1hpRTFEWGNvcnN6bjNR0gGUAkFVX3lxTFA5UW9HcEMxRTFZUlBIdk0xOW1XZTZ4aE1fVW1WU3RIZTlIbTFBakdMZ1VvN29IY3lLSnIwbnQ3bkJXYnlwODYyUGZhZGdFZ0hPWm5PVjg4U215MUNJYy00VmM0aHN6aDc5UTNSU2l3anlGSTVESUVmUkdhTmJ2SEs1NGZ3X240QVVlNldPVERKQ1VHeWU2b0Q2d05SVTFTbWVLRlMyQmZFZllmZU91QUlUa19tZ0xEd1lLUzF5UmplN2JsUFJjTjdScmlOVVlid2E2UnN0dkd5dkpsbGM4c0FFTHFkN3FscFJQUXU5M0NaY2VRbmZmWDVQa0FKOXNYaXRvLVZZXzZETU5rOHBidEN5ekxWVQ?oc=5",
+   "fonte": "G1",
+   "quando": 1798748694.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 9,
+   "hora": "31/12 17:24",
+   "foto": "651bf06402d8.jpg",
    "credito": "Foto: G1",
    "foto_tipo": "materia",
    "foto_tamanho": "1600x900",
    "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/morre-uma-das-vitimas-de-atropelamento-apos-briga-em-varzea-paulista.ghtml"
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/cobranca-dos-novos-pedagios-eletronicos-da-sp-250-e-sp-079-comecam-nesta-sexta-feira-veja-valores-e-descontos.ghtml"
   },
   {
-   "titulo": "Operação contra perturbação do sossego mobiliza forças de segurança em quatro bairros de Jundiaí - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3BlWUw0M3BSc0Ytemp4LWxhWmd5N2M2cndLMU1EQ3ZQdXpoUWZmMGFxZVE0REU5ZTZjQ040QjN0ZGw1czZDbVpqVzQwbVpOcU9XY3UxU092S1pHd3J6ZnFFdVhrWU1ibzlnNEdwV19URDVTRGhxMkxVeUt0RVdzaC1NS21EZHlVZFVweUN1VDMxOWlCSkZXR1dpZG9yS2x5NWc?oc=5",
-   "fonte": "Tribuna de Jundiaí",
-   "quando": 1798726876.0,
+   "titulo": "Homem é preso suspeito de furtar pistola e joias no interior de SP - G1",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXR1QWVWaEwyTlpWTVIxZlVKRE81LXZ2bGNBR0JlSjNXN0U3ZEhYOXdyaC12bzJfUnRuQUpnTmpBa3E1ZnRWNWtCLTQ5RG92UDFMRkxKOWlmd3RkTThzVDFCRzR6b3FPUkZvTFlFRk1jRzZrOEVYYldJRVRVd0NHS3JDQVlfc2tzS3l4dmY5akc3T1lWWkNZV2N0UWhiREZXd29CSkRNVG1QSF9hOHc4UnlzTWlFaW4zRnhRUlJXT1BvTDFzXzM00gHWAUFVX3lxTFBEWDdVWUliTU1ENlhWM3Fmb1JTVjJRS3cxWm9xOXZmNTJrQ2ZGNWJOUmdndkNWbmRsR1FYcmpndlppUjVxM3dsb21MSnRmUDhBbjdMamRQenRSYWhibGlYdFBNS3czZ2VqeXkzclZTWW1IZi1uMURtTmNfNHoyZUV1b3RfaDVPbWZLd2ZJd0V3YlRrb1NWbDI3WUVSbV9iTUJQaVFqelhaX0lTcGhWVjk3MEIwRC00TWZpcThnQ08tZHlZRkI1clpkb2pwamFtRmN4M1lSdEE?oc=5",
+   "fonte": "G1",
+   "quando": 1798747238.0,
    "categoria": "regiao",
    "fontes": [
-    "Tribuna de Jundiaí"
+    "G1"
    ],
-   "urgente": true,
+   "urgente": false,
    "assuntos": [
     "seguranca"
    ],
-   "pontos": 12,
-   "hora": "31/12 11:21",
-   "foto": "451b8ef65cfd.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
+   "pontos": 9,
+   "hora": "31/12 17:00",
+   "foto": "55739a6870c2.jpg",
+   "credito": "Foto: G1",
    "foto_tipo": "materia",
-   "foto_tamanho": "1400x930",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/operacao-perturbacao-sossego-quatro-bairros-jundiai/"
+   "foto_tamanho": "405x720",
+   "foto_qualidade": "media",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/homem-e-preso-suspeito-de-furtar-pistola-e-joias-no-interior-de-sp-15375661.ghtml"
   },
   {
-   "titulo": "Morre vítima de atropelamento em Várzea Paulista, SP - Diário do Estado",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSTNBY0s5TVZnRC1FN2lxWUU1UnhtU0hIODR1ZGxqTVN3MHkwM0xaNXZDSHJkWW1IU1hWTDdqay1QSGxteFVxY1k3djdiS3ZndVctbVprRHo4NnV2aGV4WFpfMHBkZXlxc1AzOVlVdW9xcnZJV1hKc1R6MkdTa2N2OV9qcEFVSG4wT093MA?oc=5",
-   "fonte": "Diário do Estado",
-   "quando": 1798736424.0,
+   "titulo": "Rapaz é preso após ameaçar matar a irmã. Mas ele usava uma réplica - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHhYNWJ6dlh4NTRyanBwdlBZNTBCMTV5VDRHR3BKcDZ3d3dIVGtVYzhqRWhDMUtBc0hPeDcyX0s4VEZTdDlnU29WeHByVjZULUR6amNSTmhSNUN0bExLdUFnb1pKaXhub3l1emkwNTdtdkhpZnBZLVpFZEVFd2pHVzVGcm9hTDFxWlZ1Q0lieUx3a0NHMVlNc2xGSQ?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798756276.0,
    "categoria": "regiao",
    "fontes": [
-    "Diário do Estado"
+    "JORNAL DA REGIÃO"
    ],
-   "urgente": true,
-   "assuntos": [],
-   "pontos": 10,
-   "hora": "31/12 14:00",
-   "foto": "50def7edd4b1.jpg",
-   "credito": "Foto: Diário do Estado",
+   "urgente": false,
+   "assuntos": [
+    "seguranca"
+   ],
+   "pontos": 7,
+   "hora": "31/12 19:31",
+   "foto": "0bb9b5fd8d0c.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://diariodoestadogo.com.br/morre-vitima-de-atropelamento-em-varzea-paulista-sp/"
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/31/rapaz-e-preso-apos-ameacar-matar-a-irma-mas-ele-usava-uma-replica/"
   },
   {
-   "titulo": "JJ: Homem é encontrado morto no Centro de Jundiaí - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWlydWVoMUlHYkxhVVJnQ0VwMTdWb21Mc0FPSmtjYXd2blJoNmxSN1p0VVU4b3VaYkc2ci1nd3BVeGk4bzIzeTN4TE5oT2dVcHh4UXFTRW9JaHdlT2hRb3JKMzBTR1ctUVZOVkFYV3JtclE5VWRlZWN6QkxCMVFndkMtb0FPcm0tQzQzUjNnR0tvM1M2azFsbVBhTlZhRHJwdUlXUTNDUG5hS1U?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1798733535.0,
+   "titulo": "\"Não vou prometer milagres\", diz novo prefeito de Campo Limpo Paulista Em mensagem de ...",
+   "link": "https://www.instagram.com/reel/DhoMFdOJlyr/",
+   "fonte": "instagram.com",
+   "quando": 1798753386.0,
    "categoria": "regiao",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "prefeitura"
+   ],
+   "pontos": 7,
+   "hora": "31/12 18:43"
+  },
+  {
+   "titulo": "Sete são detidos em Itupeva com quatro motos de apreensões - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVB3Z2pqdV9fZjVrZHpVVUphMEJ4dlhTLTI3Qlg0LThzMG1QM2g5Wmp6d2JpakVYOUFXYWxoTTBZa1ZIMGhTSmxhenhOQW5VZXV5c2k1V3Q0aExHNFlJeFhiaDdHWDVWSmNMZ1Ayd2lZRFRrY1V5N2ZJWGJyaDBneDhuNmdIOHFfcW15TEhzaDFFZw?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798752735.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 18:32"
+  },
+  {
+   "titulo": "g1 em 1 minuto: saiba como é passar o Réveillon em um mosteiro no interior de SP - G1",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUTJyMjFYdk84N3dXTkJBN3Y0MU9WNjVHZzRsQmNncHZ3andfUGItZzYxTkNPaUZpOFh5d2ZWdFAwc1ktdkxrWEppaF9RTnFGZmNuZm1nOGR0T2FscUdwX1d3UEVOMkJJLUxvNzd2VzFHMkQxQkhpSWVGa0tkY3hGYXgtd3dITHRkSkM4YWU0UjRWQ0ZGaUFOQWRnbGJWamJfZ255ZWpWcU9IbXUwekM4T0JZMjNmdkVSczlLS1pLSHFDVDRiSzNSM1lDYUxoSnJXMW8yaWt3bjLSAecBQVVfeXFMTkxYS21vUEZ2U3JHNktaU3B4eUdfbW1KTENBcHZSZkFOMnVnTklGVkU1WTVuaWtrSUsya0pRSzVxME91b09xVm05S05sbXNlbXA0QzJwUzhlUl9fa0NxM3BzcUlGeG5UYjN4TEFxN2t1eEVZYXBOSlAtQUZrVWdsNXhQdXB3Z0lnNVJxaU5fVFRFeC1WTnhIZ2RSdlhaNEpvZGV4VjhNdXVZeEJiVDBlMVl6Q2t2OHcteHd0SUxMaFk0YWZob0tiTTU4THhnc3d0VnZqSUJsd0dmaEpjUzJleTFBVjlFR2FN?oc=5",
+   "fonte": "G1",
+   "quando": 1798751049.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 18:04",
+   "foto": "c62f31ce0686.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/g1-em-1-minuto-saiba-como-e-passar-o-reveillon-em-um-mosteiro-no-interior-de-sp-15375756.ghtml"
+  },
+  {
+   "titulo": "JJ: Quatro motocicletas depois, PM prende quadrilha de furtos - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzliMkRjbDIwNWdxYk1zQXBGZWtJcnN3MmllSUFOWk5mNGw4d1dZRlRIY1FsSUZXVnhEWHQ0cXotcXdRdTBycFE1b2FaNHdPcWVJdUZmSGh2YW13MF9uVDg5LXhJNFc3WFNmMldKOWNweGY2QkdkU0hjNjBVX2RtQk4ybXZnLXp2aXY5ajdLYmEzRDR2bzdnSG1mVWxFVkpvcGFWcWJJeVpkcTdoZW9ra3pDWFIzZC1NUVE?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1798750804.0,
+   "categoria": "itupeva",
    "fontes": [
     "sampi.net.br"
    ],
-   "urgente": true,
+   "urgente": false,
    "assuntos": [],
-   "pontos": 10,
-   "hora": "31/12 13:12",
-   "foto": "943ed45c8078.jpg",
+   "pontos": 7,
+   "hora": "31/12 18:00",
+   "foto": "453c9ea31913.jpg",
    "credito": "Foto: sampi.net.br",
    "foto_tipo": "materia",
    "foto_tamanho": "1200x800",
    "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3028766/esporte/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
+   "materia_url": "https://sampi.net.br/jundiai/noticias/3028798/jundiai/2026/12/quatro-motocicletas-depois-pm-prende-quadrilha-de-furtos"
   },
   {
-   "titulo": "Ventos de até 60 km/h e queda de granizo: Inmet põe Jundiaí e região em alerta amarelo de tempestade - O Tempo",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdk1rLTB5ODl3NjBNVWlTVW1jVS1tcHJTMC1DX0duMG9UVFgwRVdnd2RIdUIwbmNUWXk5QUdsWnFlMW5KbFp6MVViaHl4Y3RVZzcyLTlqWVU1UXpJQkw4ZjlvTmNoaHpkOWNCVGNGcVU1VFoycklUTFB0a2FKaGVXZnlBMzhPdU1JT3dqa25LM09UZnY4YnFXemtkOTJJZ1VGeThBdjRrT3NCT3l0akoxMU0wVXJSZnNQVGFJb2tYTmZfSEhIMnY5cG5YN0NzTHUwelhjRjB5OFl4UQ?oc=5",
-   "fonte": "O Tempo",
-   "quando": 1798730428.0,
+   "titulo": "Jundiaí beira os 39°C no último dia de 2026 e supera previsão de calor para o Réveillon - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObjJLekFNR0UzQUdiUnc4eUsyLWs2cklmZjBOQnpobnE3SW9lM0hVVWhBLTAxMjB5Y1gtdUJ0anMxc1JXUjVkSWVDLUFGaTFDUnJpS2U2N0tZSmY5NzV3Vm5iV3BIZm5ZS0Y3ZDJFazNiSWZkc1AxNWFXWnEyWGxySDhiQUZZNkZSTHFKblYxTXByR21wUWpQMk5PSmdKT0hnaUVvdnVn?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1798750625.0,
    "categoria": "regiao",
    "fontes": [
-    "O Tempo"
-   ],
-   "urgente": true,
-   "assuntos": [],
-   "pontos": 10,
-   "hora": "31/12 12:20",
-   "foto": "32e27c769a4f.jpg",
-   "credito": "Foto: O Tempo",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1456x816",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.otempo.com.br/tempo/2026/12/31/ventos-de-ate-60-km-h-e-queda-de-granizo-inmet-poe-jundiai-e-regiao-em-alerta-amarelo-de-tempestade"
-  },
-  {
-   "titulo": "JJ: Motociclista sofre fratura exposta em acidente em Jundiaí - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVk4YkozM0xWWHZLelJWakh2RmphN29CS2tBeXMyMVFaV3RiNE1zYTRMdG12LV9jaW4xdl9URjN6VGhVMlRudXlUel9mN0pzWkxlMFZzNjNZX1p5N1VoY0sxMEVHWkNQeks0T1l6U1h6dHR1SmZsZExwaXhRekIyc21BVDdoUFZ5QmZ5dm1KYkF5OWNvS01EVTdVOXJLZGMzaU05T210eGg2VnROV1NqcUpnWlFUVjE5NVMw?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1798727984.0,
-   "categoria": "regiao",
-   "fontes": [
-    "sampi.net.br"
-   ],
-   "urgente": true,
-   "assuntos": [],
-   "pontos": 10,
-   "hora": "31/12 11:39",
-   "foto": "bca9346c6f88.jpg",
-   "credito": "Foto: sampi.net.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "523x349",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://sampi.net.br/jundiai/noticias/3028748/policia/2026/12/motociclista-sofre-fratura-exposta-em-acidente-em-jundiai"
-  },
-  {
-   "titulo": "Jundiaí fortalece atuação regional da Vigilância em Saúde com capacitação de profissionais - Prefeitura de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVElnUFJ6V19KSjlBRC03Vk9RRFJ5aHpuNktVMGtWZ2d5ekhmVU1JN0JKWGk3OUtpS1IySEtnQzFRaWtJeDl6YlItUWVXVGFWd3NnakZPdl9fTVc2MFE3RUxOSE1vZzFRaEZrQjMxTU9HWTI0bkJpc0RHRlVjaWdoSUZpblNCQmtGQWlqM2JtV2NmUW5XWk5zTXhCbHNZS0JIaDcwZHRpWmlqTjNjd0Y3ZHY3anRRMkRmaHNsY0FVeDJFRmVfODBmVmg4ZGtMX0RQZm5z?oc=5",
-   "fonte": "Prefeitura de Jundiaí",
-   "quando": 1798724280.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO",
-    "Prefeitura de Jundiaí",
-    "TVTEC Jundiaí",
     "Tribuna de Jundiaí"
    ],
    "urgente": false,
-   "assuntos": [],
-   "pontos": 10,
-   "hora": "31/12 10:38",
-   "foto": "c732eebbd7db.jpg",
-   "credito": "Foto: Prefeitura de Jundiaí",
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 7,
+   "hora": "31/12 17:57",
+   "foto": "a54d5c824819.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
+   "foto_tamanho": "1600x900",
    "foto_qualidade": "hd",
-   "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/31/jundiai-fortalece-atuacao-regional-da-vigilancia-em-saude-com-capacitacao-de-profissionais/?apenas_conteudo=S"
+   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-registra-38-9-graus-ultimo-dia-2026-onda-calor/"
   },
   {
-   "titulo": "Jundiaí intensifica coleta de resíduos com força-tarefa nos bairros - Prefeitura de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVpZNVhvNVVRRDRLU053R1BBRHpHYU9HOFlnSUtXRlV0dzJXaTgxMXhpUlNscDg1T2dqd3ZhdEhDWTBMdWdxS1FjTS1vUDFTWkk5Wm12OVNmck5jUDhnaFhMVWhCSHdmaGpISG5ZR3lSWTl0QldyLVhPLTJPRjNMbHFUQjd3QVFMQndNSE9TTWlfVTZyOWVqVGQ3WGZ1WktkM2tCWVRwak9YcTdxS1dhQ2tadFk?oc=5",
-   "fonte": "Prefeitura de Jundiaí",
-   "quando": 1798744140.0,
+   "titulo": "Mulher é socorrida pelo Águia após atropelamento em Votorantim; motorista fugiu sem prestar socorro - G1",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkczSDgwVW9VbTFrZjI4NWJpUS15RHM5NEhlTEoyUHdBVmRuUm1NaHBKZ0RodUdMT19WQlNpcmtGYjBXckd3TkRqUWVvSWtJc1VNaFh3TU9kWXgtbHBLZzRLR3pSUG5kZ2ZGRmE4Q1Q2SUw2aWV2dkpPeWttcVBoZkVJTUhPMTdFQklSWlJRYWt4OGhpdGlPWGtlM0FqbW8yMFc5OWtfNTZwQ3JTeXpNcmZ4Z0FkcFBSZlh5SHBXZU5qQlFrd1pJ0gHWAUFVX3lxTE9CRFZOeThHdGRKbXFjdzZJekVZREFSa1NFVG1ENy1aNHRVTEt2QmJObTRvdDZNQndPLWFVLTE4bF9rVkhfa29kUjJpWkIwNEljamx6YlprYTVKNHJ1VVdhT2xOeUdHSjQ1U2dDTXJqSzc4b0pMclBrZEItVDhDT0ZLeVRnRDdPV003MWM5QVdEVmlWQnFCeXBtVm11LWt4QjlsYkVVOFdMdVhyZk9HVk50MUhGdUU3U0tmZHFsZmljMndCOUoxU3NSc0pvYm9rRHYyN3pLNHc?oc=5",
+   "fonte": "G1",
+   "quando": 1798749642.0,
    "categoria": "regiao",
    "fontes": [
-    "Prefeitura de Jundiaí"
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 17:40",
+   "foto": "2f286dde456d.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1536x864",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/mulher-e-socorrida-pelo-aguia-apos-atropelamento-em-votorantim.ghtml"
+  },
+  {
+   "titulo": "Jundiaí intensifica coleta de resíduos com força-tarefa nos bairros - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzZSWHRsZEpGRjQzVVRTeHpFMUUxNW1YQlBkMHV6U0VsaWZxUFl3U2xEMW5ETmNTblU1eVgyeW5jSXgzNjR2NlJsNFEzYlZPei00UUo1NVk3UHN2b2lxZ2VMaGRxSGtTRDU0cnlpTmYzSlNkWF9WNXV0UkxzeXF3MU9QUGVTR3pSSFFWRTZ2T1VTRXJxaDNCMFV2SkZpdw?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798747296.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
    ],
    "urgente": false,
    "assuntos": [
     "servico"
    ],
-   "pontos": 9,
-   "hora": "31/12 16:09",
+   "pontos": 7,
+   "hora": "31/12 17:01",
    "foto": "95f80088da29.jpg",
    "credito": "Foto: Prefeitura de Jundiaí",
    "foto_tipo": "materia",
@@ -170,968 +247,410 @@
    "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/31/jundiai-intensifica-coleta-de-residuos-com-forca-tarefa-nos-bairros/"
   },
   {
-   "titulo": "Manutenção emergencial afeta abastecimento de água no bairro Bandeirantes - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkRlQXotYkJrRFVqS2pFSHl2NldvQkFneXJGZ0puajR1WlhmZkFHR3UwTVRrR18yaFRxc0FKUVloYUo3OEtmRTk2S3RQZEs1LVg5TTVzYUpFMkQ2TW90WmtTNnVOcExiVkx5VlFrRk52Q2N5U3BMcEtUM1k4TVFBdTBYOURBQ3FKdDY5b3pITFYyb3lSbXdjcFJ3N0dScWt0OUNId21fbC11dHdSUGlySTJR?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1798743904.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito",
-    "servico"
-   ],
-   "pontos": 9,
-   "hora": "31/12 16:05",
-   "foto": "91a8a5690d76.jpg",
-   "credito": "Imagem ilustrativa: Felipeattilio / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "800x593"
-  },
-  {
-   "titulo": "Secretários do ex-prefeito Adeildo Nogueira relatam que Prefeitura gastou mais do ... - Facebook",
-   "link": "https://www.facebook.com/100064782334370/posts/secret%C3%A1rios-do-ex-prefeito-adeildo-nogueira-relatam-que-prefeitura-gastou-mais-d/1663238582512204/",
-   "fonte": "facebook.com",
-   "quando": 1798742818.0,
-   "categoria": "regiao",
-   "fontes": [
-    "facebook.com"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "prefeitura",
-    "politica"
-   ],
-   "pontos": 9,
-   "hora": "31/12 15:46"
-  },
-  {
-   "titulo": "Estudante de medicina é encontrada morta em São Roque; família suspeita de mal súbito pelo calor - G1",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM21pLXktcVhiTnlaLU9idWpFSnlVM1dXNEhCYU9nS0xQMV83RVd3SW40QnNoSDFlbjlOVDNwYW85ZWp0MFVfOXNYWHM5Snl1cGhlZ2I1dkJiRVlkWFpTY0liay1naXd5RldtZW9pOHAwelFycExEcUxKNlM0b0pYWGZobDNyQTVRaWxiUkhPVnhnb241NjRHSUpVYjJEY1FXTzdmNUFTWUxlc2dTUnJLVGRMaGpib0hGOVdJ0gHKAUFVX3lxTE9iTFZZejktYzZtY19nZ1BCVWU1cGd4aHNfLWpQSGpGZGFmSGJhQlhOYTVKREZ5dWMxeUJCRmJhZXZXNGhSenVjX09YeGxNdzdNTFhCNTlCRGVQXy12XzNWZ0lLQWxvN3AyR3Ita0FUVDgwbDcxODN6WFVfQlR5Zk1ibC1rcExGbmxjdVlUSHdpV3NWdWd0RldvNGJUZkVFdENMbnprM2FDVlhvU0p2bFY0MGJPaU9vbW9xX2lIRFUyRVpsbUowR1B0Znc?oc=5",
-   "fonte": "G1",
-   "quando": 1798739979.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 9,
-   "hora": "31/12 14:59",
-   "foto": "ac3e0ea2c13d.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/estudante-de-medicina-e-encontrada-morta-em-sao-roque.ghtml"
-  },
-  {
-   "titulo": "Secretários do ex-prefeito Adeildo relatam que Prefeitura gastou mais do que arrecadou e ...",
-   "link": "https://poptvweb.com.br/secretarios-do-ex-prefeito-adeildo-relatam-que-prefeitura-gastou-mais-do-que-arrecadou-e-chega-ao-fim-de-2026-sem-dinheiro-em-caixa/",
-   "fonte": "poptvweb.com.br",
-   "quando": 1798735848.0,
-   "categoria": "regiao",
-   "fontes": [
-    "poptvweb.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "prefeitura",
-    "politica"
-   ],
-   "pontos": 9,
-   "hora": "31/12 13:50",
-   "foto": "060972479a42.jpg",
-   "credito": "Foto: poptvweb.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1320x694",
-   "foto_qualidade": "hd",
-   "materia_url": "https://poptvweb.com.br/secretarios-do-ex-prefeito-adeildo-relatam-que-prefeitura-gastou-mais-do-que-arrecadou-e-chega-ao-fim-de-2026-sem-dinheiro-em-caixa/"
-  },
-  {
-   "titulo": "Dezembro bate recorde de calor em cinco anos na região - G1",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVkxIME9rbXRkZGt0aEY1M1pEMlFZS0RNRUp1OEhpanEzNXJ5c1RmNGdpTVVJYXEwc1ZfM1h6Q1k1UmNsZGhiM3M2ZDNjMC1tc2dscWM5WHl2MkhNdUVNQ2tKdHJWZ0k3YUJGRjhJSkdWMmlzQjNNLURJdVpzYXh5S3A2RzJJTXZVTk0wVkk0dzBoVnpLTDI2NHU1WGdjVmFHb3Q0ZWxSNGNTWnlMSGRuVnpIZm1uN1RiWUU3VU4yVjhPMjNQSnRhNlBTS2Y5RzM0TF8yZ2NmOFk4enlCN1HSAewBQVVfeXFMTVlUaGE1a1E3aU0xRVlrN1NZU0RRMGlZSzJDd1haZmZnTU1sMGVkMkdKN1hSeXVjdmI4WHNHMFFzMHB3d2pMcWpfNEg5TUNlX2RjMm9TNnRIWklIeHVQNl92cENRYTB1WkgtcktUOHJjZ2dHTF9GSllxWkRHTlhlNWY5U2JfQkdwa1FPQjBzSVdMcDdCSkU4cng1RWtOdHM0WDVnaGt3TlJyZXVYWkstWEZjZ2hBb3JVM2UxRFpudlBESHhxM1pHSGZ0NXBtVFcwZHFrWGFGNXVHTTR0RWZtNFYtYTlzc1VRQWVoU2g?oc=5",
-   "fonte": "G1",
-   "quando": 1798735506.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 9,
-   "hora": "31/12 13:45",
-   "foto": "5c3c1641fdaa.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/dezembro-bate-recorde-de-calor-em-cinco-anos-na-regiao-15375116.ghtml"
-  },
-  {
-   "titulo": "Turismo deve movimentar R$ 45 bi em SP e Itupeva tem lotação máxima - G1",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVEVDT2FaSnZ4VnRsUXpvV18tMklMNU0xWjFBakpETnhrZ0hFeU5pV1VvOXYySzUwQUNvS1pIX3JQUzB0cGpuYWt2SzQzaWpaZjJET1pRVFJjUWVyT2tySUt4cXBfQmFSU0FQVWJsNzBzREowTWQwdmRGYzFRYXk4UUVrTGVDbWJaUk5DSFJ3OGZPcWZxSUQzUjdyeS1ZdGFrRUE2ZzNLa0pwaUNmZHJVcjFIT0NtZWJlQ28wbzk4NHoyVXQ0TDhZN0JtTklqV3ZSeWFrUmJQOVd6MnFaeXVqSjVjVGUyNGZ1NEJ2RU5R0gH8AUFVX3lxTFAyVGNyVGtWckFKY0ExMnU4R0ExSVl1d21zMWZpeGN5dkotRVBSNkZUS1BFSFZpTXpFY0JxWWtNTG1zYmY3NEt1VFZwYzNkRENnbDV4Tk9JQVlTWjJ4eUN0WEc2UUhMSzh1NWdRM2N0RWJrZnBJLTdlWGo2VVI2cUJtOG8zalp1cHFRVWUwb3QxQmo1MGdWeXU3YnJjc2wwZ1dYVU5GUjFRS3N3ZUlrTjkxZjlONnRHZVI3dUk0MXRoMHo4ZFREYTRpeG5oZWtFX0pDS3RjWjJKZFFpTXduSF9vNXdZUHZFZy1ERmR4V01EekRCUGR6cFRpRGljSg?oc=5",
-   "fonte": "G1",
-   "quando": 1798735245.0,
+   "titulo": "Itupeva: Criançada se refresca na praça próximo ao parque da cidade nesta quinta-feira (31 ...",
+   "link": "https://www.instagram.com/reel/DhoAd_7kZG2/",
+   "fonte": "instagram.com",
+   "quando": 1798747190.0,
    "categoria": "itupeva",
    "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 9,
-   "hora": "31/12 13:40",
-   "foto": "64f3cc3e6678.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/turismo-deve-movimentar-r-45-bi-em-sp-e-itupeva-tem-lotacao-maxima-15375104.ghtml"
-  },
-  {
-   "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa - Edenevaldo Alves",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2kzelVuaTZwVTZDVUotcGRDYTREWkFnSE5ZQmFKcjc3RXVwRnEwTWFod2c0b0ZTYU1HTjg1RzFvbWtfSW55aEJmOTZNeEdULVFEOUp3dG9uTlZjcUNBNl9KR0x0NmZQWkx3UVp0VWhWSmVlbmpTZ1hkR3YtcFdjMTVISXJQYjNOVFJMNnNHeWlpREN0NVpGaFViMXpFQUF0eHNn?oc=5",
-   "fonte": "Edenevaldo Alves",
-   "quando": 1798734604.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Edenevaldo Alves",
-    "SRzd",
-    "Vale Noticia"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 9,
-   "hora": "31/12 13:30",
-   "foto": "b6c1be4659df.jpg",
-   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1195"
-  },
-  {
-   "titulo": "Secretários do ex-prefeito Adeildo relatam que Prefeitura gastou mais do que arrecadou e chega ao fim de 2026 sem dinheiro em caixa - poptvweb.com.br",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNkc4U3RfMUdfUkZLamxNbDFVamk2NjBOZDRlM19paDBucEhIemZnbUZQZ1Fxb1FVU0JCa0tOVjhndkxNUmM0Y1A5V2pQZnBiM2xHdl9CdVREVlhmRTZXeHl2YUFUejZvVDljdnJfcXZFWS1HZUpIMXBNQ1h0ZFdneEJPR1dsUTFLSjJCdzMwSkQ1T2ZEWEQ1WFg4dUFEU3NRSnR3di15d29XU2VhUGx5MnoteHVsRlhDSkZhMlZXX1BxSGptZUhoMHdVSWpJb0xHZUFkeUlKOXBOS0I2UmJoVmt2a2o3V09YYWlOZQ?oc=5",
-   "fonte": "poptvweb.com.br",
-   "quando": 1798733662.0,
-   "categoria": "regiao",
-   "fontes": [
-    "poptvweb.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "prefeitura",
-    "politica"
-   ],
-   "pontos": 9,
-   "hora": "31/12 13:14",
-   "foto": "85886d2c9ae2.jpg",
-   "credito": "Foto: poptvweb.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1320x694",
-   "foto_qualidade": "hd",
-   "materia_url": "https://poptvweb.com.br/secretarios-do-ex-prefeito-adeildo-relatam-que-prefeitura-gastou-mais-do-que-arrecadou-e-chega-ao-fim-de-2026-sem-dinheiro-em-caixa/"
-  },
-  {
-   "titulo": "Previsão do tempo Réveillon: calor de 41°C em Caraguatatuba e 37°C em São José - Metrovale Notícias",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaE1UcGRDa3pUMjVMSzJlWG43MGVnRGlIdUJJWEZOQVRwdDZIdkd1M25idGRJQUhMcElBYWVGM2dGMVV5LTlaUlZTSjE4ZTNyNENWdEJvQkdBb3VHenNNZHcxRjNvU25nRWNid184VlMwbTF6eE15NURjeE0wZVB4eDA1ZXcxNy1OUjJESGw5UHotdXZZUkNpUjNPSjV6cWRwWWVKSnQ5Zw?oc=5",
-   "fonte": "Metrovale Notícias",
-   "quando": 1798728140.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Metrovale Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima",
-    "servico"
-   ],
-   "pontos": 9,
-   "hora": "31/12 11:42",
-   "foto": "5400ca384234.jpg",
-   "credito": "Imagem ilustrativa: Rubens J. Dias / Wikimedia Commons (CC BY 4.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1200"
-  },
-  {
-   "titulo": "Governo de São Paulo é pioneiro em bem-estar animal com o uso de bottons na vacinação - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQndteXFhSkVGLVRFeTl3YV9QeGJZLWNianFQWEpmUy1TempqS1liellVZXduc1dsN0pPenJWcDNJdXlMZzg1RHgxZ1h0aEYyOFZnbnBieGtOVFhTUzlTeXNJNUZzUjh4WFhQamNpQWY3ZDYxWmJPYmpFZ2R6bENEaEZWU1NOMFVGY3NPanBkcW54N2NQMjZXeGFqNS1TaHZaOXhiNQ?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798727506.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico",
-    "politica"
-   ],
-   "pontos": 9,
-   "hora": "31/12 11:31",
-   "foto": "161792618199.jpg",
-   "credito": "Foto: JORNAL DA REGIÃO",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2026/12/31/governo-de-sao-paulo-e-pioneiro-em-bem-estar-animal-com-o-uso-de-bottons/"
-  },
-  {
-   "titulo": "Polícia Civil de SP prende homem suspeito de feminicídio em Cotia - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHhpRTJPbE1HYkx1OWEwcWlld25aeGYxVzBkbnBVaFVtLUM2TllZeUVQdHZTbjhKZzJ1R2dZdjdkWHhJM2xpZFhqVjhvVW5SMEN4YVQyeGsxZThtYTVxTjZESmhRRE93RlBMTlVGMjJKQWF1ak1nYkdYTU9SaGRTejhFOXM3N0YwSlVFRnR0RTFJaEZsMVFPdno5cw?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798738305.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO",
-    "O Repórter Regional"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 8,
-   "hora": "31/12 14:31"
-  },
-  {
-   "titulo": "Notícias - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SdUZPZnBoWllWVDAxWXRTbEJYQ2VYbWlSY3JsWWxiTEhWWEFnUGxlS29YTnl4VGVRSXZMR3VLYm5jZHBxN2hKTWQ2SUM4WmlhTTdMa0tFYkJvUVcwSldkcFB5bGk?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1798733700.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "Jornal de Barretos",
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 8,
-   "hora": "31/12 13:15",
-   "foto": "26d766258845.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "850x300",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/noticias/page/1408/?et_blog"
-  },
-  {
-   "titulo": "Governo renova concessão da Enel Ceará, mas futuro da empresa em SP segue em aberto após apagões - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQkhMbjNUOXo2X05JdUpDOUVYMXpGY1pfQXNRVExhajJIN1p6bVpPdmdsV3lCWFh4TWVCZ2JSeDNJTXhUdXZMQldPX2x3MVctUk1UZDFsUGl0SUs4WDU4MWtlRWVpeFJjUWVLZ3hJUkRVdEMtWUR4OC0yQkhvR3NPbTdNaTc1LXY3amdmcm0yRnQyNXhhYnVGdDNaWmJfeldVOU4teW1KUDJyUHh4b1VqdnBhN3ZGbHBiaTJQNndidnFwYjBzUFpHNDhvWGfSAdIBQVVfeXFMTmZWS2xFUEN5OEluaGdWRUVEOXhpeHU0Z2RkNFZ2T1I5RGVtSDlEM3NpRXBjVFhmRjRPTi03NHFtMWlEZ1ZjNHEzLXRVTmRHVG1Ua3AwSk9LakVrVTVTbno0TnVxdWU2WDhEODFOOWQ0OENzelc3andOTks4NW55d1l1MEtHd0hoVHJEUDdORHByc3FqaUhPMzQtTVA3WENDRWtLLWZYRGlIeXJ4cmhUcHc4RzQ0WUFlRkhVUEhiclhOd1ZmVnlBOHRuNm9pTFNERlhB?oc=5",
-   "fonte": "Estadão",
-   "quando": 1798732980.0,
-   "categoria": "estado",
-   "fontes": [
-    "Estadão",
-    "Terra"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito",
-    "seguranca"
-   ],
-   "pontos": 8,
-   "hora": "31/12 13:03"
-  },
-  {
-   "titulo": "Com problemas no abastecimento e escassez hídrica, Salto decreta estado de emergência - G1",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmdDSUY4d3hvQmxxR0dGYld1UG1QWjJ2dGp4T042bEpPeWRXYjFTSFZxTGt0cVB5aGZkekZGeWVKX2p1Zy1XTS1vc3pUY3RYX3RzLTI3ZDFjVFN0RE1VRDR4dDFWYWlPdjNCdkZIRkZ3NWVhRGhIVDhVR29tTGctaVg2eWVDSm5nZnlZNURrREZ2TlN5cHdsRUF1TdIBqgFBVV95cUxNdy1sU3dXZnNwRGIwT2F2Z3JCTjdSTHIxdVNxbFpQV3lsNlZOaVJFTVRtdmpXaW92SHExbENpd3AtMUNnUmVPbmp3dHR3UDlib00wVkpFNGRzM2JsU0JsaDdBWjhhTGpIbTJJS0gwZnVjUFNXWjk2SHFXYkFpczZoMjZOQXFZQjZXcW82X2pLRHRwLUlJYTVpMFpXWVVBRUdueGM4MUZyTUt6QQ?oc=5",
-   "fonte": "G1",
-   "quando": 1798745129.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
+    "instagram.com"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "31/12 16:25"
+   "hora": "31/12 16:59"
   },
   {
-   "titulo": "Prefeito Gustavo Martinelli lidera mutirão de limpeza nos bairros de Jundiaí - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdW1PTVBhR2JrZFJjeHhtWi04MWM5Nk5JMWwxM2lJd2VBRk0tNk83VzVjQXYxdWFtTWNjNmFSYVRuVmFfRmQ2RU4tajdGY1hpeHBLX0lVazlYM09zQ1ZXZ2Rrc0dXT3NRZDMtZDhhcVVqQjktQ0lUYlp4QlhRdmp2WTNoSEJ6akJUbDNlall1UTVtSTIyRDFlQlhKWk9Sd0twUzN6N3lVYWtRQQ?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798743895.0,
+   "titulo": "Prefeito Gustavo Martinelli lidera mutirão de limpeza nos bairros de Jundiaí - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcERpQjlQemhKb3N4ZlVoSGQ0cXFRZ1pJZ0dnb2c2LUhqSDNWQm5jTlYtbDU5TUwwOFl1VV9JTUZsNHpvalNKRzZUVWhRX2RYT3ZxN05GQjYxX0czT2E1ak84VHdVNVRfMUMtS2N0Z0ZMRm1SdlZrb0RPVE9xUDI5QV9OWmlIcXViUFYxMUlRLTR1Tjc4OS1JOVRBVmNnemJY?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1798746870.0,
    "categoria": "regiao",
    "fontes": [
-    "JORNAL DA REGIÃO"
+    "Tribuna de Jundiaí"
    ],
    "urgente": false,
    "assuntos": [
     "prefeitura"
    ],
    "pontos": 7,
-   "hora": "31/12 16:04"
-  },
-  {
-   "titulo": "Com R$ 104 bilhões em quatro anos, Governo de SP consolida ciclo histórico de investimentos - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2J4YkJXcjk1ZXdCbVNoRUtVYy1RaGtJYmEzTW50WjJhLVdtVW9rbFVIZHNoV1IzUGllOW5JRmpYWlFNeVZfb1JhdHphQlZNU0NPQndQSUJVS3gwaHNVWHhKSDFVZ1JGbC0yTzRIdTVhY2d2YWdKLThqNXJTYnJLRENlS29Pa3l0Q1JqWWtSTm41OUVmM3oweXVZZlU5c3hCTlJiZjVvZENlNVJHeTNYSkN0LUJrRmlBVng5MHlOY0NNWHhIRVJZ?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1798743244.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Portal VV8",
-    "Tá No Site",
-    "agenciasp.sp.gov.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 15:54"
-  },
-  {
-   "titulo": "PM detém grupo e recupera 4 motos furtadas de pátio em Itupeva - www.band.com.br",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnZmcWpwY0R2bGdWd0hITFpPT1M4MzkxRFhuT0M5emNrMXNLM0J4ZTRsM1pHWUpzZU9ScHV3aDVpRFpiWmo3aFNvd1NvblItYnE0ZFFmeko5QXZVOWRQUjJybThpVmRfMXNlZFhGUUphQ3VoeFFzdzc3cnkzVGRvWTdfWGR5VWJRUzZibC1NbFBnMzFpVFhaSE9FeWlKZ2c?oc=5",
-   "fonte": "www.band.com.br",
-   "quando": 1798741978.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "www.band.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 15:32",
-   "foto": "f50eafdc8a42.jpg",
-   "credito": "Foto: www.band.com.br",
+   "hora": "31/12 16:54",
+   "foto": "d98dd25705eb.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
    "foto_tipo": "materia",
-   "foto_tamanho": "1200x681",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.band.com.br/nacional/sp/pm-detem-grupo-e-recupera-4-motos-furtadas-de-patio-em-itupeva"
+   "foto_tamanho": "1400x930",
+   "foto_qualidade": "hd",
+   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/mutirao-limpeza-bairros-jundiai-gustavo-martinelli/"
   },
   {
-   "titulo": "Salto decreta emergência hídrica e autoriza redução no fornecimento de água - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0pqVHQtNms3cVF1ZE5DUVB4ZWpSa1VWVnU2V3BXR3RXcklmUG5CY3BhaUROSVZ1NzA0U3dtelphby01RENVbFpPbUt5bVRkWlZNaTJ4eTJubVFwNDF6cUdtOVUxMzR6X19ra2JlX0swcThjNXdIZ0ZIOTQ1Sy1fSWZWUmxjUkhLVDVRZWFyS21sZzQxLVRNYWg3eE53VnlSRS13eUtR?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1798741680.0,
+   "titulo": "Ministro do STF anula decisão sobre pagamento de R$ 5,8 milhões no Tribunal de Contas do DF - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnlNTWhRR2lfbzRzd2ZKUF96R2ctZTRBdUpGaWM2SzQ3Mk9YR2ZIUnVBNDJQak9KTU1nZE5WRHVhS1BPRzhkeFFxTlc2c0RHUC13My1uNldBM3NWdXY4WFRjamxHWjFVVVlJVGZ1eU91Nm00S19TZHZOb3k0MlZCSUZTaEtYRGhsSWlUdWZ6YVlGeEdEX0VmaDA2NUxwdXVUVGNtR0MwRjR2T3Rqalc3LVhvVnMxTW15ajM3aXVFNzlCLWg4RnZNaA?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798746754.0,
    "categoria": "regiao",
    "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 7,
-   "hora": "31/12 15:28"
-  },
-  {
-   "titulo": "Influenciador do interior de SP viraliza com metas que vai evitar em 2027 - G1",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbHFEUjZaS0VhVlBWc3FEQUxNSW9sLWNDTmpkc0NHcWRDMlZzQTZpTkdFdWNwdU5TeVhXcDktVjkxTk5MdE1aQkxpZkdNNncwTWpWdXFnRHBWTmxtRTNzV0xTZ3lQMG5WMHhoVHZGQjBPZUVRUnNvRGE1THBtMm5VLXhOTEM2THRNTFV5Q3BxSDI4YzB4dnY0TXpUOTRxbGo2TUV4REJ4NEExY3ZCRmhma0VCMFhWNU5YVlBRWDJRSW44TTVCdmllZjdIc2hEeXd20gHfAUFVX3lxTE5DWlgyOHowT3BTLTVzNFowaHFUWVpaWTNRU2dDYkJndWdraEg0OVZOZk02ZFhFbWw3XzF5UzNxMWQxWFNsS2xtOEdXZjhHRktaTEQ0V1F6TkF3UGZxNHRHa2locHdZWG5FVVZxZlY5Mk92MkVLQ3hRbmZHZkRiMFZrbGZZWkNEZGpmbUxvRGRKUE9ubkVrMnZkYUtxN2liSWtTZkt5SnljWXZjVnFkU2x6aUJtY0tEa0k3dGw3VF9scElLaVR3RzZTeXpwSjhGN1BDTjBSVXRST1R1R3NWNlE?oc=5",
-   "fonte": "G1",
-   "quando": 1798740861.0,
-   "categoria": "regiao",
-   "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 15:14"
-  },
-  {
-   "titulo": "Campinas amplia rede de refúgios climáticos com 13 bebedouros de água gelada em parques e bosques - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNVluZE9abjNmX05wOVFpLTFteWRPR28wN1BreC1yb1lIZHRkMEFGa0F1akk0NzZDZEdMcm9QUzRkODRBak5GODNpcmxpcThONllvX2NNSHZjUEFOSWZCZzBjSFNJZnExQkt5T1dKVXI4d0VpclozRzFDVlM5RHprRWdBUHExNlVlU1VGODJvTDlMaF96UXVhOGoxYjZPQTlXWkNUWFdfdDU1Zw?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798740136.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 7,
-   "hora": "31/12 15:02"
-  },
-  {
-   "titulo": "A Prefeitura de Bagé estabeleceu regras para a identificação e remoção de veículos ...",
-   "link": "https://www.instagram.com/p/DhnvcB0xFCq/",
-   "fonte": "instagram.com",
-   "quando": 1798738797.0,
-   "categoria": "itupeva",
-   "fontes": [
-    "instagram.com"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 14:39"
-  },
-  {
-   "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027 - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWx3U0kteXdQOTFhRXN2OXlWWHJvX2dnYzY0U2tSbGN1TV9RSFZMY0VYalVCQ09RWkpGejUwQXJPWk0zaVJjSy1sRzJiNkNtcG9nMWhoV2ttUm9uWDFYTGFwWEdmcENiUEd6T2pkOFR2RTJYZjNlLXVqaTNJME05VTVZRDlXSXZtMlZULXdjRVJuaEd1dDFPNUdrek5CeUptbFBfSkJWV21fSTNodk10T0pB?oc=5",
-   "fonte": "Estadão",
-   "quando": 1798738707.0,
-   "categoria": "estado",
-   "fontes": [
-    "Estadão",
-    "Terra",
-    "Tribuna do Sertão"
+    "Portal VV8"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 7,
-   "hora": "31/12 14:38"
+   "hora": "31/12 16:52"
   },
   {
-   "titulo": "OPORTUNIDADE DE EMPREGO A Prefeitura de Campo Limpo Paulista, por meio do ... - Facebook",
-   "link": "https://www.facebook.com/100064782334370/posts/oportunidade-de-emprego-a-prefeitura-de-campo-limpo-paulista-por-meio-do-posto-d/1663208909181838/",
+   "titulo": "O prefeito Marcelo de Araújo deixou uma mensagem para a população de Campo Limpo ...",
+   "link": "https://www.facebook.com/100064782334370/videos/o-prefeito-marcelo-de-ara%C3%BAjo-deixou-uma-mensagem-para-a-popula%C3%A7%C3%A3o-de-campo-limpo/1493950236219071/",
    "fonte": "facebook.com",
-   "quando": 1798738702.0,
+   "quando": 1798746691.0,
    "categoria": "regiao",
    "fontes": [
     "facebook.com"
    ],
    "urgente": false,
    "assuntos": [
-    "servico"
+    "prefeitura"
    ],
    "pontos": 7,
-   "hora": "31/12 14:38"
+   "hora": "31/12 16:51",
+   "foto": "e92ae1f10b47.jpg",
+   "credito": "Foto: facebook.com",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1290x2294",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.facebook.com/100064782334370/videos/o-prefeito-marcelo-de-ara%C3%BAjo-deixou-uma-mensagem-para-a-popula%C3%A7%C3%A3o-de-campo-limpo/1493950236219071/"
   },
   {
-   "titulo": "Operação Verão Integrada reduz tempo nas balsas e reforça segurança e saúde no litoral - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSEM1S3lyM3F5UTBIWHhueWxkUGYyLWVaaXZfUlRaZzN4VDZWOWJQVUw5dHlHZHJwOE9DaWVQc2JUZDB4c213Y1JlYi1FOXZRMVVvMFVEems1emZXS2NFRG1lYkVUY0V5RGI2b3Fvd1VkS3NjR1E0S1FXVF95ZmxQVU50NGF5cGtlQ0paQ1FVS2RHYXpaejExS2hVX1hEWkZfRVRiTld6SF85MWdrSnlYY2lVS1BIMXM?oc=5",
+   "titulo": "Lula sanciona lei que eleva prazo de proteção de cultivares de cana-de-açúcar e florestas - redeutv.com.br",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXFvQjFkUFNnV1N6SGU1cV8yX1liRkR0Qm5fTThPdm1FbW00QnRkS2dVNTNpZW1ZR0hSYlplMWs4SGljb1FiWnJHOFk4Z1c5Z2plelVqazBZd1Fsbkl4UEJzeDh0bGctbVk2ZFYzUFNSemxZV0RxY0hXelpHTmEzOVFHMmJOMFBDbG9EVFRLWTN1N25QSDhoazRhaDlYdmlPWUdaeE0xOUdNaFJtenFxNUpR?oc=5",
+   "fonte": "redeutv.com.br",
+   "quando": 1798756200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "redeutv.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 19:30",
+   "foto": "708f0a7a9b80.jpg",
+   "credito": "Foto: redeutv.com.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "640x360",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://redeutv.com.br/lula-sanciona-lei-que-eleva-prazo-de-protecao-de-cultivares-de-cana-de-acucar-e-florestas"
+  },
+  {
+   "titulo": "Turistas deixam a capital e escolhem chácaras no interior para começar 2027 com tranquilidade - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1pVV1NDbEpOb0lKeE5rU2w0clQwZjBlYWEtNUlJZ3otbENYMVE4M24xVXY2bDRTSm9RUDJ3UDRPX28xMnRyTEloS3hHT2NXaGFvdGRXZXk0SUJLUEJQZVRpTjBUY2NaVlRySDEtTkd6cV9yaXJLN3dxUzF2QXBxdFpGQTh4c1ZTdkRIblRqMm9NTHNENExnVGMtWGFna3E3cWlvZEhQME40T05UZl90R0xYbEJHRWxSZ1AxUGRB?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798755360.0,
+   "categoria": "regiao",
+   "fontes": [
+    "TVS+ SBT"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 19:16",
+   "foto": "ae27ca6d46d2.jpg",
+   "credito": "Foto: TVS+ SBT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "800x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.tvsmais.com.br/turistas-deixam-a-capital-e-escolhem-chacaras-no-interior-para-comecar-2027-com-tranquilidade/"
+  },
+  {
+   "titulo": "Benê: cinco lançamentos que devem movimentar o mercado - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1JzYW1BOWFKLTZNeXlxU1RIaWQyTjh3Y1pFeWFRNmtvcGtUMjBBQlEwVjdpN25wU1p3V0ptY1dnSzlnVzR6MXN3THhjRkxHQ3NiY2JaR1FaaEVHQVZ2YWNkZUhIRUNGT2QxdFJFeWtCb1pWZV91V1phODRxdk5sc3pvUXRQOGI5SU5wLUNhQXl4QUxPYjlOdWFvcnZOUU0?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798754634.0,
+   "categoria": "regiao",
+   "fontes": [
+    "TVS+ SBT"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 19:03",
+   "foto": "9eaad9b1fa37.jpg",
+   "credito": "Foto: TVS+ SBT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "700x500",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.tvsmais.com.br/bene-autos-tv-cinco-lancamentos-que-devem-movimentar-o-mercado-em-2027/"
+  },
+  {
+   "titulo": "CPF passa a ser obrigatório para atendimento na rede municipal de saúde de Cajamar - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmVDZmN4Mkh5QVkyOXdNdWNiYmlXVF9POVZNZWM5bDVucU1McDFRTThDYktXS01sVGQxa3BxMW95dHl2NzZYRWUwWURORENfVFpESnNhSUxtM0EySzJpUV90VFRVOVV0U2xqTDBlUzhlZkw4SEwzS0lsLTJWOVRyYmVIclJ6UHZYY3Z2NTd1QmV6dFNsYWNXUFdqYTQ4SmkzdVdz?oc=5",
    "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798738314.0,
+   "quando": 1798754504.0,
    "categoria": "regiao",
    "fontes": [
     "JORNAL DA REGIÃO"
    ],
    "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 7,
-   "hora": "31/12 14:31"
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 19:01",
+   "foto": "014e38fec1f6.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/31/cpf-passa-a-ser-obrigatorio-para-atendimento-na-rede-municipal-de-saude/"
   },
   {
-   "titulo": "Governo de São Paulo monitora abastecimento de água em tempo real e intensifica fiscalização durante feriado de Réveillon - Fato Paulista",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDVmbExQWWl4ZllEZGdyS1U3TjFuckdfdXRtWkFpN3hPOWw5ZElSR3Y0U1NqTW9iS3lOdFQxQVlwelV2MFJNVHZuaEw0WFRrbFltNWhZZGoxalJwbGlPSTZHWXNrcmJUbnM5WElueUxhQS1iRWpiaWpDbVczc3ByWFVvTQ?oc=5",
-   "fonte": "Fato Paulista",
-   "quando": 1798736735.0,
-   "categoria": "estado",
-   "fontes": [
-    "Fato Paulista"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico",
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "31/12 14:05"
-  },
-  {
-   "titulo": "Governo de São Paulo intensifica fiscalização e monitora abastecimento de água em tempo real durante o Réveillon - Jornal Digital da Região Oeste",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVFBwZHNsRElNX0pKZWM0eXZUaktSMWo1RUxfRFVFbjBHa0tZemVVU0k3cjFmRFBpZWJHeEhDQ1V3ZWlyTDhUSWQ0VmR4ajFuWThpOUxITnh1eEdhSktUb1FZLVpvd0lvWXZIalM5czhwVlRzQ3c2V1ZKQkpXNS1FVllaMHlyaGc0U21NbUJuRmRDNzAzTGt4ekZacGJnUmpweFF0amVOcHdycUpWZmtSWWJ1TEVNanRXN0Y5bHpLZkFhc2o1Mk5WaHItSER3amNKWTU2X0poUkF0WFJ2ejNwVVFXYlI5aDNCT3Zn?oc=5",
-   "fonte": "Jornal Digital da Região Oeste",
-   "quando": 1798735380.0,
-   "categoria": "estado",
-   "fontes": [
-    "Jornal Digital da Região Oeste"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico",
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "31/12 13:43"
-  },
-  {
-   "titulo": "Combate às queimadas: Governo Federal anuncia novas medidas para a região oeste do Pará - G1",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeXVJajVwaDJEeEVHYnJQdGZlOGVCYm9TZmk1M1NZZTNsZW1laHlMWnVvT09fYnFERXotaVktZ2hSQlFlNExVNmg4YjlwMFZwWW5iTTNqNVN4R3JfU1IzRVoyYmc3UXF4NExfalBBOGJsVUtIMjc1NXJraEVlYUJUaENRQnF2cDRMUVZkSFBidmFsclpUb3lOeXFJWWctNjFuNUo2LXhrMG1PWmhWLURRNjZxYmtXa0pWcTRiRmFwdWhxOGMyUGpoNG1mampBU2x2OWlHMUhGaW4tU3k2Ty1VWHN4THpmT3JxdXRxLWFvSGpNUWxJRXpkbFBUb09FN2VxLTcydE05X0FpZ9IBmAJBVV95cUxNWGJlV3ZwbmdDbDNKbHI4bVNFdUVVMmpKa3AyZUEzQ1ByUTY2MGw5cElJMERNVlFBQ09MUTNrWXRCMVJiU3plemFHSmYxWUpsZlZodHI5eE1TcDBFc3QybVB5dk5vNWtjS0ZsNE1sVk1rYmlfSFNJSXc5bWxhZGNLc0pybWV1LUdrUzh5Y2FFdHUtWGdUQkhRY1NGc2FGeC1xb1JGRUhYc3BiT1o1R2U4N1Y1YnNkeVI4SXNFeGg3dkFJV0k2R2c3aFhLOWs3aXJlSVVoZFZpRVFIcFh1YUJSb3o0RU5SYXVZdTZBLUhVa0Rfc3A4bDRJXzZNRW5YWUh5SmpGUWhLVm5VWHIxMTFZSW5lSDF4Q2x4?oc=5",
-   "fonte": "G1",
-   "quando": 1798733407.0,
+   "titulo": "Ano novo: Os projetos no Congresso que podem mudar as festas da virada - Congresso em Foco",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXJmRHBHLVhzQ05hakVNZVhsSlBFRllHcGRsZnF3d0pmY1FfOWY4Wko3STA3a2w2aEo3MTN5akcyMjlZZTNkMGJlUWxWYXZud2d0ZV9BWG5OSFEycWlEZHU5Rnl1MDE5cnB2WTBtRjFZY3E4UVo3NmRBMnZOdC03WnktY3FaaVg0bktmZ1ZkQjl2QkFBUlRiQjVxaDhqRkNmdTVSZ2dzX21OMms1ei0tR05mcDBhY2tEUmp3?oc=5",
+   "fonte": "Congresso em Foco",
+   "quando": 1798754400.0,
    "categoria": "brasil",
    "fontes": [
-    "G1"
+    "Congresso em Foco"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
-   "pontos": 7,
-   "hora": "31/12 13:10"
+   "pontos": 5,
+   "hora": "31/12 19:00",
+   "foto": "0579cc40c6cf.jpg",
+   "credito": "Foto: Congresso em Foco",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x628",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.congressoemfoco.com.br/noticia/132874/ano-novo-os-projetos-no-congresso-que-podem-mudar-as-festas-da-virada"
   },
   {
-   "titulo": "Após discussão, enquanto comprava drogas, homem é baleado nas nádegas - Olhar Digital Itupeva",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZTBOWnNnUG5sWWlJQ3I2aUJDbGRlbldMaDNxLTBZRVVFTzlvQ2ZqZktUMUlqV1RqazR3MnhPZmdYaXRQYzI5SF9KZjROMGIzZ281Q29hWm1ETkJoQXp3ZGpPM1phNFEtT2FuVjFuT0MweVNlU2tialpFak5fYWQ5Z3oxdGVXZzZiNDdBanZwT0JzY2ZnX3N2RVpGT0pENXFmYUJhNVZEWjl1b3I0MlJjWDJ3?oc=5",
-   "fonte": "Olhar Digital Itupeva",
-   "quando": 1798731622.0,
-   "categoria": "itupeva",
+   "titulo": "Pix terá desconto automático de impostos em transferências comerciais: veja como vai funcionar o novo sistema - Portal Tempo Novo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmx3OHNheEFUWU45Y2s0cUoya01UdnBwcDZVbmxTREw1MUxER0JVS2x4dU9PRnIyZTVFUnNiVVNJdXVFQndGc2hsamlMRU1HaG5WQ2pBZWppX21jMzdneV9tbnEzQ2x6T082ZEFCelJLU2N2bmNmOHk1Vk9VRzZjS0tTVmw4UkJCcWoxNjZFREJ6VHJ0eDRUOEhEUjF2dFFEZWVKZjdUQ2g?oc=5",
+   "fonte": "Portal Tempo Novo",
+   "quando": 1798754340.0,
+   "categoria": "brasil",
    "fontes": [
-    "Olhar Digital Itupeva"
+    "Portal Tempo Novo"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:59",
+   "foto": "b166938fb748.jpg",
+   "credito": "Foto: Portal Tempo Novo",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.portaltemponovo.com.br/pix-tera-desconto-automatico-de-impostos-em-transferencias-comerciais/"
+  },
+  {
+   "titulo": "Lula anuncia equipe de 41 ministros para quarto mandato com foco anti-impeachment - Jornal Somos",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHlCLXFXQWJXcnZXcHJtdS1JdDQxYVUyU3dCcGk5RmRuaGZWbFpYTzBqVkVwSjVoNjB4OUl3OG1SSEJkMUpBMndWMjZ1b2tmWWVpOWhJTk93eDRFajE0b0lURWlDcjJCcDExRzhwVmlZVHBFQVIzUS1pNElEYnl5WWUtX3VsN2VNUFQ1ZFUtY0RrZkxpQUJucldVS1NLcVplRlo2SDNEejNkQ1l6NF83al92WURyTHNXdFpVU2ZoS0xHWTdFczY1Mnd1anhQeG0w?oc=5",
+   "fonte": "Jornal Somos",
+   "quando": 1798754175.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Jornal Somos"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:56",
+   "foto": "392b221f2b72.jpg",
+   "credito": "Foto: Jornal Somos",
+   "foto_tipo": "materia",
+   "foto_tamanho": "658x475",
+   "foto_qualidade": "baixa",
+   "materia_url": "https://jornalsomos.com.br/categoria/politica/detalhe/lula-anuncia-equipe-de-41-ministros-para-quarto-mandato-com-foco-anti-impeachment"
+  },
+  {
+   "titulo": "Gasolina volta a pagar imposto federal nesta sexta - DF Soberano",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnFCOGNYN3dqVk0wdk5HenhLT3ZyT2xzWDNpdnBLbk5jSml2QXlFRUx1aVQyOWlVblVwdC12aDhMeWtQZGt2MXJJazVBMjFJZ3NBbkNNa185SzdfNWJOaW4ta1J3WkJGZTQ0OUx0WTlPU0YzU19zNXo1RlhNRE9yODRNQklZLUJFNmpUS2l3Z3g2M1dfUVhFbFZpdXFmdll0M1UzSDFndS1KeGRIa0dZSVJ0QzNCUQ?oc=5",
+   "fonte": "DF Soberano",
+   "quando": 1798754040.0,
+   "categoria": "brasil",
+   "fontes": [
+    "DF Soberano"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:54",
+   "foto": "551de100996f.jpg",
+   "credito": "Foto: DF Soberano",
+   "foto_tipo": "materia",
+   "foto_tamanho": "900x506",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.dfsoberano.com.br/noticia/15035/brasilia/brasil/gasolina-volta-a-pagar-imposto-federal-nesta-sexta.html"
+  },
+  {
+   "titulo": "Receita Federal muda regras da redução linear de benefícios tributários e amplia exceções - atlaspublico.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0M5NzU1QlJrUnRMNzVOTWRrcDJpMmlsaWRLc05oME1NdXVfNGxkeHV0WElxQk5NM0wyR0UweFdLd3N6R0RwajhvbFlHU0k4WHBlWExfSHJncWNzSEw2dGVaZjRPOWRFcGhWX3pzUV9lNjhSZWRwdXNFWEZjbDRaMFV3UHdGUF9qeXR2TjNWSkZTbml3LTdYcy1WTzVJNUs4NHNVaUtB?oc=5",
+   "fonte": "atlaspublico.com.br",
+   "quando": 1798752900.0,
+   "categoria": "brasil",
+   "fontes": [
+    "atlaspublico.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:35",
+   "foto": "6e4f38a09d34.jpg",
+   "credito": "Foto: atlaspublico.com.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-reducao-linear-de-beneficios-116560"
+  },
+  {
+   "titulo": "Fazenda e Comitê Gestor do IBS divulgam lista de medicamentos com alíquota zero de CBS e IBS - atlaspublico.com.br",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXlMODhBbzR3MEcxZzdwZVBfeE1UNl8tTG1JR0E4aUVfYWdnMko5UkxYOHFwbGR2RWFzZk90aTg5VGl4OHJqZk40Y0p2S3NLcVlRTU5OTU5PejdvVklXcnZyTl9oNFdfbTE0OWg2VG9UUTQwcWVxQkhZTkt5UzFfcGhYSjE2YnpZYy1KWC1nNDdqU19IMUFn?oc=5",
+   "fonte": "atlaspublico.com.br",
+   "quando": 1798752870.0,
+   "categoria": "brasil",
+   "fontes": [
+    "atlaspublico.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:34"
+  },
+  {
+   "titulo": "JJ: Desoneração da gasolina é prorrogada até 31 de janeiro - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcklZUElTWjIzQ2t1RXZzT1F3QkZyWUx0UUt1MXZwekltUjJ1VUVCZVQtRU1LVkR1NFRXYW02WVZnOC1odHFkZXJkMVBCZDBkX29RajJhd090MjE2RE95dm9BVDBNT01jeFBZeXJOdjdWSk1SbjVPUm5tNV8yZ3k3RjNKbm5rMmx5QWxQVDc0eGVZVTBDOHliaTNyaTlPcGNZOGJQcFB3RFlIcUNZRkhLYXRUaUIzZG8?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1798751707.0,
+   "categoria": "regiao",
+   "fontes": [
+    "sampi.net.br"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 12:40"
+   "pontos": 5,
+   "hora": "31/12 18:15"
   },
   {
-   "titulo": "Itupeva: Parque da Cidade e piscina fecham hoje Quem pensava em aproveitar o ... - Instagram",
-   "link": "https://www.instagram.com/p/DhnYuPvqawM/",
-   "fonte": "instagram.com",
-   "quando": 1798729138.0,
-   "categoria": "itupeva",
+   "titulo": "Adolescente de 14 anos é encontrado com moto furtada e porções de droga em Itapeva - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSE83aFlpS1EtX21yU0k3c2pkTDNLbkdPc2R3VnpCYS02aURLUG1pZldiWUh6ZUNkQUhyTUZsZWhaTlp5RExXNTA0T0l5OE1nbHZkSkFQOWduRXdldlF1OUtNNXAxQnlSNnZFQ3FwandoM1o2X0UwZVVkUkhuT2dZS2RNZFAtN3M4cDZFdHZNQkJpVnNwX0NjVm5TMndBT3hINGlJMkwyeFkyLTBDeTk4?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798751334.0,
+   "categoria": "regiao",
    "fontes": [
-    "instagram.com"
+    "TVS+ SBT"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 11:58",
-   "foto": "73cbe8b396d0.jpg",
-   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1195x1600"
+   "pontos": 5,
+   "hora": "31/12 18:08"
   },
   {
-   "titulo": "Governo Federal anuncia reforço e R$ 100 milhões para combate a incêndios no Pará - G1",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd20yeVd3UnE5OWtsdjFMUlpxUmNCbVZ0cEZnTnBNdEpSMzMxemx2eTdrb05scV9nZGVaTVBYYVFhVFFrdnduN051SlRoX21EdDZLM2R1UXFyaEF6aTA3VEw4Y0F3VnBVaThpZkM3R01yVUxRbjRlemhaV2xYTXNhbWNTRTJrSkoyTzVwcmh2NHk5X1RxZFl1cjRLTjRFek9DWHZZNGpTMWFwU19oY2tYdkRRUDlrN3FBS2ZCc01Pd1gyVk81bElRMVpkeWdxWF9ySHl1OENFdUlhX2dUaFHSAewBQVVfeXFMT05TWEhVWHBnYmwxUTB0UnU1aHFFODVsUWdHcklOQmdkR2ZZNXdqUldwRzBXWW9BUFptNEc1bThzd3pLTFRiZGt2LWd1NlRTemhBRnRJZW1qeHNKaWFZZHAzbHFFbnk2c1BLdC1PdHFyQUZnWUtjd2hvbS1GenMzYl9fNXY1Z2dLNzl0dXZqT1hRVVI1YUU1SUxqU0J6ZlQ5XzMzNEo3bloxNVN4akFvT1hCSjNEcE1KOUQtTGttMldmUllyaFVsRlozSF9KTTFoWmZJcnpHczZXRVlHN0tqSlhhbERuQlhoUzJadUI?oc=5",
-   "fonte": "G1",
-   "quando": 1798726778.0,
-   "categoria": "brasil",
+   "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027 - InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckhTVHRBdjdKRjZJMFdleEdaRDlCeDBWWl8xMHRVNzBjT0E2Ujk1ajQzcndrNmM5TXVUbG43a3g0bXljOE1XVzFmbklsU3R3U2ZnZ201QUlrQk1ISDJlNFpZenpseERSYmZkQnZ6SWsxbFEzWHV0M2Z5QjVhdHE1MDNJZUM2bEJFZ0JXekh1NVBzUmJjSTZIWkhFem5uRDlJOVk5UHhHU0doUdIBrwFBVV95cUxOU1dMZlItN19OZXNMeVBIbDJUUHVsS2hqVkU3amV2UFVFZzV5ak1YRVNadzktZlh3NTBobWFWREVJZU1OWnoyTUJ5alMzUmw1eFFOM29VZ3BaUlhfMXNkX2UwdzhsQU1QeE9QeldVTi1VLUZ2bmEtazg1c1dMZmE4RkVEV0RWREhJcjB4Ui16dkl1TVJaX254OXo4am5nd3FYUlR2ZHUxR1J0V1VTNTM4?oc=5",
+   "fonte": "InfoMoney",
+   "quando": 1798751280.0,
+   "categoria": "estado",
    "fontes": [
-    "G1"
+    "InfoMoney"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
-   "pontos": 7,
-   "hora": "31/12 11:19"
+   "pontos": 5,
+   "hora": "31/12 18:08"
   },
   {
-   "titulo": "Prejuízo! População sofre com os buracos deixados pela cidade na gestão Rogério Cavalin ...",
-   "link": "https://www.instagram.com/reel/DhnUD8KPXyi/",
-   "fonte": "instagram.com",
-   "quando": 1798725929.0,
-   "categoria": "itupeva",
+   "titulo": "Feriado de Ano-Novo em Jundiaí: Museu dos Ferroviários abre, parques fecham e ônibus têm horários especiais - Site GLP4",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2FmODJ2ZV9nU0lpVnRhdFdOX1dIQ2RkMGtTV1BfYzJsZ1M1bGNtSk90eGQ4eEJnMnBzeHBXNXVva2IwWHZ3R2xxWVFOVmlsS1NpdGR4OXdCd29FTURIQkt6ZXhkVDZWenJNMTRWNGo2TmFaX056aVVrSFp5S1Q3OVZDT2szajhhNklRcENHODBaeGFMRWdiSlNvazZWRFRycHh6UDhJZVNiQjBneWlVUFlzNnZST0FtMzJuUkw0c3Rpd3M?oc=5",
+   "fonte": "Site GLP4",
+   "quando": 1798751274.0,
+   "categoria": "regiao",
    "fontes": [
-    "instagram.com"
+    "Site GLP4"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 11:05"
+   "pontos": 5,
+   "hora": "31/12 18:07"
   },
   {
-   "titulo": "MOTORISTAS DISPUTAM VAGA NO MONTE SERRAT DO ANA LUIZA, EM ITUPEVA ... - Instagram",
-   "link": "https://www.instagram.com/reel/DhnUa9dJpAf/",
-   "fonte": "instagram.com",
-   "quando": 1798725916.0,
-   "categoria": "itupeva",
+   "titulo": "Janja anuncia presença de 170 delegações estrangeiras na posse de Lula - Gazeta de Alagoas",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZXBrUmtFT1RLV0IxYzN3RFlmSzk3Mm13ZVhrVlFHejNmOWg1V3hTdUdrMV9lVkNkSWJKeGg1Qk0tcXBxNXQ2dFhqUU5HWUIwOF82YkxjbUJOc1ZjMUh4c0VsZGQwODR2Mmg4aGhQSUtZei1SUVZEUnd2YTFteUpaVE1hSlJUcmI0dzQycXYydTd2aDVhVDdpWVhFbEc5aFhBalVwblFNbE1QdDdRRkVweHFqVklOOEROaU9BRkZVcFdJY01BaU5B0gHPAUFVX3lxTFBPN1NkSmdVLTRCb0ptSTZNX2F2RHRwNDlJZnZHQnBYazNPR29UNS14a2VuMnNRNjNiejNaY1dpNzhnZ0ZrSW12SlVpMUpOaHN4SlVkYzRHR2F5eWxMZzM2SW5TV0JXaGhZQ2dUY2RiVElHZUdyYlZvMWhuaks5SUlMMjQwYjN1QWJkTmJwSUxZNXQ5VWpFSmhLc1hadkVOZXFlckFaVkJZRVFxXzRyV1lHYnRVdUlYczY2R0NNQV95WlBSWkZQVnBKZU15bmktTQ?oc=5",
+   "fonte": "Gazeta de Alagoas",
+   "quando": 1798750662.0,
+   "categoria": "brasil",
    "fontes": [
-    "instagram.com"
+    "Gazeta de Alagoas"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 17:57"
+  },
+  {
+   "titulo": "Ciclone extratropical causa danos em 157 municípios do Rio Grande do Sul - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZEQ0RFc2hQcE4tTEdIa3FEZHBoQVZEdXFiT1FzTUVFei04Vlh5NWxzeE91NGNtTm5KS2JXWDZXQVNMLU9tQTB4ZlBIWU5XVVdoeEcxMWFNMW1wTlRzaHdNeE1LcDZabkk0cFhoak52cTZHX0FOZTlqZDBKZ2g4Zng2OGZ1MkhqYlNONm5YZ1Z1MWRQMXV5MGtaQ1pkYTVMbE8zeEdVdDhKSlpLaHR3WQ?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798749932.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Portal VV8"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 7,
-   "hora": "31/12 11:05"
+   "pontos": 5,
+   "hora": "31/12 17:45"
   },
   {
-   "titulo": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado - G1",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWV9IQWZZMk04T2t2bXFYNFBBbFlJal9Fc1Rsb2R5aUxiZWR4TTVFeEdQSEZXZERBQ0JLRmxKdDVaeFFjWVhUOGNteFc4SUd6XzZLMkpzblFvaWdsZUdmWHR1d2ljV18tT1lSbkZaOExrb09iYWg3NDFXd1hrV2hyNkRlWmRueXBQUnROU21PQ0dpZU90RGwtamYzUlhpa21NT0hydG5jeDFzdUtSdGZTSTkxa3FtN1E4WGpNeXUyS2t5bHFNTmFDTlRaWHBXeFU4TjNzQkJxcUxYdUNYTjBhbzF6LUxXMzZKTmkycVNHUGpxdndKTW5SQnAybnN1Z9IBjAJBVV95cUxOQWR5WkgwNDFtNDdWck9iTlktN0RFRDJBM0lTaGFuNXVvYVExMkVObkN5NGN4M0pubERqUDNlMV9fTEJNREhsOW1GT1YyRXVfNDJWZnBDVDM5TzUtZWhOTXQ3Nks5VjYwa3NXRk5JMGJtMnR5OHhidXVLWk11QVBUWWQ1ODRka2pOLWRZc1R6YjZDcGNVTk5zNk41bWd3U3Vwa3J1TmFIQ29pdVQ2anFveWxBRzRuY1VieE83S1F5c3N2aFFhSm5SeHFXVTdmV0Q2cVRya29mQzA2VzI3Zm5ZeXlJdHRISTZ5QmZZTUtDWnVkdGdpQnZrdXJZT0lvM3hOelpGWnRFSDluN01x?oc=5",
-   "fonte": "G1",
-   "quando": 1798724309.0,
+   "titulo": "VÍDEO: Centrão fica com 11 ministérios de Lula e abandona Bolsonaro - A Gazeta Web",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTnQ4WU11MlNfbzV6amYwdzRGaUVrUENOSDdvYnBydDktdUdtc2M5MjR1V3ZLMVU5NlhyWEtnVE00T3E1dnRQTU5xX0dqMkUyRzBydEtFSE4wak16TkFrSDlxQVZ0bjVHd1gzSmdfcUp3by1oNVZUdkF6VjFuSFgwRVo4YkZIMmR3aXBNb1VfOS1FMGdIUjRkUXhCZ1N1ZTNnN3VzZ19B?oc=5",
+   "fonte": "A Gazeta Web",
+   "quando": 1798749544.0,
    "categoria": "brasil",
    "fontes": [
-    "G1"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "31/12 10:38"
-  },
-  {
-   "titulo": "Força-tarefa do Governo de SP monitora abastecimento de água em tempo real e reforça fiscalização no Réveillon - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2d4aGZUeDNiMUtZdTJrM216Y01QanVKdnBUMUVLRnNrczlyV0djV0l0VGQxLWVsbFAycERXSU1hWS1EbzBVM1pjbEtKUi1lYi1EMFBIdUdZYzVkQTJOUk9oXy1Sa2xhbWJVQWlRcjFfemRfaTdVQ1FYd0ZKdEFyRUhuU3A0MGdDN0F6dDV6MEpnTEtHLThOSlFyTlRWX0Y5MzRTV1VqV2ozcndDb3YtME1PcUYyVkxQX0V5bnlwV1ZUamJPVG04ZUJJd1pndGRkejBFNzZlNWZ3MVNEeFh3VFJXN2FHVllnY05yempB?oc=5",
-   "fonte": "agenciasp.sp.gov.br",
-   "quando": 1798735150.0,
-   "categoria": "estado",
-   "fontes": [
-    "agenciasp.sp.gov.br",
-    "vamos adiante"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 6,
-   "hora": "31/12 13:39"
-  },
-  {
-   "titulo": "Operação Verão Integrada: mobilização do Governo de SP para o fim de ano garante redução de tempo nas balsas, mais segurança e reforço na saúde - agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOV2wzR0lBZlhVWEZ4YjlSWjd3dzljMHJNSlI3bzkyQW5jb3pLVWY4U0pyQVFZOWRxbnZWMXB6S3QxOWJEUTVsQ29CeDZMTEpPTHlpdDZfSF82OHJyRzZ0enFuT2RaOXk3eTZrOHY5YU4wVU1qY1ZqUy1EbkQtckxzYkdNclltWUJJZEh4dUhiR2RJWXRyNWtqc0dfUDBuRXN2UVpmc29Xd0taYTEyS2xOTkFnZzhYTU9QLXdYdVFQN19FMmE4SzAwWFZQSHdXdDktYVptYUVuYkJVZnRHRWdqdl9RaFNEbUhqUUN1MDR0aVdtSWJBdW92MWpxWTVDdFN1OF9Nem15R1dKSDJkVHVQcXZEallnOG8?oc=5",
-   "fonte": "agenciasp.sp.gov.br",
-   "quando": 1798730102.0,
-   "categoria": "estado",
-   "fontes": [
-    "agenciasp.sp.gov.br",
-    "estadomaior.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 6,
-   "hora": "31/12 12:15"
-  },
-  {
-   "titulo": "Moro pode nomear Rosangela, mas STF ainda pode mudar regra - Blog do Esmael",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14dUpxdVhaZnlZdDkzdnFPT3RHU3NDcWlQeVFlZkNISG95cUFWN2JoUHFEaFhGMjRFQTVsRXphbE5Ra3JENVczTFRYOTd1RUgxZ2dKWWRMYWxEU0Fsc0RpQUVCT3dGZ1ZKRFg3anlIY2FWQVVJVHgtV1pPOFI?oc=5",
-   "fonte": "Blog do Esmael",
-   "quando": 1798744658.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Blog do Esmael"
+    "A Gazeta Web"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 16:17"
+   "hora": "31/12 17:39"
   },
   {
-   "titulo": "Governo de São Paulo projeta recorde de R$ 104 bilhões em investimentos até 2026 - Fato Paulista",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzTXc2M1hNQXltdGVhcnB1dUZ6Nm0xdmlJVldMcDBXek9UZ0tmYzF5WVdtREJpUk1QNVdkLXdpZnM3WFFacG1BYXI0Y3E2ajNCdE9qRXZTX01YNU5POW16cjJMa1VoMmhhS1Ztd3h2a0w0LVc5?oc=5",
-   "fonte": "Fato Paulista",
-   "quando": 1798744294.0,
-   "categoria": "estado",
+   "titulo": "Feminicídios caem 38,5% no estado de SP em novembro - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnJNcnc2YjdNNi13S0dOQVNZSl9VVEdzY1hLSGx2YVh2bnpuVURFajFfTFkzVGFYbXNFd1l0VVhUMGlBQnJLeXFjU1VHMVA0Q0dhVFN4T19jY0JxZllfQ0pIbm9lNUZFZGRxM0g5d3JBZExzZ3RDeTdwbVhtbUFiRFV1czhQbUU?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798749103.0,
+   "categoria": "regiao",
    "fontes": [
-    "Fato Paulista"
+    "JORNAL DA REGIÃO"
    ],
    "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
+   "assuntos": [],
    "pontos": 5,
-   "hora": "31/12 16:11"
+   "hora": "31/12 17:31"
   },
   {
-   "titulo": "Janeiro começa com desconto menor no IPVA e energia solar mais cara; veja o que muda no Piauí - Portal O Dia",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV2hsYWhCTFpFeV9xT05EbVFXQTNGMmtSRmxEMEhoamZsSVBNX3MwOU5FNHVwVjhNdWlvcFN3b2RJSEZCQTNOMHVRZVNGR3cwNnRWbWhoVW1MU0J6ZG1fcmZPMGFFazVqSS1lU1dsd1JfUUZQVUc4ZVVrN2VodTk3ZGVLbjBoRUJ1LVRldzhjWGFCLXRvaURnUTJFcC01Z2xjamgtblp6VFlIeWplT0dhLVdRUmRmVEVSSUJPRGlpRXZ5MzZCSi0wWFBrRkxlRlBieWozR1FqTDhRZkFnaEk4bXpR?oc=5",
-   "fonte": "Portal O Dia",
-   "quando": 1798743600.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Portal O Dia"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 5,
-   "hora": "31/12 16:00"
-  },
-  {
-   "titulo": "Lula deixa de fora do governo chapa de ex-ministros que foi para o ‘sacrifício’ em SP - Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRTFaYlRLa2Q3MzVZWnNReTV1TnVrY0JGNHlCVlZVQzQta1htMGU5TjdUQVZpRndMYmg1dTM2elBhTEUzOFEyY2tyS05FTHU4azUycWVqTHN3X0dnNWE2LVJiN29QaHphV2NaZ1BMeVB4Z0dZWERkS2U0US1YQmI3R2JJdkx5NkdRVjk3cVV3bVJOc2RiTnZKRjFLZ0pVNHlYNURGVGV5ZHlNVTJQMjhDT3BfMzJUeGYzOHpLdGhDQ2RSQVAwWThhN2x3azZrdHVIMURLTzRzd9IB5gFBVV95cUxQMXhITVJlREN5VlJXekMwaE9ORndzOWxNS01NVlExQTdQNUlUMF9pRHgwM0ZJZy16alhXeWhRRnlEejkyam1aNGhlcjR4OVBhU2ZoSHlvYkFTLXo3NGJ1d1Q3ODJGUWFMSnRXYjItMWpxWGMyUFV1cXFVVXBER2VkT1NqSlpLaXItLWxLOVhQa2Jsak1BOVBuaE04WTJpMEl2OHozSnhtNFVIMXRQTzZJeGxCaVd2dkFlQktkMWZlVHBFdURSSG11NjNFZjFjc1diQjlQU1NNWGg0VU1TY0VtcTRXXzd4UQ?oc=5",
-   "fonte": "Valor Econômico",
-   "quando": 1798742910.0,
-   "categoria": "estado",
-   "fontes": [
-    "Valor Econômico"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:48"
-  },
-  {
-   "titulo": "Ramuth sanciona orçamento de R$ 411 bilhões para São Paulo em 2027 - Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzlJSkFtZzdJNmIzamYtT1RFakNwa2FFQWhmdGVHYzNxcVhwTEgtOFBtR0xTWkVEN3BfTkFvNUdFRDR2N2ZzdF91b2hvcklDQlNFRUNDS1E1WHVnNTFleS1vWUxxclF0aVU0M3MweTR5XzQxbGU1NGlhLVk2LVNFQnVMMjdQT2dkYl9xRkxmNmdKZXFoaWh3Q3Q1Wjd4R0RrSlBSaTBaeUxWU3RJMlliWTdkZVZOY3FhUjdVVjZZSVRnMTFHSVdrSW5FRnlicjZt?oc=5",
-   "fonte": "Tribuna do Sertão",
-   "quando": 1798742460.0,
-   "categoria": "estado",
-   "fontes": [
-    "Tribuna do Sertão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:41"
-  },
-  {
-   "titulo": "Governo Tarcísio sanciona orçamento de R$ 411,2 bi e prevê R$ 44,7 bi para investir - UOL Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1pfV2RmdkhSMUEweTY3aGQ4Wml4d0l5UVdYaVpPakp0ZFJ5N1pqVGhIcVd6S0RyUXNIYU05WkYwMXNGWU93bUZxMndmZEVheDAtUXp5Q3Bmemo5V2FpMlYtSlhtS0RmRkQ0cjJrZmdVaUE5Q1NOTkdLMmRPSlY3R1RjdFM1TDFHMm9vek10aTRMZ0ZXQ2lkNkx3RVBNNEFoNUVFeVlFbkpuSF9TdzFoNEJpVnFyM1RmX0VOZmRqNUdvblRqTUVIZlRxV3ZmWDYtY0pmcFNzWQ?oc=5",
-   "fonte": "UOL Notícias",
-   "quando": 1798742016.0,
-   "categoria": "estado",
-   "fontes": [
-    "UOL Notícias"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:33"
-  },
-  {
-   "titulo": "Mesmo com o limite salarial imposto pela Constituição, militares das Forças Armadas podem receber valores acima do teto em determinadas situações previstas na legislação brasileira - Revista Sociedade Militar",
-   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPeElwRzZzV09NU3lKUVFMbmtickNrNzZseDFZZjZMVkN2bXM2X2NkUTU4TTlrQ1Q3OWNPQ0M4R3VDb2FjSVFfUmpBeTlTbkZVYk90bGprcy0yMXdub3ZtQUh6OGFDV0xyYzJnQ2VQMGNueEZzeTB0UHA0SVlScXBPdnd0RWxhU09SMFZCV3E4OUhsNVcyZVg2UFJZLUoxaF8wMzI1Ukt3VzFyODVhZU0xcV9EY0RtMVRQVzU3M1ZWNV9oWWtnNW5aOG1OUXBqZWpRa185b2RpQUQySXdQQnMzdnRhRkFoYmVCT3Bsc2FPYjl5eVlGNmxZREVITndKc0I1dnJyakpVdU5vVUh5dDBBZFoyTl9qeTR3ZklZcmYzVG9ZN1I3em5rRDllOWRrU2hWdG5ZdnhsNm90VWs2VFYya09Rd1RVOFFCX01BaWdIZnBpdw?oc=5",
-   "fonte": "Revista Sociedade Militar",
-   "quando": 1798741980.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Revista Sociedade Militar"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:33"
-  },
-  {
-   "titulo": "Fachin defende colegialidade no STF após guerra de liminares - TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXNXZnJ2VVdJd056NjR4S3ZVZHNJeTlzSFNZQ0R4TGVrX0YxUmVGYVdjdXFrNmZ4bXBtR185M2J5Q3BVaVQxSjRvZjRIMFhXLVRWNVl5MzZ5QWNVakFJQ2ZRWmJiQmNEcHVvSE4xXzRzRV9jNEsyMW5tX1U4S01URU5uekpsOW9YRFpfN2tsa0FUNmEzN3p6SnU4ckphYkZ5YnhQRGV3M1AxNWdXc0NsUA?oc=5",
-   "fonte": "TV Sim Brasil",
-   "quando": 1798741587.0,
-   "categoria": "brasil",
-   "fontes": [
-    "TV Sim Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:26"
-  },
-  {
-   "titulo": "Decisão de Moraes que mantém pena de Bolsonaro dá fôlego a Rogério Marinho e Tereza, e complica reeleição de Alcolumbre na disputa pelo Senado - Blog do BG",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ0RhQVZPTVNRUldpQXQ1OW90WUF4NmtqNTFtU3JXSFNmMmNFcGliMzBnMjNqa0RKalQzVFpEMHhMUUY1R1M4ZHVJWFQ3WkpNVzRpMEhBb2VaWFN5dWR0YTljdnpmcWM0d29yZGNvN1RMUVZ3UWxoQkZQS05KdjlTT2t0ajhkUVJrdnJkR1c5TGJ0VThockN2MDJRNEhhYVQ1VHV3Z2N0QU5Rb0l1R0QwdGlGalZaei04OEVmazFadVBCTUZWV251UklMWmJtNjA3ODM5RVdaeDA4MFFKRmZ5ZVRzN2llSTdFeFVvMDFJdU5BNTcwMGRYN091OWNJQzA?oc=5",
-   "fonte": "Blog do BG",
-   "quando": 1798741495.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Blog do BG"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:24"
-  },
-  {
-   "titulo": "Lula anuncia 21 ministros e completa equipe de 2027 - Portal Terra da Luz",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFFteGdjMU5KZkZZY1NablJXX2VMNV9LQ0poSTRCYW9wOFJIcXJtZS0wcl9iY012TjZnWWNudHhteS12Z3N3WUNvOEVpa0V2SzV2MFAwVjhjVDc4YndNc1RnNlF5MmxISVUtUVpJaHMtNjhiZmdFUlB6azhDakl2MHhfbnlRZzN1ckt5Z1A4MjdYdVpwSV9UTEgybDNnRmRQcEJaQzRR?oc=5",
-   "fonte": "Portal Terra da Luz",
-   "quando": 1798741350.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Portal Terra da Luz"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:22"
-  },
-  {
-   "titulo": "Desconto no imposto da gasolina cai para R$ 0,79 por litro e vale até 31 de janeiro - Agora RN",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xZ1AtYlJhZ0pPT2daeTlsbFpNb3FxbGJSS0pDb3RRUzZIRGlHY1lCQ2d2VTV6RWN3VkV0RV9nSWJnLThTdkg1N3B6NVhPbklrMkFaRFZYX18xZmVwSnVqbE1WSklMc0o4dDdoZWdFQzg0RVVKUHZpbA?oc=5",
-   "fonte": "Agora RN",
-   "quando": 1798741260.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Agora RN"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:21"
-  },
-  {
-   "titulo": "Governo e estados instalam comitê nacional para uniformizar regras da reforma tributária - DComercio",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnBDQ2dDV3dyUW0taHZtN1dIZ0NxS2poUjRXZ0FWYWJkZHhUcTNvRldzZDllN19xLVRZVWVDMEZDakFuOWNIMTA2cjkwTWNSQjZRcVN4T3FJWEpDNnlrNWNlQk5RWVU1QnZhbFVjeDZwQVJJOW1fdXczbnRuVUczeUg1UzVuS1RicXYtOTFxY1V5R2tMOE9teDVjS2ZmR2dRY29heDRGSTI3SWQtMmVlYXpCamN6OUV5WVRRdEtwekU2WjdQT0NiV0t3?oc=5",
-   "fonte": "DComercio",
-   "quando": 1798740000.0,
-   "categoria": "brasil",
-   "fontes": [
-    "DComercio"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 15:00"
-  },
-  {
-   "titulo": "Governo de SP autoriza uso de climatizadores em hospitais devido a onda de calor - CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzdUVmoyaUt3RTFEMGhpNFM3LWtNU0QwUkw3LUdkR2pvZXlhTlJpanM0dDZvcXFNak10ZGI1YTRaYkZOM3pSSkhVN1Jxc2xMZXNRTHJJMWNxQzRKNFE1LTB0d0pITmo3WjVQWFB5M2xMS1d2enA1aEFDY05iSGpzbEdhQUpieWpDblBCVDAyRWhDX2paOUpGMlByWTNRRDlPcDhud1dvQkI1M0ZxbkZKNVpqUWQ2OXRIRGEzODFZWlFNRkU4MENCazlR?oc=5",
-   "fonte": "CNN Brasil",
-   "quando": 1798739804.0,
-   "categoria": "estado",
-   "fontes": [
-    "CNN Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:56"
-  },
-  {
-   "titulo": "Ataque a Cuba é oitava operação militar do governo Trump; relembre - Estadão",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0N0c3RYX2QzZHhOaDNVX3lnMzNQZGh4bm5wWkIxeGdHLWRDNlRpNnprTTdpWS0tRDZqLWxYdnR6TkpxeFF2SFdEM09iaVJ1d3hQRXlZNVFxbGtzbGxseFlSZmFSbUdCeTEyZml3QXU4MV8zM0FwSXJ3Ujl0WVBNZGZmT3ktV0RnZ0dZUGFaVlRyMnJ1cHVGZXFhbWd4VDRNQm9TdGVVYkwzX0F3Zzg5WGsxTk5kQQ?oc=5",
-   "fonte": "Estadão",
-   "quando": 1798739755.0,
-   "categoria": "estado",
-   "fontes": [
-    "Estadão"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:55"
-  },
-  {
-   "titulo": "Governo estende alívio na gasolina até janeiro, mas imposto sobe R$ 0,10 por litro - Goiás 246",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRHdOeGNKNUFiWWRpOG56dl93bnFweVNBVEl6bGI4NWJXVk9Kc0VLdE5XYnN4Nkp6Y1Jja3F6UnU5NXVqV0x4N2JBX0RueUVnVGllaHpMazFvYU1BX2pqbWdSV19PSDBMWUp0MVNsRy1QcjBqRDhOaVN4Q2l0d3ZxQ3lBUXVPTXU2ZG9nTERmRlZyazZQVzFzVGNsbFF3NU1RZ2oyaG10Q3FXSmxpS1NPR2RJUG1ZVXh5Zy1LeHJHZ1lMaVJCMXU5QVljU29CcG5rc1gyd0F2dWdGQ1k0ZFl1Mg?oc=5",
-   "fonte": "Goiás 246",
-   "quando": 1798739340.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Goiás 246"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:49"
-  },
-  {
-   "titulo": "Lula sanciona lei que cria taxa de até 3% sobre faturamento do streaming no Brasil - Goiás 246",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaWdXWGdFM2Q3Vjg2ZDJEdWZCc25NcGZFTDkwbTNZd0VrOGxKS1N5eEY3c05vQ1lUVG9sUFBpWEdkMTdJcE0tb3RHdXJaU3hzLVJ6V3dEcl9vWEVYS3FMb3h0X2hYR1lSSkxRM2xrQl8wakY5ejI4dDNtVUdXMGFRNDUzVks0WFlwc3BUZDUtRVBBRFRleThjcTVRSzE5S1liTDgtdktDaHpFOE1FMVdXU0RGUnkxV2ZfdVZKRTk5MzhYR0lkSG9SUEtEQ3llandkWmZHNlVGMW55YU5HQ0Z0Z1BR?oc=5",
-   "fonte": "Goiás 246",
-   "quando": 1798739340.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Goiás 246"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:49"
-  },
-  {
-   "titulo": "Governo reduz desoneração da gasolina e pode elevar os custos das empresas - Economic News Brasil",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cnViYnBsZDlsNEtZNS12c1VqOWg3cHZ1RzNEYWRONnNBX0FmS0dZbEtrVHhCUUFBcWpFcW9iY1RSaWNtYkVKblJTYXdUY0pjY01jYVpvcm9Td09BWklmZ3hzSWstYTNPd1pJWk9ONVVtVnVVR1BjSw?oc=5",
-   "fonte": "Economic News Brasil",
-   "quando": 1798738200.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Economic News Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:30"
-  },
-  {
-   "titulo": "Quem são os 41 ministros do governo Lula IV? Veja perfis, partidos e orçamento - FiiBrasil",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tb2JxSkdqZG1Ra3p0S0czbGxFMVNNSGJkX25yamtfcmM3ejRiR3VQT0hzOWFLcjNuSk1lUVhBRXU4RnNyUV9xaklRajB2MjlEeDExZXpoLUIzQlhSWHo3ZDJmNlV3dw?oc=5",
-   "fonte": "FiiBrasil",
-   "quando": 1798738018.0,
-   "categoria": "estado",
-   "fontes": [
-    "FiiBrasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:26"
-  },
-  {
-   "titulo": "Congresso aprova corte de R$1,6 bilhão em transferências a Municípios - Jornal Extra Alagoas",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3JyaUg0V1h5d3NhVXN6eGZ4elpoT1dXNDJkVHpKTmx0b2VBbHpKeDVyVDJaUlpkcFZCZmhLT3c1U0pxanlSY2tqa3JKdkZvdHI2VVdvMDJURTZvRHctTjN4alV4VjJDczBKVGRrcWZuZWZicjQxQkJjbkh0M1F1ckM5ZTIzSFF6ZTBjYXVFTGJBWUlPZks3X0pJMThrWWg4RkR0SktlX242LTlJVEtUMmxfUU80OU1rOWYxc0IzaGlBR2wx?oc=5",
-   "fonte": "Jornal Extra Alagoas",
-   "quando": 1798737540.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Jornal Extra Alagoas"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:19"
-  },
-  {
-   "titulo": "Aeronáutica não pode restringir ingresso de mulheres, decide STF - Jurinews",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVp2a0ZkV3VMWDM2a2M4S3pjaElEM3NvN3dfdVhXbC0zdVJPVTRtLUFJSEd4OEk0SUJySEs3eVlNWlBVcUFLSzdfR1p5dzNqbFdhbjd2ZHFtaWJyQlpUN3MxRW1KV3h1VzMtNG5CUE5OUUFsZU0yQXFhRm5feUQ3LU9VZEwtaXZmUGlaVmFjVmNXYVY0OEMxQUt5Zm5WYVNlZUE?oc=5",
-   "fonte": "Jurinews",
-   "quando": 1798737000.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Jurinews"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:10"
-  },
-  {
-   "titulo": "Secretaria de Estado da Saúde libera mais 200 frascos de vacina contra a mpox para a capital paulista - 96FM Bauru",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVDNBUnUyZTh4N3lEeWREa2VXeVhrR014aXhzd3pRU2E2czZaUldqaXh5dnhJbE01RFV6SGJSTXRMbzBINjdac21TcFd5LXpVaUVhUWNtWmpmMnJ1dDFFYTlZV0xFdGRUZW5oR2hjX1I2a2dJaGluZV8tZi1SODd4RHlCc3Rkak9NRG45UnN2T0xDeU14NmRVQmNiUlE0UzZHUDdIU2Frd1UwaXFiSHA4eFVqR05JYVdRdU95Z1ZBUzVKUElN?oc=5",
-   "fonte": "96FM Bauru",
-   "quando": 1798736400.0,
-   "categoria": "estado",
-   "fontes": [
-    "96FM Bauru"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "servico"
-   ],
-   "pontos": 5,
-   "hora": "31/12 14:00"
-  },
-  {
-   "titulo": "Lula anuncia os últimos 21 ministros e completa a equipe do novo governo - Folha MS",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZWJEX2pOS2d4a2JIWU9zWWpwSndIT2s4dVVhUEhjQUkxQnVramp0WVV2RmlacnNBVnlFcGFCZjJRdkNXMGc5NGR6aDBTd0xxQ0JyczQxd0k0UTdLR1VRaWFnak51a2pwblRNTmxBQndDTVp3UWpYUWQ2OVdsbEdybg?oc=5",
+   "titulo": "Desconto nos impostos sobre a gasolina cai 10 centavos por litro nesta sexta - Folha MS",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWU8zS2xsa25ZdjdOalhyYjI4bXNvRG1lUktUTWFJUHR2RjlmZ1Z2N0NuMXJTQkVLNG9ZMjVnNGVON2lNalR1SjZOUXU4RXJaZWFvT1VDa3hOY3hmQWdDZWlITU1lR2M0S1BTN0tMRW1JZVcxTXBmNlZRZkM3MWxLbnE3UUdGclVsOTdSek1uUQ?oc=5",
    "fonte": "Folha MS",
-   "quando": 1798736400.0,
+   "quando": 1798749000.0,
    "categoria": "brasil",
    "fontes": [
     "Folha MS"
@@ -1141,55 +660,201 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 14:00"
+   "hora": "31/12 17:30"
   },
   {
-   "titulo": "Rota Sorocabana terá seis novos pedágios eletrônicos a partir desta sexta-feira (1º) - Zero Hora Digital",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQREEwSUFnVDhuc2R0MWFlRHNFUjV3ZFlrRGZpVU9yMVlCYjJ5Q25obXYtem5NY3BhMEtNNkRJZFFKN2ZmOWsyWF8wREhuUHFpbHZCWXEtSTV3QTBVWjRiNndCYkMtZXZjcUI1NktucEYtblR1QWc4NTRIeW5fdDlFN3Q5a0tRQklMZGNTRjd6MENWakNHZ19qcWw5RGhKN01tYjZPRjlzRTg?oc=5",
-   "fonte": "Zero Hora Digital",
-   "quando": 1798736001.0,
+   "titulo": "Governo reduz desconto do imposto e gasolina pode subir já no Ano-Novo - Folha do ES",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVklqbU92aXczNk5McUZiTjlLVmdlNkczSldILXJlRFp5WHB3RzhJd3dVWUNHMkJMTkQ5NHBTOHRlS3ZQUUxNT1paOXBneERCeHhXV1BvaUdPN0dEaGNWQUtOQTUwOFJ6UmMwSS12UHZveldXTnV5VXhwUlM3YzAyZkw2ZVVHOGxiRS1aMzFHME1kWDd1djUzRQ?oc=5",
+   "fonte": "Folha do ES",
+   "quando": 1798748096.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Folha do ES"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 17:14"
+  },
+  {
+   "titulo": "Brasileira de 22 anos é encontrada morta em apartamento na Itália - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbC01elQ4cWNaREJLTnNhajFCWmFGaERCazAyXzk5bzV6elpMbmsyS0lpQkdhaFd1cWUyakxHd0NBMVdxOWMtZ25ueGtpYVF5dnFSWm5uX3k4RlVIVTFRRkJQN252bk80SEJqbnU1bldSYjFqMWc0cFdDNE5iZzBsbDUxSGVKOGlGOTJHcnRScUtsZHFDNW1XZnJhTVRfMWVhdExlV0I4TQ?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798747834.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Portal VV8"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 17:10"
+  },
+  {
+   "titulo": "Lula anuncia novos nomes e completa os 41 ministérios de seu governo - MRNews",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWt5WlV0bC1XX2dNaF94bW1sLXBQWF8wMHNDYmZULW0xRjJlb1VYUVlscExjeXBENElsVFhiZ1VtSkZZbnhmbEFKbmVqMFBqaHczVzh0MVQxX1o3U1FsY1VVWjd3b1ZoLVRmeXBPLWQxNEdyN3pjSS1yaUd3MnhvWTJkSldaaWRkb21pQXdwZ3U2SlRwZEFCMDl5THJ1TVVjUWNyTmpjMWhUM0pYanRhX0Fn?oc=5",
+   "fonte": "MRNews",
+   "quando": 1798747692.0,
+   "categoria": "brasil",
+   "fontes": [
+    "MRNews"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 17:08"
+  },
+  {
+   "titulo": "Supremo em guerra: O ano em que ministros entraram em rota de colisão - Congresso em Foco",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaG5yZjc4Y2J4RWFSRHJ6Q052aXVqQXI5SC1YSGlDckRaQ1hlU0xFai1IQ3NPN3pPT3J6Ui1YSDVGcUxfa3pQSElqOXJnTmFUUmpLVlBETG5mLVNYcjQxSzc3Q1Ftd1ExVkhiZnVINVVfSUZQX1FQWnZxemxWOTRxLUN3c3FuR2UwYUE3QkMtNS01M3pZZXRvajRWdHRpOVppTHdCaGZZZDR5UEQ5eXZheEgteElrMFlNc2c?oc=5",
+   "fonte": "Congresso em Foco",
+   "quando": 1798747200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Congresso em Foco"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 17:00"
+  },
+  {
+   "titulo": "Mais um abuso de Moraes evidencia necessidade de eleger Rogério Marinho presidente do Senado. Veja. - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42TzhabEp3UXRIbHU5c3YyZTRXU2NtNk1mRkdVR2NleWg4M2pTckQwVjBsRzRWLWVodmxvOWk3emFCSFR5WmJHamhNREhlVFZtT01SQ3JB?oc=5",
+   "fonte": "Instagram",
+   "quando": 1798746917.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 16:55"
+  },
+  {
+   "titulo": "Sol ou chuva? Como será o primeiro fim de semana de 2027 em SP - Diário do Centro do Mundo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOekNpLU9iUDRCWnBvVXV4cnVBbVo2YkRmeVNPTTQzVlAyc3pRcWxMOTJQVW9Kc2RyaXJNbjI2bmpQSmJTVHpDUjc1Ukh3T2dwb2NITG1aQUZjbTZMWUlnNVFicUxNR09nOGNXbWd2WWFkNEJJejFIY1EydHpCT2UyOExwNXNMUXhRYjIxTjVobjF6aUhrWkUxdmlhdXcyeHVodzd4NnhpVXNVY0d3YU9WRVhpWQ?oc=5",
+   "fonte": "Diário do Centro do Mundo",
+   "quando": 1798746382.0,
    "categoria": "estado",
    "fontes": [
-    "Zero Hora Digital"
+    "Diário do Centro do Mundo"
    ],
    "urgente": false,
    "assuntos": [
-    "transito"
+    "clima"
    ],
    "pontos": 5,
-   "hora": "31/12 13:53"
+   "hora": "31/12 16:46"
   },
   {
-   "titulo": "Deputado critica decisão do STF que mantém pena de Bolsonaro - Diário do Estado",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGY4R3B0RzFHU1AwcUNxdV8zelJmWldiZS1jemlGVUx5VWdpVGZBb3RUNXU5LU9fU19HVjU1RV83TFpGUGJ4WURscGo3LThra1ZldDA0aFBhVVVGeDBWRjNCWUhORTNQem5kQkhTNjZMN0d2SmxfbFhGQkhDMUVpeE9iN25jcm9HXzhEdzdBeldLZ1NyRWMwSA?oc=5",
-   "fonte": "Diário do Estado",
-   "quando": 1798735877.0,
-   "categoria": "brasil",
+   "titulo": "Veja quem são os 41 ministros do governo Lula; são 10 mulheres e 31 homens - Portal Piauí Hoje",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmxZd0pnTzVUMmJkVkpRQS1fQmVCLUlnalU3TkVobmtYLUhHVk8xaFJJSWpWNHV5V1hBYTlyZWNaWWlCSjVwd3NzZldVbjRJeHVzd2Y5eVFTQ0Y0bmtTOUg2cmU5OUlNUGFaQVRESlo1SjVOYlhOcGdCbGE0bnBqOUxyeXVYNlNyWnAwNFAyTUJsd05HUnNfVlpVc2RZR2drRTJsbUJoXzNZbEdXdFU3aHB5RmV4T3NhbjBUdWhsUklOdnfSAcgBQVVfeXFMTkh0dWVHUEI2a0RFalY2Z2dMVUpTNmRjd2swYXltUEtNMTJQLUpiOUZHWjJUeURDMXRDQjdSU0p5VkhGQUJzMVBnX28tUHBFMVdyQjQ3Zzd2ZktkQWdRbDhtRWJwdm9MSG13RGllZUFpMXZfSENlOWt4em9Ydk5jZ2lXVWF3dkhUeUlwTTFSQlBaMmM3Y1h0bUtRWmNVZUxRS0x3RGZ2d1dsQ3hxNlNOdDIxaHV0WGFpWHJsX0NXNXlpVWxDTmRhR18?oc=5",
+   "fonte": "Portal Piauí Hoje",
+   "quando": 1798746120.0,
+   "categoria": "estado",
    "fontes": [
-    "Diário do Estado"
+    "Portal Piauí Hoje"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 13:51"
+   "hora": "31/12 16:42"
   },
   {
-   "titulo": "Reforma tributária começa em março de 2027 e prevê isenção de impostos para cesta básica - BNews RN",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObE9JREVaUjJKbFhwN3djUmZlMGtBNTZnX0pYXzJKZ2huMGUwV1dycnBKWi1qOVZWb1Roc3RTV18wcFRpVzhsSWhFSk9CdmtGeUdjUWQ3empnZnhwZWdycmdEZ3R6Q0o2N1pYV0w1SlJLcjEyWTg3WFc5WnJ1V0d0OGJpZE9wcHZtOHU3NXFlRW9wSnhZQ2QwcUhNWlJHMS1pWHlYTUtscERmcDlIQW5pclZxTEhiQ2JYZmtGV29DWThya3d4Y1dOY3VZYkdOczJM0gHWAUFVX3lxTE04RG8ySURpQ2pKZk9HY2VRWTROdzdGUko2OFo0dmdCaUpxYmFtdmtkcUhCZURmUERwQnpMZ0JScFNzX0NZQnlheU1WUlNxcGZiM0ctdGEtVkY0MzM0SlZDRC04SzZqaVhPYzVGYk5zQ2R2d2d4WWQxbDhudHdhaDQxRlZnUzJFVURhbXl0eG53cXItVWdZS2JrNFhydWY0R296dUFDelBpQnNvOElqQldQUDJsTG5SWi0yY0hZQXFuZGdhWUQwMi1Tek1jbXMzT09MbVIwc1E?oc=5",
-   "fonte": "BNews RN",
-   "quando": 1798735769.0,
-   "categoria": "brasil",
+   "titulo": "GCM encontra depósito de drogas enterradas em área de mata em Sorocaba - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFo5empYR0NfdEZsY2pSM0JhMVI0RlRqS1MtcXRwUjNiTU9IZkxCWmY4RnpsdDltcHVIdllHZHdJTF8tNHB0UlhadnRTb1QyZnZYb0NxQWxjOWFHYUdWanZYeXJNTXpFa2xjcU1QUzJlTEVCcVZLeThtZmhMRlRmYWpnSi1PWGdxUVRTbUtsMGF5aW8zQ0JNRXBHMEVCODg?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798745880.0,
+   "categoria": "regiao",
    "fontes": [
-    "BNews RN"
+    "TVS+ SBT"
    ],
    "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
+   "assuntos": [],
    "pontos": 5,
-   "hora": "31/12 13:49"
+   "hora": "31/12 16:38"
+  },
+  {
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmRUVWY4Wlhqd1lrQkEtQzhoMEU4QkJjUTltd3hERndCcnlsdjItQUMwY1Q1eF9raHJHbEh1RmxYY0hYRUJOLUpUR01yZlJZTHUxUjRKa2N4eTh6X3FiVjhvYkxTYS1odnQ0QS02RDV6dFNPTW0wMXh4YmtsNlV0WWlpNWxnb3Qybklpb2w2ekJhVHJ0Umd1dXJzdlJNYjM4Y3JuODNkeXg?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798745765.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Portal VV8"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 16:36"
+  },
+  {
+   "titulo": "Infraestrutura de irrigação do Governo do Estado injetou R$ 2,3 bilhões na economia sergipana em quatro anos - TVC BRASIL DE NOTICIAS",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSzNFVHptZ1FWRm5HQkdRUkhRWTBBOFBkY3F0MmFSLWY1alFCZzY2VFFBVF9KaUowaHpqOE5kNlJadEtmWUp0X3hzYVNlS0ZnLTdGR09jVWEwTi1zdHBYX21FbnRUQ2tYNXFhOFBjU0h1WWhpX3Y5Zlc5dzh6T05JMnhTR0QxZGFETFNtSTVHbUNFUEdHd0ZZTjl2ckJRX2JHMlVXLXdWTjhiZ2FBRGxmbTllMjE0Q0Mzczk0S05aN2tpMmVWNWxmQ2ZERTFNXzlTMjc2ZlNaSlR4VWtxRi13?oc=5",
+   "fonte": "TVC BRASIL DE NOTICIAS",
+   "quando": 1798754947.0,
+   "categoria": "estado",
+   "fontes": [
+    "TVC BRASIL DE NOTICIAS"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 3,
+   "hora": "31/12 19:09"
+  },
+  {
+   "titulo": "Emgetis avança na modernização do correio eletrônico do Governo de Sergipe com mais de 2.800 contas migradas em 2026 - REDE BRASIL DE TELEVISÃO",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOHpGQ2Fnbmg3ZXB1bVJvUEJDaWZGY192RTNVSndnV1A3U0p1Ri1zenFzOEtxeUItSUp5dzVZUktST0FrN3AwdnppSDJnZWZCMUVOVW5ScVpUQ1FkckJPUnR5cmFhMllQdFlVOGg0MDd1WjZObTV3YVhDSFFPV2pDbVZETjkzWlhOTVNtZEd0UkxRSlJsQ0c0ZTlMTVo1N0g3ajdxdFFUVDlZZ185bG5icWIyWDNnWWxhZXJqZEJocEtZSjVmbnlITmRzcUtnLXNUOUJta082amVZYXcwWGxzR3hjMXE?oc=5",
+   "fonte": "REDE BRASIL DE TELEVISÃO",
+   "quando": 1798749009.0,
+   "categoria": "estado",
+   "fontes": [
+    "REDE BRASIL DE TELEVISÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 3,
+   "hora": "31/12 17:30"
+  },
+  {
+   "titulo": "Governo da Bahia amplia investimentos em mobilidade e avança na integração dos transportes no estado - REDE BRASIL DE TELEVISÃO",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2F4aF9OX3FDTVpPQi15dVFLVkZwTHpiUjRwUXJXeFIxRzV0TktUZ1NvSVUtNnF6b3FpbW5PWDZyX1d5TmwxY25DOC1nczVYZ0s2YV9FNDRiSmU0c0c1TzNpY29teWFfSmZPYm93bmJWNjlYZWVJYWc3UVRwSEJJaTh3OENVTVFmb0NlLWdRcG0tSlNFaGRTR015djBIUDRsalNYUlpwSWdCaXZZX1Noc0dWTWlrZk8yQUZNYmdUWmUyV1hSdGsxS2dObHRaY3M?oc=5",
+   "fonte": "REDE BRASIL DE TELEVISÃO",
+   "quando": 1798746370.0,
+   "categoria": "estado",
+   "fontes": [
+    "REDE BRASIL DE TELEVISÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 3,
+   "hora": "31/12 16:46"
+  },
+  {
+   "titulo": "Governo de Sergipe amplia estrutura da Perícia Criminal com R$ 3,3 milhões em investimentos - REDE BRASIL DE TELEVISÃO",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWJzQVR4RjlFUnhGaEowcmIzeDhaYTJ6VHZBdXpnb2lZTVFLUVJyZmhvN3JPcDhVc0FtZmVtbk5LQldYUHQ5MXNjX1ZFaTlIQ2M1SlJBMFBHVjBnMENyYjl3YlRZcXhpdldORmE5eVJ1NThJckJybnM0MUpTcktPZUdldEp0U09UOGJjVTRHUjk2MHNqMF8yZXdmSngtTWl6Wk5lci1PTHNUTHBTaVZWcThsMWZWVHRLTmltM191SVdFdw?oc=5",
+   "fonte": "REDE BRASIL DE TELEVISÃO",
+   "quando": 1798745717.0,
+   "categoria": "estado",
+   "fontes": [
+    "REDE BRASIL DE TELEVISÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 3,
+   "hora": "31/12 16:35"
   }
  ]
 }
