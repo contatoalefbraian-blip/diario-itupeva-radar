@@ -293,3 +293,4 @@
 | 31/12 | 08h54 | Enquete: melhor prefeito de Itupeva (Política) | Pedido do Alef | Reprodução (enviadas pelo Alef) | aprovado por Alef |
 | 2026-12-31 | 12h | PM detém sete envolvidos em furto e recupera quatro motocicletas em Itupeva (Itupeva, polícia) | Polícia Militar do Estado de São Paulo (lista do Diário; radar e 1 busca, site fora da rede; texto atribuído à PM) | Foto: Polícia Militar do Estado de São Paulo (hd 1600x1000, motos desmontadas; recorte tirou mão de pessoa na borda) | na fila, aprovado pelo Peter. Edith: aprovada (suspeitos como "suspeitos", sem nomes, adolescentes sem identificação). Pendência para o Visão: encaminhamento dos adolescentes |
 | 31/12 | 14h00 | Coleta de lixo em 31/12 e 1º/1 (Itupeva) | Prefeitura, IA Notícias | Tribuna de Jundiaí | aprovado por Alef |
+| 31/12 | 15h35 | Nikolas Ferreira anuncia filho (Geral) | ABCD Jornal, Pleno.News | Reprodução / redes sociais | aprovado por Alef |
