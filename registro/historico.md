@@ -295,3 +295,4 @@
 | 31/12 | 14h00 | Coleta de lixo em 31/12 e 1º/1 (Itupeva) | Prefeitura, IA Notícias | Tribuna de Jundiaí | aprovado por Alef |
 | 31/12 | 15h35 | Nikolas Ferreira anuncia filho (Geral) | ABCD Jornal, Pleno.News | Reprodução / redes sociais | aprovado por Alef |
 | 2026-12-31 | 18h | Hotéis de Itupeva registram lotação máxima; turismo de verão deve movimentar R$ 45 bi em SP (Itupeva, turismo/serviço) | g1 Sorocaba e Jundiaí (lista do Diário; radar, site fora da rede; 1 busca confirmou só a projeção de verão de R$ 45 bi, texto limitado ao título e atribuído ao g1) | Foto: g1 (hd 1280x720, piscina de hotel com banhistas ao fundo, rostos pequenos, sem menor em destaque; arte do TV mantida) | na fila, aprovado pelo Peter. Edith: aprovada (atribuído à fonte, sem nomes). Pendência para o Visão: conferir detalhes da reportagem (quais hotéis, ocupação) |
+| 31/12 | 21h00 | Mensagem de Feliz Ano Novo (Institucional) | - | Arte própria | na fila, aprovado por Alef |
