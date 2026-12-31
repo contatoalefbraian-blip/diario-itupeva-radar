@@ -96,6 +96,8 @@ Todo post aprovado pelo Peter vira também matéria do site diariodeitupeva.com.
 - Post barrado, pauta de política de Itupeva ou polêmica que foi para o Alef: não grave a matéria do site. Ela só entra depois do "aprovado" do Alef, com o horário em que ele aprovar.
 - O GitHub do site traz a matéria e publica no horário. Não mexa no repositório do site.
 
+- **Story (regra do Alef, 31/12/2026):** post com matéria no site sai no Story com "Matéria no site, link na bio". O publicador faz isso sozinho: grave a matéria com o mesmo horário do post.
+
 ## 8. Registro e commit
 - Acrescente a linha da edição em `registro/historico.md` (data, horário, pauta, fonte, crédito da imagem, status: "na fila, aprovado pelo Peter" ou "barrado pelo Peter: motivo") e salve a matéria em `registro/materias/AAAA-MM-DD-HHh-slug.md`.
 - Commit **só** de `fila/` e `registro/` (a matéria do site fica em `registro/site/`): `git add fila registro && git commit -m "edicao HHh" && git pull --rebase -q && git push -q`.
