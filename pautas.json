@@ -1,5 +1,5 @@
 {
- "gerado": "31/12/2026 19:40",
+ "gerado": "01/01/2027 00:17",
  "desde": "31/12/2026 16:35",
  "pautas": [
   {
@@ -47,6 +47,91 @@
    "materia_url": "https://www.tvsmais.com.br/carro-pega-fogo-e-provoca-congestionamento-na-rodovia-constancio-cintra-em-jundiai/"
   },
   {
+   "titulo": "Romaria de Aparecidinha em Sorocaba terá trânsito interditado, ônibus extras e pontos de água; confira - G1",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOVhXV2RVbGRVSVB6RkNmRUVTNXoyaTg1M2Z0N2tQeTVZNURLTWc3TTJDRUpaY2VIZHhpRUp3MDJtOVdtTU42LU04QWdXRmxKYkpseVh3X2pveEZ5alpVbU9EbWhheWhLUVRuYURyNl9FR0pZS0tOTkFXUDFkcEhvYjBnSnJGX3FLb1J0NmJPN0R1X2ZURFR4Y1RoNUFLdU0xMXBWVlFkN2pNMEh0dm1uY0ROVHhsdmlYZXVmSm1ITm1KNTJMLVRrWDBOQS0tSVpLVzRIb3FUMlE3Wks3dEVpckMwLUV2UTk5RVQwWjY3VmNENjRaV3VWcGR30gGIAkFVX3lxTE1uWE1wSW14ZDJYWk5jNGJxT2FVYmdHdF9Ndnotdnc3ZlNSbDJiSHl5X0Y3ejc3UjRhS0Rxck5nd1BmTHE0YW5JYmdGRWUyck5pbGVfd2ROYWpKZ3lZalFCcjI0TUtlenFDLXNXb3ByNnlfbE1JZUJEcGpBOFR0SnhORnllaDlDTmUyUHpDaHRwdkZJRTV2VVFmaHh6YmRlUzY5Mm9IeXU1QUxsN040SkFKVXloOEVGNmgyS3JfTzJoRVJRUDR6MG9zLTFQSVkwSFZsNmJ2YnVfSDdyQjZDMVAzOFZIRUpsYjdkM3pSUEU3Y2FNcmMtT3lFQUhjXzBlX0NyMXpSeHh1Ng?oc=5",
+   "fonte": "G1",
+   "quando": 1798756806.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito",
+    "servico"
+   ],
+   "pontos": 11,
+   "hora": "31/12 19:40",
+   "foto": "e084e84de8c9.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1307x800",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/romaria-de-aparecidinha-em-sorocaba-tera-transito-interditado-onibus-extras-e-pontos-de-agua-confira.ghtml"
+  },
+  {
+   "titulo": "Desaparecido é encontrado morto em Várzea Paulista - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTJmUnZVTjY2a3ZoODljX09uRHpSNFFHVWFOMW5uWDY4cXRFay1Lbm4ySDRyd05OTnh3M0ctQ3k1dWdHMDZ3d3JxQVM0LUd5RUQzYVk5RWYwV29nY3VfSXpZbk9RSl9NWTFfOHJORlJMSEIyWl9WRklYTEVFeFR2cFlNMWZudjg?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798751735.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": true,
+   "assuntos": [],
+   "pontos": 10,
+   "hora": "31/12 18:15",
+   "foto": "036bc42e0306.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x631",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/31/desaparecido-e-encontrado-morto-em-varzea-paulista/"
+  },
+  {
+   "titulo": "Sete pessoas foram conduzidas à Delegacia de Polícia de Itupeva nesta quinta-feira (31 ...",
+   "link": "https://www.instagram.com/p/DhoQTZwnQ-8/",
+   "fonte": "instagram.com",
+   "quando": 1798756649.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "seguranca"
+   ],
+   "pontos": 9,
+   "hora": "31/12 19:37",
+   "foto": "445fdf972092.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1195x1600"
+  },
+  {
+   "titulo": "Homem bate na ex com telefone celular e exige todo dinheiro dela, deixando os filhos sem ter o que comer - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb0JKMXRnd0IydFRVTDRZZUhLSHpCX0Joc3JaZlIxem5tbjZ0UEF1c3E0MjlXSGlpZFZxbWh2azM4SVlCWm9PdFNXdjRIa1B2RktiYngwTUJVOTBKS3hlQkxrcnNlTmNPdVY1c2g0S0JoeEwyalloa3hoOWJyWGVIWm1EUEJLeWd0bkU1LVRmWjFHakVyVlJWLUw2S0NRbzF1SUgyTnE0U3RUZ0NZX3UyQXNsbFQ1YWNOVDdQUkNtcGlvRk1YWjB0NE52VmhlQQ?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798752072.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 9,
+   "hora": "31/12 18:21",
+   "foto": "2a6d13e375de.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1250x686",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/31/homem-bate-na-ex-com-telefone-celular-e-exige-todo-dinheiro-dela-deixando-os-filhos-sem-ter-o-que-comer/"
+  },
+  {
    "titulo": "Cobrança dos novos pedágios eletrônicos da SP-250 e SP-079 começam nesta sexta-feira; veja valores e descontos - G1",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU3BOc2FPX28zbkFCNkVncXR0UzZLd3VyN1pXR05kdG5uNER4SkVRdHlybnZmMVFQYnVQaGl1TUtGQWpWWnh0S29wdGRaVWlqbEpjd2pMX2Jacjh5R3YwY3J5bVhTTV9OQkJpWGxQMldPdTgteUl5c1BGaE5WcXRoUElKdDhGREN1SFZTamIxbmo0NTIwR1VWNWlLaVZuNTkzRU9YTGp4WmFpQnpCYWE2MHFjYXBycjRzQmlOMm1udVhDSTlYeUlPS3RkbkxBV0RBelhQT1hRZWhrdjdZYzdnOG5mQmF4MDdoMWNycWc4VExpUmdpQ0hJa1hpRTFEWGNvcnN6bjNR0gGUAkFVX3lxTFA5UW9HcEMxRTFZUlBIdk0xOW1XZTZ4aE1fVW1WU3RIZTlIbTFBakdMZ1VvN29IY3lLSnIwbnQ3bkJXYnlwODYyUGZhZGdFZ0hPWm5PVjg4U215MUNJYy00VmM0aHN6aDc5UTNSU2l3anlGSTVESUVmUkdhTmJ2SEs1NGZ3X240QVVlNldPVERKQ1VHeWU2b0Q2d05SVTFTbWVLRlMyQmZFZllmZU91QUlUa19tZ0xEd1lLUzF5UmplN2JsUFJjTjdScmlOVVlid2E2UnN0dkd5dkpsbGM4c0FFTHFkN3FscFJQUXU5M0NaY2VRbmZmWDVQa0FKOXNYaXRvLVZZXzZETU5rOHBidEN5ekxWVQ?oc=5",
    "fonte": "G1",
@@ -91,6 +176,185 @@
    "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/homem-e-preso-suspeito-de-furtar-pistola-e-joias-no-interior-de-sp-15375661.ghtml"
   },
   {
+   "titulo": "\"Não vou prometer milagres\", diz novo prefeito de Campo Limpo Paulista Em mensagem de ...",
+   "link": "https://www.facebook.com/tribunadejundiai/videos/n%C3%A3o-vou-prometer-milagres-diz-novo-prefeito-de-campo-limpo-paulista-em-mensagem/1108649215564942/",
+   "fonte": "facebook.com",
+   "quando": 1798754867.0,
+   "categoria": "regiao",
+   "fontes": [
+    "facebook.com",
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "prefeitura"
+   ],
+   "pontos": 8,
+   "hora": "31/12 19:07"
+  },
+  {
+   "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos - G1",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUkwMnVTRVpMUFA5Q3lvQ0lhaFMxbU5KS3E0MFUzNXNoVHZENk9FMEJJNkdEOG5EOUpwNU1GUUtBV3VFUk5IRmtIQzd5Um9JbmFDYTBYa2cydHB6QUg5UUlBZjZ3TlhfaTVfX0NORnhNSC1kMXFsOEt2VXdvSXdwWjRRR3RXQ3hxem4xSlFNelRKcDlEZld3SjFIYWtGMnQ0ZjR6NGRJYkYxcVRINzFfeFYtVE96NW5XUnZVTzBRSDRuS3Yxa2E0eUdpNWhUd1NFR0dlWXQ0QUFSYW95UHZtQ3ViNFFRUTlVeHRiRE9mX2MyT3JiNkhPTE9ZNzjSAYsCQVVfeXFMUHJNaVE0LU5Oc1Z5ZlBOYUFpc0hiaVQwTVVBUzY0cTJUYXlFRWFmVWRCdWh2eEpCWXFLdFd2SkM0STBnbm93SFFBajhEX1FfZTk2blkyd2J2ZXNWbFQwQU90eU9TSTlfN2hEQXhTWmRqLVZRa05JbWJ0N3VtcFhJamVlakpXMTJRQVVKS3FPUkUxLUlCNWNrSHhfaUJDZ1RDcVdzenpMMzY1UXZpQ1pJWGVNQ1ByNXpjUlh0YXpFTE1vZlFsMHZNMGpacklYU0RJT0VRMEhDbWQ2dUxZcGltV1ZOOHhybGtlN0U0UVc1cGtLYm5nYkowQnZOSXdtYkMxRDBYN054Ymh3N2lr?oc=5",
+   "fonte": "G1",
+   "quando": 1798761937.0,
+   "categoria": "brasil",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "31/12 21:05",
+   "foto": "015bd80e78f7.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x1067",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml"
+  },
+  {
+   "titulo": "Itapeva - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rS3o5NmJlTnNONF9Sd0pYeU9DUndmallWR19UUGNIcGktTjh1WGlrV2h4RWJteXhvV0hxT1hnaUtSbXppWTRtQmpJdkg2N3QzaU5aYjBnRDkwTTkxOVQ3a2VhSVZFV1FMd1c4MjVQZURfY3NlZ29r?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798760160.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "TVS+ SBT"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 20:36",
+   "foto": "a4266ffb23c5.jpg",
+   "credito": "Foto: TVS+ SBT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "850x300",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.tvsmais.com.br/noticia-regional/itapeva/page/17/?et_blog"
+  },
+  {
+   "titulo": "Trens operam em esquema especial para levar passageiros de Jundiaí ao Réveillon em SP - G1",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQc0FtZlJKSjFNQmFjckNYSkNsSnpoWkUwZXRLNEJvV0RJY09GdTEyMzRJdDdZZzJ0SmRQTy1SdUlxelBnVVhzTzlKVGlvRExucDFXcGduandRVGJfOF9HM2R4ZnEtcC02MDlEWElRTlNRekd3dXhCeWVPTUhUVFdsOHctYjV1YVJROVNvaVQyajdwc19uUmdQWDk4QlRBN2llTnpsRl9tZkFLNUpxZ2JwRTFCbXlYYndZVFlXV3A2SUFjUEdKS1l1Z05KZGZSSTUwb3Y2WG9XY2t6RU1wV24yRWRoQkFmaU5yeFRkejVHdjgtVDY4Tllna0puV0NlOUIzVS1VSUotY9IBlgJBVV95cUxOOFR1bkx1Tlk2ZkhoaXlOUFN1aUNrRi1iM0wxbEZ5UExjalp3NzFQS2hvNFgzSEdybmM5S1p4OS1ma2plVlVBaVdveUJONlN0MmdTVG9SajA1TzJubkdJRDhybnEteFdqY0pEbUNWbnpEaUltZ2VtV0tqTW54S0JlYUtMcUZMa3hYRS04STMtQ2lDU09oVFNycmlDalJJblZlVzhNRHRVOE1ZaktXMWJTWGc3VWQxZ3NnaFpJOUJjX3pIQVlqYVIyX0FmMjEyNVVlNFN1MFVEUHlqWUtLQk03UlVqVVlFSUd4eVMtT1FQcy1DWDgtYTJ5aE9sZVlPN1hfb0pESDlYZUV4VktHeWExWXpKZjVwdw?oc=5",
+   "fonte": "G1",
+   "quando": 1798759854.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 20:30",
+   "foto": "85ff0b896d5b.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-2-edicao/video/trens-operam-em-esquema-especial-para-levar-passageiros-de-jundiai-ao-reveillon-em-sp-15376155.ghtml"
+  },
+  {
+   "titulo": "Sonho de R$ 1 bilhão leva filas às lotéricas no último dia do ano - G1",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2RSUFF6b3ZhblRwaVpOODVTeUFPWU5FMmhiNnZaX3otZW1fMmNZWFQ0eEkyaEZ1MXNmMzNIR3FBbHRBaUFHNDFJdlhnQW5jODU4WVJVWDVwbko3NVdURVpqb2dJSG1COW5xTnZ6WmhMUlpjMC1QTGZNdTlnZ2QwY2JMLVdmS2R5R0V5QmxXdkxUVFJwX0ZJX1FCQWVTVlpEck16QzA1ZVJZRmR1OUtGQTNQbHNQLUJnSVExV3R0TzE0SkRjUTFwS3Jpb1ZTTG84VWRPdGdjU0JvellJNDRHN1dEbGYzVVN0UkRv0gH6AUFVX3lxTE52X0x1Z05JbzYtNWgwWmctZW9zSk80Q3p0RG9udjdUb0U4WEh0emZJR185OW9PSEpjbkRjRDlLaUJPV2NKQXcwVUJCS2ZKVWczTldQalR4VzdyLUdyeXBnQVBtTWRNMklob09WQ192M2cxcGZfemd6WDJrUzNIekg2N1dvU1FfejVadGhPcFh4cWJLX2E0TWxJV0gxczVod01aNVpXbENUT2I5a2QxQ3lxdlNyRGs2OTN1SlVXNy1MQ1lJNEVoV2hFN3JGTElsR0pxQUFuRmRuYlo3eU9pU1VBN0MzUzZkMWtyQkJIb2dxQzRBc0tXaDlfQ0E?oc=5",
+   "fonte": "G1",
+   "quando": 1798759753.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 20:29",
+   "foto": "c85029fb94f3.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-2-edicao/video/sonho-de-r-1-bilhao-leva-filas-as-lotericas-no-ultimo-dia-do-ano-15376150.ghtml"
+  },
+  {
+   "titulo": "Itupeva: Supermercado Monte Serrat está lotado neste último dia do ano ! Como está o ...",
+   "link": "https://www.instagram.com/reel/DhoUw9RO1Di/",
+   "fonte": "instagram.com",
+   "quando": 1798759443.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 20:24",
+   "foto": "bd4cdeabd2fb.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
+  },
+  {
+   "titulo": "Governo Federal anuncia reforço e R$ 100 milhões para combate a incêndios no Pará - G1",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNUMxR0hrcURXWE1hMXVxc2E2N1RwTzFpdW16ZUVnSGVsMkdfdEJQTHdMMllEdG93QklMZXA1SEdfSTBKY1VLTmt5UmY4cjlDREtTVUxQZldINWVESWdna1c5WkxabjRkbkpXYzJRWmtEd0JPNHJjOHdraWhnWDd0M3RxZXEySk1SWDhrOFlHOUs1WHdnYkowa0gwUDVaR0xfT0szNTRjeWxhUHc2X0hrTWVqU0tNSXRzTlVfWHNmZGtDMnpSVkZaTFotUnNEcTg4Wkl3Nm9BVXdUMmlIUmg5NEw5NzFIUk02VHlaVHNsc0RPTVZOTnIweFl5MEJIVGk1UFHSAZACQVVfeXFMT2dwclpJdjdTUWlIeTZzektDa21mYV9JekpYbTJsdkFtLVoxTGItSG8zaVd3djNLWkJoOW9QajBpdmtRbXdCSzhsTnVxazVOUmZ6X1RTWVk2NG5JOHZmRE5rT1FJeUMzT2pzRkFSUDQwVFQ1VWYxUDFrRWR6OWNUanJsa3Zub1dXMHh4TThTZGtsWXludWdrbGJMRGZCZGZSQ3MxRHlwUEtXX00tck9KNkU1bnRpd3A5d3JtWE5YWjlzcEF5MEp2MTFfZGtzRFc1dzJzNktPMzdxSmJqdTR1cExhWHF2OExCR3gwaWlHUXYwYjllRE13WnhoeTBnMGtKSkRPZ1dpdThwMTZ6SFNwdWg?oc=5",
+   "fonte": "G1",
+   "quando": 1798758726.0,
+   "categoria": "brasil",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "31/12 20:12",
+   "foto": "c939ffec1f46.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/pa/santarem-regiao/videos-jornal-tapajos-2-edicao/video/governo-federal-anuncia-reforco-e-r-100-milhoes-para-combate-a-incendios-no-para-15376046.ghtml"
+  },
+  {
+   "titulo": "ITUPEVA: PONTE ESTAIADA ATRAVESSA TRÊS GESTÕES, ULTRAPASSA R$ 9,5 ...",
+   "link": "https://www.instagram.com/p/DhoUHTHh5qS/",
+   "fonte": "instagram.com",
+   "quando": 1798757722.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 19:55",
+   "foto": "6b10d04de2c8.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
+  },
+  {
+   "titulo": "ATIBAIA INICIA RACIONAMENTO DE ÁGUA - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mS0loWXZVbVdkbVJTeXpNX0xCeEFIelBwYl8zclJhbG9NX0xZV1RwUF9TMlZyajBxNkFySnJGZzltTUJfT0dzOXVDalJkUjE2ZWRyNEs0NURMS1Rnd085ZVhfeDlTM1FtU0NpZFBObVRjeTA?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798757150.0,
+   "categoria": "regiao",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "servico"
+   ],
+   "pontos": 7,
+   "hora": "31/12 19:45",
+   "foto": "b12f83d6911d.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "800x445",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2026/12/31/atibaia-inicia-racionamento-de-agua/"
+  },
+  {
    "titulo": "Rapaz é preso após ameaçar matar a irmã. Mas ele usava uma réplica - JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHhYNWJ6dlh4NTRyanBwdlBZNTBCMTV5VDRHR3BKcDZ3d3dIVGtVYzhqRWhDMUtBc0hPeDcyX0s4VEZTdDlnU29WeHByVjZULUR6amNSTmhSNUN0bExLdUFnb1pKaXhub3l1emkwNTdtdkhpZnBZLVpFZEVFd2pHVzVGcm9hTDFxWlZ1Q0lieUx3a0NHMVlNc2xGSQ?oc=5",
    "fonte": "JORNAL DA REGIÃO",
@@ -113,20 +377,60 @@
    "materia_url": "https://jr.jor.br/2026/12/31/rapaz-e-preso-apos-ameacar-matar-a-irma-mas-ele-usava-uma-replica/"
   },
   {
-   "titulo": "\"Não vou prometer milagres\", diz novo prefeito de Campo Limpo Paulista Em mensagem de ...",
-   "link": "https://www.instagram.com/reel/DhoMFdOJlyr/",
+   "titulo": "Mais Cidades - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wT1g5VGwxSUx5R1JsckpjNldZWGczaEpFUlBodzR1ZHA0UzNTS182YTRSd2F5aHBqemxSb2U4MnVwNmtfdFN3aTJlVnhhQ1BEdUtiYUpaV01tZ3Nidzh6dXJxdXdKa29wQlE?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798755540.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "TVS+ SBT"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 19:19",
+   "foto": "7816dfedb4ba.jpg",
+   "credito": "Foto: TVS+ SBT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "850x300",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.tvsmais.com.br/mais-cidades/page/1408/?et_blog"
+  },
+  {
+   "titulo": "Réveillon na Baixada Santista deve ter chuva fraca e temperaturas mais amenas; veja a previsão - G1",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSTBZV3BQSFlvbUYxdkpjc2c5TGdqNDhKUklVMERicVJGRmNMQTBWNG54VjNEN3luM3I2SWpYbFRmZ3ZkNXU1dldWdkRNdTR5MW1Xb3pRQ1Q2VW1CcnQ0MnlXclQwdGtORjFmYTBIVFdQQ1dZTlRHTC1YTE9YUFdKSEFHZkJzVU9WS2ZpQm0zckFOU1loakpULTZDQXJrc0NEck5GbmJ2dmwycVNwejh4UnJlcmhEXzMwS2RCT3BXMmQtdUt6SnR3cVJIRzBIU1J2OTJKMmpWM2JyRDZmX0lIRUh2T3pnQ0R0UXdPddIB-wFBVV95cUxOZktlNWVNYnJmUHFyNHZqNFhQamk5NmNRamhoVWE2dU1TRHFZeTY4NVJvemVBSTBhalotMEkzdWdFUkpOTjA3SDJWdDdvbFBBNzN4cXYxdE1RQm5oU1lnMGp6SzExeDlPRklaZkRSU3pGMkRTdkp2ZEo4UG1Cajdva21TRHlDNlpncktuMmRBUlBLRDM4eUN6dWgzejI0SnRaNTNnand1cEZuajV5OUhDdVAwbWJtaU5KTzFlNzM4QXNPbjlHY014cW9KS3hsZ2JUQ200eVZZTERBX3ZMcERtUWo0NnFSSG40aDczM1RCZGI1UXYwOGpCbzFzNA?oc=5",
+   "fonte": "G1",
+   "quando": 1798754048.0,
+   "categoria": "estado",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 7,
+   "hora": "31/12 18:54",
+   "foto": "7bd14ab2f45f.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x1200",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/31/reveillon-na-baixada-santista-deve-ter-chuva-fraca-e-temperaturas-mais-amenas-veja-a-previsao.ghtml"
+  },
+  {
+   "titulo": "Telefone Prefeitura De Marialva - Instagram",
+   "link": "https://www.instagram.com/popular/telefone-prefeitura-de-marialva/",
    "fonte": "instagram.com",
-   "quando": 1798753386.0,
-   "categoria": "regiao",
+   "quando": 1798753933.0,
+   "categoria": "itupeva",
    "fontes": [
     "instagram.com"
    ],
    "urgente": false,
-   "assuntos": [
-    "prefeitura"
-   ],
+   "assuntos": [],
    "pontos": 7,
-   "hora": "31/12 18:43"
+   "hora": "31/12 18:52"
   },
   {
    "titulo": "Sete são detidos em Itupeva com quatro motos de apreensões - JORNAL DA REGIÃO",
@@ -143,6 +447,28 @@
    "hora": "31/12 18:32"
   },
   {
+   "titulo": "Força Tática intercepta carro na Bandeirantes e recupera arma e objetos furtados - poptvweb.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdl9uQWh2Y3lRV1JXazlNRjgtbGdhSGVMT21WQnVmUGFpVzZWczJiallFNlJtWmNQU1k5R0VoYUhmRHhGRTd4eXc4MzJwWTkxZTB4bTluRkFGOGVRNmk4XzNrR05Ta3Rkb0J5NXVFRS1ZOFlfWDF1Uzd6SEdfMFItLWJ2VTdZdGFRZWNBV3FsNFQxaFFaYWpkNC13cjQ5MEk5OHVXTGdUUEM?oc=5",
+   "fonte": "poptvweb.com.br",
+   "quando": 1798751936.0,
+   "categoria": "regiao",
+   "fontes": [
+    "poptvweb.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 7,
+   "hora": "31/12 18:18",
+   "foto": "a61247892b9f.jpg",
+   "credito": "Foto: poptvweb.com.br",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1320x693",
+   "foto_qualidade": "hd",
+   "materia_url": "https://poptvweb.com.br/forca-tatica-intercepta-carro-na-bandeirantes-e-recupera-arma-e-objetos-furtados/"
+  },
+  {
    "titulo": "g1 em 1 minuto: saiba como é passar o Réveillon em um mosteiro no interior de SP - G1",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUTJyMjFYdk84N3dXTkJBN3Y0MU9WNjVHZzRsQmNncHZ3andfUGItZzYxTkNPaUZpOFh5d2ZWdFAwc1ktdkxrWEppaF9RTnFGZmNuZm1nOGR0T2FscUdwX1d3UEVOMkJJLUxvNzd2VzFHMkQxQkhpSWVGa0tkY3hGYXgtd3dITHRkSkM4YWU0UjRWQ0ZGaUFOQWRnbGJWamJfZ255ZWpWcU9IbXUwekM4T0JZMjNmdkVSczlLS1pLSHFDVDRiSzNSM1lDYUxoSnJXMW8yaWt3bjLSAecBQVVfeXFMTkxYS21vUEZ2U3JHNktaU3B4eUdfbW1KTENBcHZSZkFOMnVnTklGVkU1WTVuaWtrSUsya0pRSzVxME91b09xVm05S05sbXNlbXA0QzJwUzhlUl9fa0NxM3BzcUlGeG5UYjN4TEFxN2t1eEVZYXBOSlAtQUZrVWdsNXhQdXB3Z0lnNVJxaU5fVFRFeC1WTnhIZ2RSdlhaNEpvZGV4VjhNdXVZeEJiVDBlMVl6Q2t2OHcteHd0SUxMaFk0YWZob0tiTTU4THhnc3d0VnZqSUJsd0dmaEpjUzJleTFBVjlFR2FN?oc=5",
    "fonte": "G1",
@@ -154,13 +480,21 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "31/12 18:04",
-   "foto": "c62f31ce0686.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/video/g1-em-1-minuto-saiba-como-e-passar-o-reveillon-em-um-mosteiro-no-interior-de-sp-15375756.ghtml"
+   "hora": "31/12 18:04"
+  },
+  {
+   "titulo": "g1 em 1 minuto: veja cuidados para proteger cães e gatos de fogos e alimentos tóxicos - G1",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQblBkWFlSVWhnbEpCZlR3aEtXbXBnSzVuVTZlMGxuZTQ0VXczUm5qWl9UWVB3aTZCS1VCc0liU1BpLWJPNmg5eHBmQkdCMnE4Vm9NNlQ0ZU1DUHVHUkY1Q0R0bXR3UGZ2TEJlRXdwTEpGeE5xMng4SW8wQ25FcGJUanVNZmYwOE1tUXNmWjBJTEtWc1ZDQ1FQU3lfZDE3NXZXSUVrLUNraE9FeXh2aEdmZHB4SUpJdzJoNEFxY1lndzVLVXlIWDRXVXFsTlM3eEh2cU9xdDdKMzJXLUdOVi1N0gHuAUFVX3lxTFBDMjRpdjBVcEs4OTlrVm5aR1JKcGxoVzlnRkNoSkQ4SFEyNk1GSUNrNkx5TnFPdnNVZ2pvd091ajNHUzlHdk9ybzNXT3BfcDNOMEYzN1ZhNEMtS3Nab3F5VmxmRU11RElleXlTRDV2cjVObFJuOVl3RFZoNDkwV0dxUmdNY01rUFFpTlFaajFSWURMX3ZVOTNFV1BqMkdaOVZNR0J3em9NazloMnZPbHdJOTJwaEtGU3VHcERTR1R1VzFfbWJYazI3a3RBT1FlNXhSN1RuQlljeHp5b25pb2ZVdURHVUFUZkN1MkFTWkE?oc=5",
+   "fonte": "G1",
+   "quando": 1798751023.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "31/12 18:03"
   },
   {
    "titulo": "JJ: Quatro motocicletas depois, PM prende quadrilha de furtos - sampi.net.br",
@@ -196,13 +530,7 @@
     "clima"
    ],
    "pontos": 7,
-   "hora": "31/12 17:57",
-   "foto": "a54d5c824819.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-registra-38-9-graus-ultimo-dia-2026-onda-calor/"
+   "hora": "31/12 17:57"
   },
   {
    "titulo": "Mulher é socorrida pelo Águia após atropelamento em Votorantim; motorista fugiu sem prestar socorro - G1",
@@ -216,13 +544,7 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "31/12 17:40",
-   "foto": "2f286dde456d.jpg",
-   "credito": "Foto: G1",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1536x864",
-   "foto_qualidade": "hd",
-   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/mulher-e-socorrida-pelo-aguia-apos-atropelamento-em-votorantim.ghtml"
+   "hora": "31/12 17:40"
   },
   {
    "titulo": "Jundiaí intensifica coleta de resíduos com força-tarefa nos bairros - JORNAL DA REGIÃO",
@@ -238,13 +560,7 @@
     "servico"
    ],
    "pontos": 7,
-   "hora": "31/12 17:01",
-   "foto": "95f80088da29.jpg",
-   "credito": "Foto: Prefeitura de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
-   "foto_qualidade": "hd",
-   "materia_url": "https://jundiai.sp.gov.br/noticias/2026/12/31/jundiai-intensifica-coleta-de-residuos-com-forca-tarefa-nos-bairros/"
+   "hora": "31/12 17:01"
   },
   {
    "titulo": "Itupeva: Criançada se refresca na praça próximo ao parque da cidade nesta quinta-feira (31 ...",
@@ -274,29 +590,7 @@
     "prefeitura"
    ],
    "pontos": 7,
-   "hora": "31/12 16:54",
-   "foto": "d98dd25705eb.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1400x930",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/mutirao-limpeza-bairros-jundiai-gustavo-martinelli/"
-  },
-  {
-   "titulo": "Ministro do STF anula decisão sobre pagamento de R$ 5,8 milhões no Tribunal de Contas do DF - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnlNTWhRR2lfbzRzd2ZKUF96R2ctZTRBdUpGaWM2SzQ3Mk9YR2ZIUnVBNDJQak9KTU1nZE5WRHVhS1BPRzhkeFFxTlc2c0RHUC13My1uNldBM3NWdXY4WFRjamxHWjFVVVlJVGZ1eU91Nm00S19TZHZOb3k0MlZCSUZTaEtYRGhsSWlUdWZ6YVlGeEdEX0VmaDA2NUxwdXVUVGNtR0MwRjR2T3Rqalc3LVhvVnMxTW15ajM3aXVFNzlCLWg4RnZNaA?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1798746754.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 7,
-   "hora": "31/12 16:52"
+   "hora": "31/12 16:54"
   },
   {
    "titulo": "O prefeito Marcelo de Araújo deixou uma mensagem para a população de Campo Limpo ...",
@@ -312,35 +606,289 @@
     "prefeitura"
    ],
    "pontos": 7,
-   "hora": "31/12 16:51",
-   "foto": "e92ae1f10b47.jpg",
-   "credito": "Foto: facebook.com",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1290x2294",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.facebook.com/100064782334370/videos/o-prefeito-marcelo-de-ara%C3%BAjo-deixou-uma-mensagem-para-a-popula%C3%A7%C3%A3o-de-campo-limpo/1493950236219071/"
+   "hora": "31/12 16:51"
   },
   {
-   "titulo": "Lula sanciona lei que eleva prazo de proteção de cultivares de cana-de-açúcar e florestas - redeutv.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXFvQjFkUFNnV1N6SGU1cV8yX1liRkR0Qm5fTThPdm1FbW00QnRkS2dVNTNpZW1ZR0hSYlplMWs4SGljb1FiWnJHOFk4Z1c5Z2plelVqazBZd1Fsbkl4UEJzeDh0bGctbVk2ZFYzUFNSemxZV0RxY0hXelpHTmEzOVFHMmJOMFBDbG9EVFRLWTN1N25QSDhoazRhaDlYdmlPWUdaeE0xOUdNaFJtenFxNUpR?oc=5",
-   "fonte": "redeutv.com.br",
-   "quando": 1798756200.0,
-   "categoria": "brasil",
+   "titulo": "Ruas será cobrado por programa de concessão de estradas estaduais - O GLOBO",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVVzT1gydXJYQUExTFMwaDZmaHdoRk9hSnJLZW1kRkNEeEJFYnZTZGUwMWRzLVdmWHp0WnVycHNNODlFaHA5QnA4aGg2QzgxUG1SSmsyQlRxUkM0cVJyV2Nnd2E0T2JnUlgtYVJpalYxaDRxTTlWNHc1eERkR2JOZEdvNWw4OUg1bHhLSWh1UU54di1OWVJPTUhJMEhGWXIxRXB3TUo3Zl9MX1N1TFZYb2ExMEpvOEZGMFY0WklFcWR4NEs2eHpkR9IB1wFBVV95cUxQNHlZODNTT29GTTd4M2VSVDNvTnFmOWI0ZW9YU2pSUjkzYnZ5R2tHemtsTVJfb1VHMjNuNm5LWmxKSDNMSmtaMmV4UUJhSFZfQ0hMaUpFNXRuc2lUYTN1Q2Y3YkRpZmtTUGZYLURSQkNFaDdXRFVnOWFuYm1MX0JJTFJ6MDJTM2tSYTJvZHNrMnM5NkFSNmdVcC1Fc2lBQjRiZGhxVDM4dklkbnlyM01TcWdYSVVDRjZqbmUySlJaeXQ1ZDQ3R0dqXzZLMGVxNXFsdHpiWElsaw?oc=5",
+   "fonte": "O GLOBO",
+   "quando": 1798772940.0,
+   "categoria": "estado",
    "fontes": [
-    "redeutv.com.br"
+    "O GLOBO"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 5,
+   "hora": "01/01 00:09"
+  },
+  {
+   "titulo": "Plano de governo de Tarcísio tem 216 promessas e custa R$ 342 mi por dia - TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObUxwSFA1elNzaHpjaThpUExSbnJaSklrNHdJOXlXWkhLSW5GbHpOeDEtbjRLMVJFS1ZKWDExaE8ydWFrVDJtaUwwQ2M1UEhjSUN6aFNXWWJ6ZkhobFNHaHF5R1RBR0ZyRlpfVTZHNUhQQWZyTWFYVWdPTlNZNjBWZ3BPYmtBb1JiNTluQzhNSWIzbGgxWjZHN19HWXRvNm0tbWtNbUxCUjVva3VaVjByMldBVmdfQmI2dVBR?oc=5",
+   "fonte": "TV Sim Brasil",
+   "quando": 1798772902.0,
+   "categoria": "estado",
+   "fontes": [
+    "TV Sim Brasil"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 19:30",
-   "foto": "708f0a7a9b80.jpg",
-   "credito": "Foto: redeutv.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "640x360",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://redeutv.com.br/lula-sanciona-lei-que-eleva-prazo-de-protecao-de-cultivares-de-cana-de-acucar-e-florestas"
+   "hora": "01/01 00:08"
+  },
+  {
+   "titulo": "Dívida pública pode chegar a 92% do PIB até 2031 e coloca orçamento de 2027 sob pressão; entenda os riscos - Seu Crédito Digital",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yR0k2OWNZcDBjelZYYXpmRGdsenRSZ2lKQ001ZTREeTlsZVdWMzVhckRuVWU1M2JOWUlpck9VcXgyVkZDTjRMUUNZLUR0M1h6NXNWdTJnd0VxZEQ0VjBHSlZaeUdJZ21HekVZcnRIcE9NNVZVazVXNlN1SmhNdw?oc=5",
+   "fonte": "Seu Crédito Digital",
+   "quando": 1798768800.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Seu Crédito Digital"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 23:00"
+  },
+  {
+   "titulo": "Mais um abuso de Moraes evidencia necessidade de eleger Rogério Marinho presidente do Senado. Veja. - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42TzhabEp3UXRIbHU5c3YyZTRXU2NtNk1mRkdVR2NleWg4M2pTckQwVjBsRzRWLWVodmxvOWk3emFCSFR5WmJHamhNREhlVFZtT01SQ3JB?oc=5",
+   "fonte": "Instagram",
+   "quando": 1798768487.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 22:54"
+  },
+  {
+   "titulo": "Fux propõe fim das Turmas do STF para travar guerra de liminares - TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMm0xaXRiNkVaa1c0YmJpbWRFZWZsUWRzdmM0VUFrb2t0bEVJQmV0S3A0WDY3QjdPemVaT1Y0OHhqWldFcWxHRUFacGRoVkNfV1BYWmNXN1lOTEJDZUExcXprX1VYcTFRcm9pTmdOLVNtRUw1SDhmNlpqTFpoT2tXczhCRDR0RkIwWkRackQ0YU9FLVE0VFd1Y0tabDlUdm52ZzMzRmNIbw?oc=5",
+   "fonte": "TV Sim Brasil",
+   "quando": 1798766520.0,
+   "categoria": "brasil",
+   "fontes": [
+    "TV Sim Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 22:22"
+  },
+  {
+   "titulo": "Ministro Luiz Fux propõe reforma para limitar decisões no STF - boca.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXlLQkVsX211N3JEa0ttMXNuMGx4Sjh1MjN6QWZHTTBuczlOeC1BSVZkM05lNFhpWUo3TlNzZkZYcGdZTUtJRnNZMm9RZFZYTEc5aE5Jdm9weGU5NWV4cXRucEhzc1dscndwUmEwMnZBbDJ3c3FHNU1GX1pONVlSQ3NEb0h1T01VcjZpUDBCSGpZNEk?oc=5",
+   "fonte": "boca.com.br",
+   "quando": 1798765303.0,
+   "categoria": "brasil",
+   "fontes": [
+    "boca.com.br"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 22:01"
+  },
+  {
+   "titulo": "Gasolina volta a pagar parte do imposto federal a partir desta 6ª feira - Diário do Poder",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0gyYk5SbXVxSGsxUUhmUEdETWxUdXE4dTNnV0RtY093S3M3eHo1TEt4Rk9SM3VaVmhfUWpVVF9hamc0dnB5SnNXOUNkeUE2cHdjLWM1UEdzRUp6SURaN2s0Y0xpemRya0lybmNFTG5rR0dJeEFfQ2hrUkF4R1ZrdlVZS1hMTUxJTmNnTnFnblF2WlBkZjhKbzBnN1ZCU1dSNmRTeHZnUG9majJ6bThsUFQxcWpqS2NtU0x6dElIOUtTQjlMa2440gHMAUFVX3lxTE05WFVEVUZZVWU5QnY2VERDWjBWRWxBVUk4YXNrdW5LcGdqd2lCSl9Sams4M1FjcTc5RlVMRVZ6eU9mUDFtMkVDY09vMF9LT3hHMUNid0ZCd0VTNVRHZDBVQ2YtUzB3Y2tKQUMxdFVvdlBlVFJSWUFfVmM0elExNVBxNjI2elhpS3NJUUdzNXMxbTB6c2xDRnNCbzdybnh5dGxmb2RKUG9EZHlsN0xfcjA0bE54b0lpWHFuRXI0NUY4VGZpTy1Dcl9XVHRLaA?oc=5",
+   "fonte": "Diário do Poder",
+   "quando": 1798765200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Diário do Poder"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 22:00"
+  },
+  {
+   "titulo": "Governo reduz desconto nos impostos da gasolina para R$ 0,79 por litro em janeiro - Seu Crédito Digital",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbUl3VEZVTFNkbC14NmEwYjRySEM1WE95RkZkM1J0TnhYbjlyWkFjZERhWHNhQU9mcEdZUThYcExyV3RxQjJVZTNzVDR0WWJXdGhCVzZDVkh2aWIwNXpkWl9BcEdwMkVJUDJZN3UyMGttdjBVRzl1QS1jTDY0aXlMUFNqWQ?oc=5",
+   "fonte": "Seu Crédito Digital",
+   "quando": 1798765200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Seu Crédito Digital"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 22:00"
+  },
+  {
+   "titulo": "Senado concentra o risco de Lula na eleição que define o Congresso - O Cafezinho",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObV9tSnFTS1RzSFBtT1huRWx2NUV0REV4RnN4VUVZaWc5WWJScmZiTGdsUjRqNlJqclBuOWpCQ3VCX0JIY2UxYWxtUUM3UEJUalg5b0toVXhhNGxBakZ1YnZwZ1ZZNWhUQ2FpUE9yY2tDeU84RHF4RkJMamk4SnJCS1hBeG1Ya2dkcExvMDduS1hNcjl6MFk3OE4xclJVWDFtZ3JHNUdDbHPSAa4BQVVfeXFMTWFscXJPUndZZkhGbm9BSHhBU1JkQlBESThuVllwcklIOFJhMkJjaXZVTWNhNFV0U0tyQXVfbngyWHVDY0tBRUtLRFlLNHFZUXVfSERqcUZDQ2doTDFoZUdIOEZNWE1Td3gwdFdpTFFKYmp5NkpObTItSmZra3FPbFVIUk1TVWM4c0x0RXFUMHYzd0pMWmxGYThzSG5UcnFqRTRIRVJWNUJmS1BZU1RR?oc=5",
+   "fonte": "O Cafezinho",
+   "quando": 1798765200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "O Cafezinho"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 22:00"
+  },
+  {
+   "titulo": "Lula sanciona lei que cria alerta no celular para localizar desaparecidos - O Republicano",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkJycFU1TWlCTkp4R1JvdElXaUw1YmVpSTdaNnl2YnNESU5DR2dxR3pCVmpaTnA5X0RDa084WExLbWJpVkw5TWFWNnRZZGhDNEU0aTlHVTF2Q0E5aXFjcXgzclJnSXV5MkFHaVg0YjdQUE56V3B1anFBZWVBS2pYdVpnZEVlaGVCdWtGVjJlMnhsWXZVUm9seHEyUzVuclBidURaY1dGY0N3bktaNUhnV2hsSnVyZG1vNzU1RNIBwgFBVV95cUxQZ2hPTEFCMkpSdjhYZHFGdlRxY0d0Ym9feG54emZsN3ZWeVYzOWN0Z09iMkFiQ0pfQmtocUU4enNKWmJxR3RWY1Z3aWNGVURWWC1UcjNHR01FcFh0NklaNkFwYmw1UEdmcVg1THZLUm9WZ1dXekhSbFhPNjJNUkN6QUtxX00tMlNPTDRWUWkxbzF3ajZtNU5sTEhlUXlQb295WDNKTjg4YmtzVjRXa2VQQmMwbVBXLXlRQ1VOUVozcUh3QQ?oc=5",
+   "fonte": "O Republicano",
+   "quando": 1798761600.0,
+   "categoria": "brasil",
+   "fontes": [
+    "O Republicano"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 21:00"
+  },
+  {
+   "titulo": "Lula anuncia dez mulheres para o primeiro escalão, que terá 41 cargos, e participação feminina fica abaixo de um quarto da equipe - Diário do Litoral",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMDhJRi14VUFhQ3NGdmduZHZ0ZUUwSUFESEJ4S1RSSTc5Qk1tUFpNaXNJaHJtTHdDZHFkQjZic19KVnRxdUFlc0pvWWg1SmMyTVVPbGxadnlpd2pCZjVJalEtTkdjem1SelBPdW9ySV9naE9KOHV0MGJxMXB2SXlYZE9sRzNPdlpuTGMtWXpJdmZEUFd4UUhSMDNNNG1rZlpqeUs1RlVwWE5MN0ZJOWhhZmdHLW5NdThROERQTERob3hxc1ZBMlluVFFRcl9aZk50TzB0YTZKQTlac3FSU25xMlZtQmh1RVgta2RTNFBSQ2tPMS10Q2M3elBTNnRrcms?oc=5",
+   "fonte": "Diário do Litoral",
+   "quando": 1798761060.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Diário do Litoral"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 20:51"
+  },
+  {
+   "titulo": "A Secretaria de Infraestrutura prossegue com os serviços de conservação da malha ... - Instagram",
+   "link": "https://www.instagram.com/p/DhnEk3iDSTG/",
+   "fonte": "instagram.com",
+   "quando": 1798759505.0,
+   "categoria": "regiao",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 20:25"
+  },
+  {
+   "titulo": "Brasil conquista novos mercados para produtos agropecuários em quatro países - O Fluminense",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGgyQjBncU9qY0JEQWpYM2RJbzIwYlp3c0RMWnN4WktYSkI4b01jSzFrci15aU1pRFktV0JxRDZyUUVaaHRYbVFvNTBwcUswYmdrOXFVMEt1Zm5kbXQzN1QtUEkzUE1oWHYtTkVlQzM2cUF5djhoUjI5bUJUZ2VTTXNyRlpaZGpmWDFpWjcyMkJKZw?oc=5",
+   "fonte": "O Fluminense",
+   "quando": 1798758900.0,
+   "categoria": "regiao",
+   "fontes": [
+    "O Fluminense"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 20:15"
+  },
+  {
+   "titulo": "Lula sanciona com vetos regulamentação dos serviços de streaming no Brasil - Bnews",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWhrcE9FMGZLNDFKOVBQLWtHNUhkRUtsaU1WOWdWeEhQWFZnT2Rkc1BMQlJHYVV4eHVuRmpJRUpGa2lObDQ1eWtBMWx5emljejFGanZ6ZGxFYmJwa1duMEFRUTdDT0VRWko0WFc3bGhuMEdBZGRQdkF2d0kyVjRucVpXTmNkY3JWWFVLb2FobzdJMGJEdkJ3WUUxUkxrdE1MLU13dXFzLXhnRDVMbnh2eUE3TGR2RHZCeUhnNURXd9IBxAFBVV95cUxNaUhvbFNPcGJZM3pvZExJcVFFaG93YmZaVFhwbnR2STBTSE5CVGw0TXYwWXAyWGJySDhwak1BQ0xiMnZrQUkxajkxRTVTa1dFMUxLczhtdi1oT1p3TGtZdk0ybExRU0ZGU1daOG9kclRfWE5vY1BBRktoU1EtQ3JtVmxHcVUzRGt1T2trbFRoSjB0YUc0V1E2TTR5OWdkRy1ib0xyNER3SjBWQkF6WTF6MGFvVmZ6cVJxRHFIblgzWE1fQkNj?oc=5",
+   "fonte": "Bnews",
+   "quando": 1798758873.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Bnews"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 20:14"
+  },
+  {
+   "titulo": "PREVISÃO DO TEMPO | O primeiro fim de semana de 2027 deve ser marcado pelo aumento da possibilidade de chuvas em todo o Estado de São Paulo, segundo a Defesa Civil. ⁣ ⁣ A previsão indica precipitações mais generalizadas, com possibilidade de - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0NDZJVXJFazJuLXVBMWpwMk1NcjJsN2ZxSG1jRmp5cTlYWDZ1eDliMFRNYjJvcktxRnI5ZUJBTGY1VVpaOWVScXRPUDVQblQ0bUhna1RR?oc=5",
+   "fonte": "Instagram",
+   "quando": 1798758050.0,
+   "categoria": "estado",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "31/12 20:00"
+  },
+  {
+   "titulo": "Orçamento de SP 2027: governo promulga R$ 411,2 bilhões e prevê R$ 44,7 bi em investimentos - Espaço do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ia2dZUExUZ245YlotVUU1Qi11ZnlGenVmNkNLVkZMWEVteXBmQWoyZzdxRHF0ZGxfcW0yandQMm1JTlhRaDI5Q1BURS1zRFBURzF0U2JueTF0SWJ4SjltSVRjcHFLWV9lS0E?oc=5",
+   "fonte": "Espaço do Povo",
+   "quando": 1798757752.0,
+   "categoria": "estado",
+   "fontes": [
+    "Espaço do Povo"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 19:55"
+  },
+  {
+   "titulo": "Ministro do STF manda apurar fraude e suspende pagamento de R$ 1,2 bilhão em precatórios em MT PENTE FINO 📲 Matéria completa no link da bio — odocumento.com.br #politica #cuiaba #matogrosso #noticias #odocumento - Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EYWplSkdfUHUxeS1meURuVjdjaTE4MWtPdXlZdVdSN0FkMGpic18xSUZFWm1RS2xKazNnb0dPcENMTVVWQmFoTEd6b2VUZTh1Q3c?oc=5",
+   "fonte": "Instagram",
+   "quando": 1798757751.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Instagram"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 19:55"
+  },
+  {
+   "titulo": "Alerta do Inmet: tempestade e granizo em São José no Ano-Novo - Metrovale Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHhaSTd4YnkyWXdLeFRzUXVNaV9YRFJzNFBNYWtZbVp2bzhfSks0bE1KM0U5a3Bhd25HSWpULURDZEZYOGV1em9FMzNNMjA1STk5RlJmTTA4MG9YeEFWaXhXSjlEclVISDNOMFY1bU1lSnFaWVRJZVJCWlAySGlnTGNBM0lLZlVBNTd6aUUwOUJLUlV4M2FaMjA5eWUtSy1Yd3hoLVZ3MzNhVjhocE5qRVlqRQ?oc=5",
+   "fonte": "Metrovale Notícias",
+   "quando": 1798756906.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Metrovale Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 19:41"
   },
   {
    "titulo": "Turistas deixam a capital e escolhem chácaras no interior para começar 2027 com tranquilidade - TVS+ SBT",
@@ -354,13 +902,21 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "31/12 19:16",
-   "foto": "ae27ca6d46d2.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "800x600",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/turistas-deixam-a-capital-e-escolhem-chacaras-no-interior-para-comecar-2027-com-tranquilidade/"
+   "hora": "31/12 19:16"
+  },
+  {
+   "titulo": "Taxa ambiental de Ubatuba sobe nesta sexta (1º): carro paga R$ 14,58 por dia - Metrovale Notícias",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVFKNjlxRElfTWM0MGpFV0xUTGpXNWo2VFBjSS1zQy01Wm1wZHAxVXJZbXJVa0hxSHdyYjlROGhvbnRTbTdwMGhXdTVZNkQwVk9aaHNsNHFFT2M3RUxxUnpkbktPdUhxSzMxaUhhc1ZwbUEtd01sQjVManotam5JeUJubG5SR3pINldWMGxPRDV3YjUyOUdVNjJZUQ?oc=5",
+   "fonte": "Metrovale Notícias",
+   "quando": 1798754764.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Metrovale Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "31/12 19:06"
   },
   {
    "titulo": "Benê: cinco lançamentos que devem movimentar o mercado - TVS+ SBT",
@@ -374,33 +930,7 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "31/12 19:03",
-   "foto": "9eaad9b1fa37.jpg",
-   "credito": "Foto: TVS+ SBT",
-   "foto_tipo": "materia",
-   "foto_tamanho": "700x500",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/bene-autos-tv-cinco-lancamentos-que-devem-movimentar-o-mercado-em-2027/"
-  },
-  {
-   "titulo": "CPF passa a ser obrigatório para atendimento na rede municipal de saúde de Cajamar - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmVDZmN4Mkh5QVkyOXdNdWNiYmlXVF9POVZNZWM5bDVucU1McDFRTThDYktXS01sVGQxa3BxMW95dHl2NzZYRWUwWURORENfVFpESnNhSUxtM0EySzJpUV90VFRVOVV0U2xqTDBlUzhlZkw4SEwzS0lsLTJWOVRyYmVIclJ6UHZYY3Z2NTd1QmV6dFNsYWNXUFdqYTQ4SmkzdVdz?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798754504.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 19:01",
-   "foto": "014e38fec1f6.jpg",
-   "credito": "Foto: JORNAL DA REGIÃO",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2026/12/31/cpf-passa-a-ser-obrigatorio-para-atendimento-na-rede-municipal-de-saude/"
+   "hora": "31/12 19:03"
   },
   {
    "titulo": "Ano novo: Os projetos no Congresso que podem mudar as festas da virada - Congresso em Foco",
@@ -416,13 +946,7 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 19:00",
-   "foto": "0579cc40c6cf.jpg",
-   "credito": "Foto: Congresso em Foco",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x628",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.congressoemfoco.com.br/noticia/132874/ano-novo-os-projetos-no-congresso-que-podem-mudar-as-festas-da-virada"
+   "hora": "31/12 19:00"
   },
   {
    "titulo": "Pix terá desconto automático de impostos em transferências comerciais: veja como vai funcionar o novo sistema - Portal Tempo Novo",
@@ -438,13 +962,7 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 18:59",
-   "foto": "b166938fb748.jpg",
-   "credito": "Foto: Portal Tempo Novo",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x900",
-   "foto_qualidade": "hd",
-   "materia_url": "https://www.portaltemponovo.com.br/pix-tera-desconto-automatico-de-impostos-em-transferencias-comerciais/"
+   "hora": "31/12 18:59"
   },
   {
    "titulo": "Lula anuncia equipe de 41 ministros para quarto mandato com foco anti-impeachment - Jornal Somos",
@@ -460,13 +978,7 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 18:56",
-   "foto": "392b221f2b72.jpg",
-   "credito": "Foto: Jornal Somos",
-   "foto_tipo": "materia",
-   "foto_tamanho": "658x475",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://jornalsomos.com.br/categoria/politica/detalhe/lula-anuncia-equipe-de-41-ministros-para-quarto-mandato-com-foco-anti-impeachment"
+   "hora": "31/12 18:56"
   },
   {
    "titulo": "Gasolina volta a pagar imposto federal nesta sexta - DF Soberano",
@@ -482,13 +994,39 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 18:54",
-   "foto": "551de100996f.jpg",
-   "credito": "Foto: DF Soberano",
-   "foto_tipo": "materia",
-   "foto_tamanho": "900x506",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.dfsoberano.com.br/noticia/15035/brasilia/brasil/gasolina-volta-a-pagar-imposto-federal-nesta-sexta.html"
+   "hora": "31/12 18:54"
+  },
+  {
+   "titulo": "Chuva e alagamentos: regiões de SP entram em estado de atenção - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1Q2cXBtN2NBYkt2R0RqM1RvSHBpcUdGWDdmTERKTEZVTF9BMlJfTFFBaHpBR2huTlhxUDhpSEJ6NUNXX1VOTTd1b0lOSWhZdGNJOHJxWGozTmFSRW5Sb1ZBcGJKdjdiMUZxTmxUVk1ENmFZMVMyM3FLMHlfUHFJQ25MZUtYOHhXNkhMS0tNNHpMV2VnQ0NZcy0tUFV1bkwxODZlQXVjN0hYeWc?oc=5",
+   "fonte": "Estadão",
+   "quando": 1798753964.0,
+   "categoria": "estado",
+   "fontes": [
+    "Estadão"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:52"
+  },
+  {
+   "titulo": "Lula sanciona lei que eleva prazo de proteção de cultivares de cana-de-açúcar e florestas - Notícias ao Minuto Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc1BPVHNlS1ZkYlplTFlQdzRsZmYxUGwzNng1S1hhMS1uR0cxeEZrNnV3MGkyWGk5YXhqdGVIWHg0aTRrOHNFY05JQjFQZTBnTmxvV25yS3doR0lmcmt4c0k4Z1JJX3JJZHRvbWJZTG9wTThnRzVPWEtEOENpQkdtWWFiMlRiY0ZzVEpnS1M2QnBxQ05Pd093c3lDUnJKZU92QlplS2xraVB0ektoSmV4VjFLU1o1c0tHMnF1TzZfSTRLamk4alRlOUpxUEwwWm9OOFUzNHlRWUR1Zw?oc=5",
+   "fonte": "Notícias ao Minuto Brasil",
+   "quando": 1798753512.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Notícias ao Minuto Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "31/12 18:45"
   },
   {
    "titulo": "Receita Federal muda regras da redução linear de benefícios tributários e amplia exceções - atlaspublico.com.br",
@@ -504,13 +1042,7 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 18:35",
-   "foto": "6e4f38a09d34.jpg",
-   "credito": "Foto: atlaspublico.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x630",
-   "foto_qualidade": "media",
-   "materia_url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-reducao-linear-de-beneficios-116560"
+   "hora": "31/12 18:35"
   },
   {
    "titulo": "Fazenda e Comitê Gestor do IBS divulgam lista de medicamentos com alíquota zero de CBS e IBS - atlaspublico.com.br",
@@ -529,32 +1061,20 @@
    "hora": "31/12 18:34"
   },
   {
-   "titulo": "JJ: Desoneração da gasolina é prorrogada até 31 de janeiro - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcklZUElTWjIzQ2t1RXZzT1F3QkZyWUx0UUt1MXZwekltUjJ1VUVCZVQtRU1LVkR1NFRXYW02WVZnOC1odHFkZXJkMVBCZDBkX29RajJhd090MjE2RE95dm9BVDBNT01jeFBZeXJOdjdWSk1SbjVPUm5tNV8yZ3k3RjNKbm5rMmx5QWxQVDc0eGVZVTBDOHliaTNyaTlPcGNZOGJQcFB3RFlIcUNZRkhLYXRUaUIzZG8?oc=5",
-   "fonte": "sampi.net.br",
-   "quando": 1798751707.0,
-   "categoria": "regiao",
+   "titulo": "Governo de SP fiscaliza água em tempo real para evitar falta no Réveillon - bra1.com.br",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFRQal9oZzZRTEt0Z3g4d3FsNGZHSTg0cFJUOGRlMG9zdHlZOFFHdnhGNXdUYThxUWp1Rk9DMF9lZTRwSFhqVGtET213SXVDc0h0aXVqdGtfT21TeWZfYzVPUzBoX0ZZUlo5N1RHcUgwNVd0MkNkXzVuUHVqbEZJTS00d1lYNXdOb1FETzk3LXg3bWp5NE1kTmZZWFpzQi1kRDdrM3RQVVF0d1Z5aTNhRzFuZw?oc=5",
+   "fonte": "bra1.com.br",
+   "quando": 1798751511.0,
+   "categoria": "estado",
    "fontes": [
-    "sampi.net.br"
+    "bra1.com.br"
    ],
    "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 18:15"
-  },
-  {
-   "titulo": "Adolescente de 14 anos é encontrado com moto furtada e porções de droga em Itapeva - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSE83aFlpS1EtX21yU0k3c2pkTDNLbkdPc2R3VnpCYS02aURLUG1pZldiWUh6ZUNkQUhyTUZsZWhaTlp5RExXNTA0T0l5OE1nbHZkSkFQOWduRXdldlF1OUtNNXAxQnlSNnZFQ3FwandoM1o2X0UwZVVkUkhuT2dZS2RNZFAtN3M4cDZFdHZNQkJpVnNwX0NjVm5TMndBT3hINGlJMkwyeFkyLTBDeTk4?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1798751334.0,
-   "categoria": "regiao",
-   "fontes": [
-    "TVS+ SBT"
+   "assuntos": [
+    "servico"
    ],
-   "urgente": false,
-   "assuntos": [],
    "pontos": 5,
-   "hora": "31/12 18:08"
+   "hora": "31/12 18:11"
   },
   {
    "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027 - InfoMoney",
@@ -573,172 +1093,36 @@
    "hora": "31/12 18:08"
   },
   {
-   "titulo": "Feriado de Ano-Novo em Jundiaí: Museu dos Ferroviários abre, parques fecham e ônibus têm horários especiais - Site GLP4",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2FmODJ2ZV9nU0lpVnRhdFdOX1dIQ2RkMGtTV1BfYzJsZ1M1bGNtSk90eGQ4eEJnMnBzeHBXNXVva2IwWHZ3R2xxWVFOVmlsS1NpdGR4OXdCd29FTURIQkt6ZXhkVDZWenJNMTRWNGo2TmFaX056aVVrSFp5S1Q3OVZDT2szajhhNklRcENHODBaeGFMRWdiSlNvazZWRFRycHh6UDhJZVNiQjBneWlVUFlzNnZST0FtMzJuUkw0c3Rpd3M?oc=5",
-   "fonte": "Site GLP4",
-   "quando": 1798751274.0,
-   "categoria": "regiao",
+   "titulo": "Governo de SP intensifica monitoramento do abastecimento de água no Réveillon com força-tarefa na Sabesp - Região Noroeste",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd0hWUXFTMHUzckJXbUVYamVjZFpkQW1ENWxRbUtWS3lhZXRSaHpJUEQ4M1djWnBCdjV1dlFVblNENjV6TmZfMlV6SHE4bWw1QUcyalV2MmNRZ3JjaXR3cDYwMGw4R3BWeTJwOFBTZEdhZEMza1k2cG9DbEhFQ2VJUExzeC1EZVpwQTAxcDhJQ19xSFN2TXlGU18tclNrNi1GZzRDd1VGcXdDMVBHbUNfaFNoak4xVlExV1Q5c2NXel9ZQ2pheGt1aGU0ank?oc=5",
+   "fonte": "Região Noroeste",
+   "quando": 1798746480.0,
+   "categoria": "estado",
    "fontes": [
-    "Site GLP4"
+    "Região Noroeste"
    ],
    "urgente": false,
-   "assuntos": [],
+   "assuntos": [
+    "servico"
+   ],
    "pontos": 5,
-   "hora": "31/12 18:07"
+   "hora": "31/12 16:48"
   },
   {
-   "titulo": "Janja anuncia presença de 170 delegações estrangeiras na posse de Lula - Gazeta de Alagoas",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZXBrUmtFT1RLV0IxYzN3RFlmSzk3Mm13ZVhrVlFHejNmOWg1V3hTdUdrMV9lVkNkSWJKeGg1Qk0tcXBxNXQ2dFhqUU5HWUIwOF82YkxjbUJOc1ZjMUh4c0VsZGQwODR2Mmg4aGhQSUtZei1SUVZEUnd2YTFteUpaVE1hSlJUcmI0dzQycXYydTd2aDVhVDdpWVhFbEc5aFhBalVwblFNbE1QdDdRRkVweHFqVklOOEROaU9BRkZVcFdJY01BaU5B0gHPAUFVX3lxTFBPN1NkSmdVLTRCb0ptSTZNX2F2RHRwNDlJZnZHQnBYazNPR29UNS14a2VuMnNRNjNiejNaY1dpNzhnZ0ZrSW12SlVpMUpOaHN4SlVkYzRHR2F5eWxMZzM2SW5TV0JXaGhZQ2dUY2RiVElHZUdyYlZvMWhuaks5SUlMMjQwYjN1QWJkTmJwSUxZNXQ5VWpFSmhLc1hadkVOZXFlckFaVkJZRVFxXzRyV1lHYnRVdUlYczY2R0NNQV95WlBSWkZQVnBKZU15bmktTQ?oc=5",
-   "fonte": "Gazeta de Alagoas",
-   "quando": 1798750662.0,
-   "categoria": "brasil",
+   "titulo": "Governo de São Paulo sanciona orçamento recorde de R$ 411,2 bilhões para 2027 com foco no interior - Região Noroeste",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbG9POU9Ya3R4dW1QWUZBUkdyX3hWWXg2U0Vpekdfcmc1ekl5eE5yX3JGcVd6S2ZHUHRyOVp6elhWbWlQYVcyU2Z4NTFWVTNuZWJpZ0tCMTNFSExkUkNnVzNMdlNHdXlTQjZPYmIxUlUtZFY0bVAwWVB4d3RRNzBibk5JeGRPN1RNdmN3eHZwVXJEeU5jWUJJVWtDYXVrTEE5WVFBSU9kRG1kZHFCMDhueUZXTTY1eVhtN3FuV2QtVGV5UQ?oc=5",
+   "fonte": "Região Noroeste",
+   "quando": 1798746420.0,
+   "categoria": "estado",
    "fontes": [
-    "Gazeta de Alagoas"
+    "Região Noroeste"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "31/12 17:57"
-  },
-  {
-   "titulo": "Ciclone extratropical causa danos em 157 municípios do Rio Grande do Sul - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZEQ0RFc2hQcE4tTEdIa3FEZHBoQVZEdXFiT1FzTUVFei04Vlh5NWxzeE91NGNtTm5KS2JXWDZXQVNMLU9tQTB4ZlBIWU5XVVdoeEcxMWFNMW1wTlRzaHdNeE1LcDZabkk0cFhoak52cTZHX0FOZTlqZDBKZ2g4Zng2OGZ1MkhqYlNONm5YZ1Z1MWRQMXV5MGtaQ1pkYTVMbE8zeEdVdDhKSlpLaHR3WQ?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1798749932.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 17:45"
-  },
-  {
-   "titulo": "VÍDEO: Centrão fica com 11 ministérios de Lula e abandona Bolsonaro - A Gazeta Web",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTnQ4WU11MlNfbzV6amYwdzRGaUVrUENOSDdvYnBydDktdUdtc2M5MjR1V3ZLMVU5NlhyWEtnVE00T3E1dnRQTU5xX0dqMkUyRzBydEtFSE4wak16TkFrSDlxQVZ0bjVHd1gzSmdfcUp3by1oNVZUdkF6VjFuSFgwRVo4YkZIMmR3aXBNb1VfOS1FMGdIUjRkUXhCZ1N1ZTNnN3VzZ19B?oc=5",
-   "fonte": "A Gazeta Web",
-   "quando": 1798749544.0,
-   "categoria": "brasil",
-   "fontes": [
-    "A Gazeta Web"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 17:39"
-  },
-  {
-   "titulo": "Feminicídios caem 38,5% no estado de SP em novembro - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnJNcnc2YjdNNi13S0dOQVNZSl9VVEdzY1hLSGx2YVh2bnpuVURFajFfTFkzVGFYbXNFd1l0VVhUMGlBQnJLeXFjU1VHMVA0Q0dhVFN4T19jY0JxZllfQ0pIbm9lNUZFZGRxM0g5d3JBZExzZ3RDeTdwbVhtbUFiRFV1czhQbUU?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798749103.0,
-   "categoria": "regiao",
-   "fontes": [
-    "JORNAL DA REGIÃO"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 17:31"
-  },
-  {
-   "titulo": "Desconto nos impostos sobre a gasolina cai 10 centavos por litro nesta sexta - Folha MS",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWU8zS2xsa25ZdjdOalhyYjI4bXNvRG1lUktUTWFJUHR2RjlmZ1Z2N0NuMXJTQkVLNG9ZMjVnNGVON2lNalR1SjZOUXU4RXJaZWFvT1VDa3hOY3hmQWdDZWlITU1lR2M0S1BTN0tMRW1JZVcxTXBmNlZRZkM3MWxLbnE3UUdGclVsOTdSek1uUQ?oc=5",
-   "fonte": "Folha MS",
-   "quando": 1798749000.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Folha MS"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 17:30"
-  },
-  {
-   "titulo": "Governo reduz desconto do imposto e gasolina pode subir já no Ano-Novo - Folha do ES",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVklqbU92aXczNk5McUZiTjlLVmdlNkczSldILXJlRFp5WHB3RzhJd3dVWUNHMkJMTkQ5NHBTOHRlS3ZQUUxNT1paOXBneERCeHhXV1BvaUdPN0dEaGNWQUtOQTUwOFJ6UmMwSS12UHZveldXTnV5VXhwUlM3YzAyZkw2ZVVHOGxiRS1aMzFHME1kWDd1djUzRQ?oc=5",
-   "fonte": "Folha do ES",
-   "quando": 1798748096.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Folha do ES"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 17:14"
-  },
-  {
-   "titulo": "Brasileira de 22 anos é encontrada morta em apartamento na Itália - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbC01elQ4cWNaREJLTnNhajFCWmFGaERCazAyXzk5bzV6elpMbmsyS0lpQkdhaFd1cWUyakxHd0NBMVdxOWMtZ25ueGtpYVF5dnFSWm5uX3k4RlVIVTFRRkJQN252bk80SEJqbnU1bldSYjFqMWc0cFdDNE5iZzBsbDUxSGVKOGlGOTJHcnRScUtsZHFDNW1XZnJhTVRfMWVhdExlV0I4TQ?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1798747834.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 17:10"
-  },
-  {
-   "titulo": "Lula anuncia novos nomes e completa os 41 ministérios de seu governo - MRNews",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWt5WlV0bC1XX2dNaF94bW1sLXBQWF8wMHNDYmZULW0xRjJlb1VYUVlscExjeXBENElsVFhiZ1VtSkZZbnhmbEFKbmVqMFBqaHczVzh0MVQxX1o3U1FsY1VVWjd3b1ZoLVRmeXBPLWQxNEdyN3pjSS1yaUd3MnhvWTJkSldaaWRkb21pQXdwZ3U2SlRwZEFCMDl5THJ1TVVjUWNyTmpjMWhUM0pYanRhX0Fn?oc=5",
-   "fonte": "MRNews",
-   "quando": 1798747692.0,
-   "categoria": "brasil",
-   "fontes": [
-    "MRNews"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 17:08"
-  },
-  {
-   "titulo": "Supremo em guerra: O ano em que ministros entraram em rota de colisão - Congresso em Foco",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaG5yZjc4Y2J4RWFSRHJ6Q052aXVqQXI5SC1YSGlDckRaQ1hlU0xFai1IQ3NPN3pPT3J6Ui1YSDVGcUxfa3pQSElqOXJnTmFUUmpLVlBETG5mLVNYcjQxSzc3Q1Ftd1ExVkhiZnVINVVfSUZQX1FQWnZxemxWOTRxLUN3c3FuR2UwYUE3QkMtNS01M3pZZXRvajRWdHRpOVppTHdCaGZZZDR5UEQ5eXZheEgteElrMFlNc2c?oc=5",
-   "fonte": "Congresso em Foco",
-   "quando": 1798747200.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Congresso em Foco"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 17:00"
-  },
-  {
-   "titulo": "Mais um abuso de Moraes evidencia necessidade de eleger Rogério Marinho presidente do Senado. Veja. - Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42TzhabEp3UXRIbHU5c3YyZTRXU2NtNk1mRkdVR2NleWg4M2pTckQwVjBsRzRWLWVodmxvOWk3emFCSFR5WmJHamhNREhlVFZtT01SQ3JB?oc=5",
-   "fonte": "Instagram",
-   "quando": 1798746917.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Instagram"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "31/12 16:55"
+   "hora": "31/12 16:47"
   },
   {
    "titulo": "Sol ou chuva? Como será o primeiro fim de semana de 2027 em SP - Diário do Centro do Mundo",
@@ -773,46 +1157,18 @@
    "hora": "31/12 16:42"
   },
   {
-   "titulo": "GCM encontra depósito de drogas enterradas em área de mata em Sorocaba - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFo5empYR0NfdEZsY2pSM0JhMVI0RlRqS1MtcXRwUjNiTU9IZkxCWmY4RnpsdDltcHVIdllHZHdJTF8tNHB0UlhadnRTb1QyZnZYb0NxQWxjOWFHYUdWanZYeXJNTXpFa2xjcU1QUzJlTEVCcVZLeThtZmhMRlRmYWpnSi1PWGdxUVRTbUtsMGF5aW8zQ0JNRXBHMEVCODg?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1798745880.0,
-   "categoria": "regiao",
-   "fontes": [
-    "TVS+ SBT"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 16:38"
-  },
-  {
-   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmRUVWY4Wlhqd1lrQkEtQzhoMEU4QkJjUTltd3hERndCcnlsdjItQUMwY1Q1eF9raHJHbEh1RmxYY0hYRUJOLUpUR01yZlJZTHUxUjRKa2N4eTh6X3FiVjhvYkxTYS1odnQ0QS02RDV6dFNPTW0wMXh4YmtsNlV0WWlpNWxnb3Qybklpb2w2ekJhVHJ0Umd1dXJzdlJNYjM4Y3JuODNkeXg?oc=5",
-   "fonte": "Portal VV8",
-   "quando": 1798745765.0,
-   "categoria": "regiao",
-   "fontes": [
-    "Portal VV8"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 5,
-   "hora": "31/12 16:36"
-  },
-  {
-   "titulo": "Infraestrutura de irrigação do Governo do Estado injetou R$ 2,3 bilhões na economia sergipana em quatro anos - TVC BRASIL DE NOTICIAS",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSzNFVHptZ1FWRm5HQkdRUkhRWTBBOFBkY3F0MmFSLWY1alFCZzY2VFFBVF9KaUowaHpqOE5kNlJadEtmWUp0X3hzYVNlS0ZnLTdGR09jVWEwTi1zdHBYX21FbnRUQ2tYNXFhOFBjU0h1WWhpX3Y5Zlc5dzh6T05JMnhTR0QxZGFETFNtSTVHbUNFUEdHd0ZZTjl2ckJRX2JHMlVXLXdWTjhiZ2FBRGxmbTllMjE0Q0Mzczk0S05aN2tpMmVWNWxmQ2ZERTFNXzlTMjc2ZlNaSlR4VWtxRi13?oc=5",
-   "fonte": "TVC BRASIL DE NOTICIAS",
-   "quando": 1798754947.0,
+   "titulo": "São Paulo autoriza climatizadores portáteis em hospitais - Diário do Estado",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXhBV1ZrNEY5ZUZpYmRyWnR3UVhRWTBudWtmLXdyWUFIV1BkdGQ2TWR6TlViVlR3OWlQMFNSN1BEUHp3ZG95ODJsSFF0VTZtLTVKaXVXcTUtbXM2TTFOVEJEaDFrQUZpS1hGVFp2a0dkRzk0TjVzUW1MV3NKaHEyUTJ6cWdaVldqSHpQenluRDVvN0U?oc=5",
+   "fonte": "Diário do Estado",
+   "quando": 1798766538.0,
    "categoria": "estado",
    "fontes": [
-    "TVC BRASIL DE NOTICIAS"
+    "Diário do Estado"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "31/12 19:09"
+   "hora": "31/12 22:22"
   },
   {
    "titulo": "Emgetis avança na modernização do correio eletrônico do Governo de Sergipe com mais de 2.800 contas migradas em 2026 - REDE BRASIL DE TELEVISÃO",
@@ -829,32 +1185,18 @@
    "hora": "31/12 17:30"
   },
   {
-   "titulo": "Governo da Bahia amplia investimentos em mobilidade e avança na integração dos transportes no estado - REDE BRASIL DE TELEVISÃO",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2F4aF9OX3FDTVpPQi15dVFLVkZwTHpiUjRwUXJXeFIxRzV0TktUZ1NvSVUtNnF6b3FpbW5PWDZyX1d5TmwxY25DOC1nczVYZ0s2YV9FNDRiSmU0c0c1TzNpY29teWFfSmZPYm93bmJWNjlYZWVJYWc3UVRwSEJJaTh3OENVTVFmb0NlLWdRcG0tSlNFaGRTR015djBIUDRsalNYUlpwSWdCaXZZX1Noc0dWTWlrZk8yQUZNYmdUWmUyV1hSdGsxS2dObHRaY3M?oc=5",
-   "fonte": "REDE BRASIL DE TELEVISÃO",
-   "quando": 1798746370.0,
+   "titulo": "Governo da Bahia amplia investimentos em mobilidade e avança na integração dos transportes no estado - vamos adiante",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlZzc1ZESmZCZGFNNE5NckQxSmFoU0xQcXlYLVVxaGxoeDk2aHlkR2JmQUQ5cnlvTTNvMEpYeXBXSmN0Z3FLSEt6cUFHTzFGRERvMFM5dnNuTkFld3lNWGw5cFo0MkNyaUFNdDdQRTVseE01TGhPS0c3RHZvb2hxNXhRRWt6VkM2Mjhrc0k0RFgyMXptR1E5ZDZKX0U2RlgtVjJCSzU5akhhT1NwYmZxMi12TVA5U1A5Q0JacWNDejQ3Q05iN0dFQUE0QlhlVnNoUkxxZVpTRk1pN1E?oc=5",
+   "fonte": "vamos adiante",
+   "quando": 1798746908.0,
    "categoria": "estado",
    "fontes": [
-    "REDE BRASIL DE TELEVISÃO"
+    "vamos adiante"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "31/12 16:46"
-  },
-  {
-   "titulo": "Governo de Sergipe amplia estrutura da Perícia Criminal com R$ 3,3 milhões em investimentos - REDE BRASIL DE TELEVISÃO",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWJzQVR4RjlFUnhGaEowcmIzeDhaYTJ6VHZBdXpnb2lZTVFLUVJyZmhvN3JPcDhVc0FtZmVtbk5LQldYUHQ5MXNjX1ZFaTlIQ2M1SlJBMFBHVjBnMENyYjl3YlRZcXhpdldORmE5eVJ1NThJckJybnM0MUpTcktPZUdldEp0U09UOGJjVTRHUjk2MHNqMF8yZXdmSngtTWl6Wk5lci1PTHNUTHBTaVZWcThsMWZWVHRLTmltM191SVdFdw?oc=5",
-   "fonte": "REDE BRASIL DE TELEVISÃO",
-   "quando": 1798745717.0,
-   "categoria": "estado",
-   "fontes": [
-    "REDE BRASIL DE TELEVISÃO"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "31/12 16:35"
+   "hora": "31/12 16:55"
   }
  ]
 }
