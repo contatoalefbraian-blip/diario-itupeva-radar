@@ -1,74 +1,136 @@
 {
- "gerado": "01/01/2027 10:36",
- "desde": "01/01/2027 07:35",
+ "gerado": "01/01/2027 14:11",
+ "desde": "01/01/2027 10:35",
  "pautas": [
   {
-   "titulo": "Morre cliente esfaqueado oito vezes por travesti no Centro de Jundiaí - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWF9JQU1hcDNseHN0SllzME1HYWxpdFFrMmxBS1BMNjk3Q1hSNWU0WUdjY3VORFM0WDJJZDczeUZVMVdwSEZWZEtmeFFYUHd0d1RBbC14Nmx1N0NGVkdrWkhjeTdrLW9KcG1MUXdjd2NVcHdJRTBUOENPUU55WXN4TmdKcGJDeHZRU20tOXNpdlpueVdOak0wd2NXelhTTWdT?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798808119.0,
+   "titulo": "Homem de 41 anos é encontrado morto em Várzea Paulista - G1",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckk0dWVEN24wY1BlbXlQVlYyRXVLcFk4YUE0M1k5NEZycGxKR0pEdlBlTDhERnVHQldMSFVYRThNMldoVTRCMjhhS3ZvTzB4bGtQWi1DQzJjWk0wQUdFZnBjY2xJUGhvQ3ZFODRiUFFEOXM5NDBjcDZtVnVGMjdKQVRvUEJHVy1DQmhxVmZxcTRVMGxNbzZyUTZ5REZma1FiOHQxV0FQUldscEZfUFHSAbwBQVVfeXFMTjlwZXNGODRfTzdCOGtGeEs3MlEtdV85eVJWd3hDR1RWS04wNmpwNm55TG9nZ0JYaHNWa2tPWWQwdkVMMVdvMWNQN1lwMC0xN3lrOFhLZXR1cXRHVHBhdVF1RTJHQkF0UXZ6ZC15aHI3c2VDVEhBbV9vdmtER1V1SjFJLTRrLWVDUXhlZDNvOEFFeWpGeDV6cm8zbmhBSU5OY002N3hyX3lqQUdGOUhRdUhZTG9KVG8zX3cxU0w?oc=5",
+   "fonte": "G1",
+   "quando": 1798815054.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": true,
+   "assuntos": [],
+   "pontos": 14,
+   "hora": "01/01 11:50",
+   "foto": "a8584f95c0bb.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1201x712",
+   "foto_qualidade": "media",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/homem-e-encontrado-morto-em-varzea-paulista.ghtml"
+  },
+  {
+   "titulo": "Homem desaparecido é encontrado morto em Várzea Paulista - Correio do Povo Penedo",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVBFeFlxd1owVFJ1ZTI4V3dBNjJCUGFHMGtnd0lhNUVuRG4yZTlqY3dmb0pQRVdVY2hqUjdxZHQxU0JIWFluS1B5U01Dd1BHaS0yVUc1ZmhId0gxQTRXWllvUkJTZ0NYVFlrUTVBSTJWdV9YQ1VwTzFDbEFTSVA1NkpPT2VMYkR4ekFtQUV6SFdvbllneEVpc2U1dnllQXVHbkZ6bm1CMHhOWG8?oc=5",
+   "fonte": "Correio do Povo Penedo",
+   "quando": 1798822622.0,
    "categoria": "regiao",
    "fontes": [
-    "JORNAL DA REGIÃO"
+    "Correio do Povo Penedo"
    ],
    "urgente": true,
    "assuntos": [],
    "pontos": 10,
-   "hora": "01/01 09:55",
-   "foto": "79a4fff86d4e.jpg",
-   "credito": "Foto: JORNAL DA REGIÃO",
+   "hora": "01/01 13:57",
+   "foto": "0ef11b69a89a.jpg",
+   "credito": "Foto: Correio do Povo Penedo",
    "foto_tipo": "materia",
-   "foto_tamanho": "1200x600",
+   "foto_tamanho": "1201x712",
    "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2027/01/01/morre-cliente-esfaqueado-oito-vezes-por-travesti-no-centro-de-jundiai/"
+   "materia_url": "https://correiodopovo-al.com.br/noticia/2027/01/01/homem-desaparecido-e-encontrado-morto-em-varzea-paulista"
   },
   {
-   "titulo": "Homem é preso após furtar oficina mecânica em Sorocaba - TVS+ SBT",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2xLVExNUXBpTzM1X1VLTDZmQi1iQjVWWV9LMWwtUEYzaDRqWTRvMlF1dFh1QXVIcmlnZ3FHbnI3MTJyaUNvTVFaSmNvNGZidEhoY0NPTzNVdWltT3o0NHJyVDdzcW1UZXVuM1pUdkdHWkRVQWtoamQteTctZXBoZ3VwbkY4SENkZVE?oc=5",
-   "fonte": "TVS+ SBT",
-   "quando": 1798809300.0,
+   "titulo": "Jovem morre afogado em lago do Vale Azul, em Jundiaí, durante a madrugada - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWTVueGZXQTdoOHJNNUh2Z1p4RVdWN2RoODlrbmtPX3lDSU5zMWd1Sm5IMzBoNUJqTUFnYXRhMDlmZXY1Z21BU0lsVVMzU20yaTYtMExyX2Y1UWZ0aHFLSkdvUkpzN2RENE4zMF9uQ0tEYVZkUFZTRElDTEdmai0zWGZPa3pjUkRhaGNB?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1798814811.0,
    "categoria": "regiao",
    "fontes": [
-    "TVS+ SBT"
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": true,
+   "assuntos": [],
+   "pontos": 10,
+   "hora": "01/01 11:46",
+   "foto": "3d9ea3da472e.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1400x930",
+   "foto_qualidade": "hd",
+   "materia_url": "https://tribunadejundiai.com.br/policia/jovem-morre-afogado-lago-vale-azul-jundiai/"
+  },
+  {
+   "titulo": "‘A casa caiu’: quadrilha flagrada desmontando motocicletas furtadas é detida em Itupeva - G1",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdTI1T05aZXZqWnlzRTBNc3hpRjk4WnFaSHBlN2x3NV9EQUVNOGZjbnZFUHBHQ2d6WXBKU1lfSnB5UDBwWTJMcEJLZFBma3ZFRDFqcWVpaUtZZk1BREZtMmhPWGN0eEQ3cEhWd1N6U2ZlSWlhcVB2bWNRRE9rTkVYcmtJQkdIc0tNa1FnUXUtd0JMNGY3SWdfTU9PQlAxVkxwMmFMU21sRUpmV2hUUXpPUXJRZjFndGFvT2xXNjAzcFdFUjVidzk3WGkxdVNNem9QaXJYQkVWWU5VRE5nS21HYzJQQ2TSAfMBQVVfeXFMT1p6eWtaSHROSXZsRS1HMGVWYk9RMnFtZjVpWFdtQlRRMzVMem1fUjVueGpXMG55a05POThKQWlOeUw1VUdkWEUtWG1OdDZ4U0lNNzA1eTBMTjlNMVRKMWRaWUFWajJzZU04RGVQNWthMkNLMUVYQmpwTU84eEtzcEl6U2MzeEVoTkNMbVNPSGoxSUc1Zk5NaWpGTDd4QWFlUHJqLWhRR21xRWhMN2RablQ1OXQxWkVHQkdXcjM4aGdwN1ItWlBMUS1yXzAyeUowLUZTX1JRY24wUjFMTHFNYTB1NWFEaFJMdlRFalBUNVcydjdj?oc=5",
+   "fonte": "G1",
+   "quando": 1798819584.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 9,
+   "hora": "01/01 13:06",
+   "foto": "dbb32e25d624.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1270x700",
+   "foto_qualidade": "media",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/a-casa-caiu-quadrilha-flagrada-desmontando-motocicletas-furtadas-e-detida-em-itupeva.ghtml"
+  },
+  {
+   "titulo": "JJ: Jovem de 19 anos morre afogado ao tentar atravessar represa - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVqcy1hNEFmUGlMT3pPYWpPRGNIOVV0WFFkcGpuVmJEUmZJWUtCMTJLazQzVDl1a2tGRUE3SzRwdnA2TnNnOXpJWVhWcjFmWlJtNTV2TE00d1FVOEZNTW9rX2ZnN3NiOERUWVdEcEFEWDM4dmlzd21TaU8tdHBmODJtRUdCQzNhOVRTN2VVemlKR1ptN1pvUm0tRzE4Sll0ZnMxaG9PM0ZHazdIM0h6MU1pa0Z0VWhDcWd4YmJlQQ?oc=5",
+   "fonte": "sampi.net.br",
+   "quando": 1798814038.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "sampi.net.br"
    ],
    "urgente": false,
    "assuntos": [
     "seguranca"
    ],
-   "pontos": 7,
-   "hora": "01/01 10:15",
-   "foto": "582dd8482024.jpg",
-   "credito": "Foto: TVS+ SBT",
+   "pontos": 9,
+   "hora": "01/01 11:33",
+   "foto": "a30b975b5689.jpg",
+   "credito": "Foto: sampi.net.br",
    "foto_tipo": "materia",
-   "foto_tamanho": "800x600",
+   "foto_tamanho": "1200x800",
    "foto_qualidade": "media",
-   "materia_url": "https://www.tvsmais.com.br/homem-e-preso-apos-furtar-oficina-mecanica-em-sorocaba/"
+   "materia_url": "https://sampi.net.br/jundiai/noticias/3028871/jundiai/2027/01/jovem-de-19-anos-morre-afogado-ao-tentar-atravessar-represa-"
   },
   {
-   "titulo": "Férias em Jundiaí: programação cultural, centros esportivos e parques são opções de lazer em janeiro",
-   "link": "https://jundiai.sp.gov.br/noticias/2027/01/01/ferias-em-jundiai-programacao-cultural-centros-esportivos-e-parques-sao-opcoes-de-lazer-em-janeiro/",
-   "fonte": "Prefeitura de Jundiaí",
-   "quando": 1798809180.0,
+   "titulo": "Jundiaí bate recorde de temperatura e registra 39,7°C em meio à onda de calor - G1",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjdDUG1YakRPTDRFYnRDM2kzUVNXUFg0dzh5VUtfd2x6Y0dSbmFFeENmVzBjSm9hOXdrOGRVVFdGR3B6bEdIWmxWa1YyR1l0MnZZc0lxYmNLWFBoQldrcEhLYzZJYllTQTh1TnFqWFVsVTRtSG42Qm5WZURkeklxaERxNm5RLVJyMHUwVEYyci1UVGJLYmtCZtIBpwFBVV95cUxOY1JtMUpKLVNvYkNWZjJ2SmgzSWNGLTY5OTlSVEN4ZzFFSmRNdktUUDBrOUR6dFRuaEJ5eGQ4U082V24wWElzaV9sdEtBaFF3X2p1eUVaWld1cXplSmdxOW1MbzNsV01GX09PNE5qSTFoRXVEMjFkcU1ieGJYZk1VTlk2YjZTSHhXaV9UUXYwZlJxLUlzVjJGNVZsQ2R3ZXU3NkgteDBLbw?oc=5",
+   "fonte": "G1",
+   "quando": 1798812468.0,
    "categoria": "regiao",
    "fontes": [
-    "Prefeitura de Jundiaí"
+    "G1"
    ],
    "urgente": false,
-   "assuntos": [],
-   "pontos": 7,
-   "hora": "01/01 10:13",
-   "foto": "6a91ce86d5a8.jpg",
-   "credito": "Foto: Prefeitura de Jundiaí",
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 9,
+   "hora": "01/01 11:07",
+   "foto": "30e5a2b102fa.jpg",
+   "credito": "Foto: G1",
    "foto_tipo": "materia",
-   "foto_tamanho": "1600x1067",
+   "foto_tamanho": "1280x853",
    "foto_qualidade": "hd",
-   "materia_url": "https://jundiai.sp.gov.br/noticias/2027/01/01/ferias-em-jundiai-programacao-cultural-centros-esportivos-e-parques-sao-opcoes-de-lazer-em-janeiro/"
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/recorde-temperatura-jundiai.ghtml"
   },
   {
-   "titulo": "Motorista de Uber quer devolver dinheiro recebido a mais, por engano - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZiakVyLUxwQWR5cF91cXNtTFM1ZThQb1pzSWhDbW11WFE5YTB4THEtU2Fkak41cjRrWFI2eHBRN0c1UGI2TGJXTVNGT2s0WE9fdF9YMDE0WUFCUXlobi1RVnI1V0w5a1BxSkpuRTNqQXk3T0YwdzhtM0xqYXBIZkRyOE5DUGVBZjlVVjVrdGlNUnM0NzFScjN3eGVTdw?oc=5",
+   "titulo": "Espaços culturais ganham rampas de acessibilidade e Jundiaí avança na democratização do acesso - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3YtX3phZ3g1OFUtWVNLMVM4VjA4VTBpUWRhaVNiNVQ2eDNEWkZHdkZBWGpnTHdzVzN5Rk10ZXNULTQ4X29OMEYycy1lTnU0UFRQQUVoa25iRHJDUXdpOU0yWVV6Zy1GbmpPRENLX0VISFdIeXNrRlkwZGZtWWR2V25TSUl6TTJiZ0dSdGRkeEpRYVFEaVBTb3lNcTU?oc=5",
    "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798807151.0,
+   "quando": 1798822917.0,
    "categoria": "itupeva",
    "fontes": [
     "JORNAL DA REGIÃO"
@@ -76,127 +138,418 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 7,
-   "hora": "01/01 09:39",
-   "foto": "a4936db80e90.jpg",
+   "hora": "01/01 14:01",
+   "foto": "aa4ad8393d39.jpg",
    "credito": "Foto: JORNAL DA REGIÃO",
    "foto_tipo": "materia",
-   "foto_tamanho": "800x450",
+   "foto_tamanho": "1200x630",
    "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2027/01/01/motorista-de-uber-quer-devolver-dinheiro-recebido-a-mais-por-engano/"
+   "materia_url": "https://jr.jor.br/2027/01/01/espacos-culturais-ganham-rampas-de-acessibilidade-e-jundiai-avanca/"
   },
   {
-   "titulo": "Onda de calor continua. Veja até quando - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wa0dnbWxReVpSVnlBRG9GRlltdDVOcXVDQzRyajRPR2tTVTNNNEFpR2lBVTJrdVFEUVc1MDMwa095anZHZVlJdUItUmkwdlV6aWVzMUJ3d0E2ZUQ3NW04eVF6WE81Zl9OdFQ2MFB0eTFfUDdYbkdV?oc=5",
+   "titulo": "Sete apostas vencem o bolão da Mega da Virada - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3E2UVI4THVmRmdjUmJndW9tUm1fYlNSbFVwbGhNYURfY3pkWDU5LVg1aVVWYnhHQnFEUHNGYWRXVDBLUjlQX0NCT3hFTDExSzNCajN5T1pXaXBhbzVxNU1jbjl6d3RYaTNkVWo1YTlza1NnOVdLNi1qdEk3aC1rdQ?oc=5",
    "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798804773.0,
+   "quando": 1798822017.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 13:46",
+   "foto": "049294557d48.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "800x445",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2027/01/01/sete-apostas-vencem-o-bolao-da-mega-da-virada/"
+  },
+  {
+   "titulo": "Terapia assistida com cavalos ajuda pacientes em associação de Jundiaí - G1",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUFRHYXBmTEZDYTlidXNsbjV2WjVZV0NPekI3ZndyZWp0eUdGZ2dyYnRBUTBtajFkSFNlSXNpZDREcDJ4dzdkM1pYY3NObWhQcGpBNkVqXy05QnE0ZEZZMks0enYtTnNQaUxGa2p0SGxaTDJRQS1YU05VMXU2TXlUVFB4ek1iSGFadmFwTmkyOUoxM3M2SkZKbnRCR01ZYjI2WlphODBDWE9HaFVqU2tNdEdDSmx4WnJacG84bU9DNHlndTVmUU9tRVpnMm1iR0JadkhFZUF2UUJBd2xjRjViVTlRMHVRN0pIWFlLZlhNVTVNYTjSAYICQVVfeXFMTmtjb3lKQzhjS2JnZDZ4NVlyQ0o5TXJ2R1lEMWNYXzE3ZWF2ZmRQLUpnU1lQZDVwOXE4aG56czJ3T014VUZpY3lVUVlBMkVVSWxENFRhRjhSWE1xSHBOa0dhY1duNjF1VXJFcVZ3Z2hEb0M4WUhvSk5yaWNtLWtMRW9lWmhvaTRBcl9iaWVzUXF3bm5QR1FNdEtOVDZrWERnVlFiSi1MTWZWWHJwQVE3NFU5T1g4Tm8xckY3SWQyY25obkRlWTdmQWZRUWhYTWxrQXlNMEd4LTZaV2FUaEw0NWVTdGhPbDlQVXp6RXAwS05NNnQyMEQ0TC1ZQnZIRHUwV0hn?oc=5",
+   "fonte": "G1",
+   "quando": 1798821314.0,
+   "categoria": "regiao",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 13:35",
+   "foto": "59cd1609cf59.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1280x720",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/terapia-assistida-com-cavalos-ajuda-pacientes-em-associacao-de-jundiai-15376787.ghtml"
+  },
+  {
+   "titulo": "Antena 10 FM - Antena 10 FM",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1l6ekRyOHpsRjY1YlBRb1dpWjBJTXA3cmlGamRqek5JOFVzdzJjbWlBdUZrZmxsOExDZUZNSk9aS0szMlFaRmZHRkVEMTJLQUxZaVgyU1JwNnotSmFrWm9KOFI2eG1JVzZrQm45ZEdpWncwVXhGeGF2TDZldVhpYldPNFhoQ25pcnpZRjExbTBZdWUyZ0N6R09MVkM0S1pENTg4QUtaU2VjREliNXEzcEZJeVNrSFFZd0VJTXRJUjlOSUM4YTBtcW1sUkQyUQ?oc=5",
+   "fonte": "Antena 10 FM",
+   "quando": 1798820077.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "Antena 10 FM"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 13:14",
+   "foto": "00ab232d9a32.jpg",
+   "credito": "Imagem ilustrativa: Daniel Pavan e Silva / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x900"
+  },
+  {
+   "titulo": "São Paulo anuncia contratação de Cícero Souza - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTh4ZWRmOGlabVd0eU90Zm9CU2d5b29YTUF1UDk1TEFNbUJaQ0Z1cHM0a2ZHU1hRQjItQzhYLTk1Zjdlb0w2TFM3RElieFJWaEtDOWc1dnF4WEtXTFRmQUhLcTZhXzVuMkdoczBrVEYwMlFMdE8xTS1PZEhvZEJjX25iNEczNlNleFkyY1pFMDd0b0ZZN0lj?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1798819678.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 13:07",
+   "foto": "6bd14e1b1221.jpg",
+   "credito": "Foto: Tribuna de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1250x895",
+   "foto_qualidade": "media",
+   "materia_url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-anuncia-contratacao-de-cicero-souza/"
+  },
+  {
+   "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal - G1",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5",
+   "fonte": "G1",
+   "quando": 1798819670.0,
+   "categoria": "brasil",
+   "fontes": [
+    "G1"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 7,
+   "hora": "01/01 13:07",
+   "foto": "3054302728ca.jpg",
+   "credito": "Foto: G1",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml"
+  },
+  {
+   "titulo": "COMÉRCIO GANHA UMA SEMANA DE DIVULGAÇÃO GRATUITA NA TV ITUPEVA ... - Instagram",
+   "link": "https://www.instagram.com/p/DhqFH1SBOqw/",
+   "fonte": "instagram.com",
+   "quando": 1798817068.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 12:24",
+   "foto": "b25c796287c0.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1195x1600"
+  },
+  {
+   "titulo": "Espaços culturais ganham rampas de acessibilidade e Jundiaí avança na democratização do acesso à cultura - Prefeitura de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZnNTUlZNZW80c1JCMU9sbzN6MW1pSUlwejhraWtYYmpYaTFJbTdGMGVlWlFoU1JpVGZuNjRDQmx6RmEwdm1XMGkzWEViWTBkU0lYSmNwdXQwOEROc0VXNWdxTGZpOGNndksySExPX21WQUFWanRDWHpQRGVjVFJqVGF1bnhvMFFlZm5XYmRRNnFOYXU2UFl4VVBMUE90YVplVnJfR1c1TzFtSzRrMFpvV3pUeURTdWxxcFVtZnlqVFctOEZTOUJoTWQ1emJCalRCbExpOTFmR2lLaFpnQ01ESjVySU12Zw?oc=5",
+   "fonte": "Prefeitura de Jundiaí",
+   "quando": 1798814220.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Prefeitura de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 11:37",
+   "foto": "dc35bf0d3a1a.jpg",
+   "credito": "Foto: Prefeitura de Jundiaí",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x1067",
+   "foto_qualidade": "hd",
+   "materia_url": "https://jundiai.sp.gov.br/noticias/2027/01/01/espacos-culturais-ganham-rampas-de-acessibilidade-e-jundiai-avanca-na-democratizacao-do-acesso-a-cultura/"
+  },
+  {
+   "titulo": "Jovem de 19 anos morre afogado no Vale Azul. Amigos transmitiam travessia pela Intenet - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0l1a0pnODZYSmlTdnFvdEdwOXpuMVJiSkptTkl1X2hDYmdzTDlxRFVKOVRhME9rNVg0SkZUWEpzSXVNYXROZ3dTY2NIQ0ZtcktjUndXdmU4YlM1YU5KNXQ0Yll3UmdYdG51aVhLNDFqZ1gxLTBNR1Awd24tXy1XWWVyYjd1b0pLSnc4YVI2QkVPd1FyMWhsdk1QbWJ6aHg1M2E4SDV5MU1BZUQ3Z0ZTTEp3bw?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798812887.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "JORNAL DA REGIÃO"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 11:14",
+   "foto": "8e4a5a53a53c.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x600",
+   "foto_qualidade": "media",
+   "materia_url": "https://jr.jor.br/2027/01/01/jovem-de-19-anos-morre-afogado-no-vale-azul-amiga-transmitia-travessia-pelo-celular/"
+  },
+  {
+   "titulo": "Jovem de 19 anos morre afogado no Vale Azul. Amiga transmitia travessia pelo celular - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQXy1rRk9nSVFIRFhOeFN6SUtSb2Q0UjRvWFZxcVYxSi1LNmJxQmdfZjRqSURoWXVpUVMwTnUtakJOVVgzU0tnYUZlT0NKVXBHZFlUNm02SG5sZXI3SlJTem1YWFRRZG5mVFpieF8yM3JESGY4cXU1X1JNaVZ0cHdQSzktb2tUUU9qb0dYQkJ4VEhhNURaNVJhLU9nOUpaYmRFd0RBa2xDZnZubXpFTzBub3o1TXl0TFVj?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798812887.0,
    "categoria": "regiao",
    "fontes": [
     "JORNAL DA REGIÃO"
    ],
    "urgente": false,
    "assuntos": [
-    "clima"
+    "politica"
    ],
    "pontos": 7,
-   "hora": "01/01 08:59",
-   "foto": "3225cd309d0e.jpg",
+   "hora": "01/01 11:14",
+   "foto": "bea9e1aa6450.jpg",
    "credito": "Foto: JORNAL DA REGIÃO",
    "foto_tipo": "materia",
-   "foto_tamanho": "800x445",
+   "foto_tamanho": "1200x600",
    "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2027/01/01/onda-de-calor-continua-veja-ate-quando/"
+   "materia_url": "https://jr.jor.br/2027/01/01/0101jovem-de-19-anos-morre-afogado-no-vale-azul-amiga-transmitia-travessia-pelo-celular/"
   },
   {
-   "titulo": "Festas do Figo e da Uva abrem calendário de eventos na região de Campinas - vtvnews.com.br",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xT1hTUXYyOTVGV3BCTGpCUXBWLUdBdDd0SWRsZjRTVDRyX01qR1NUUEdCNTU2eUJvdlVQRnVLdm1VN0Z5aHJtOXJfdGFvVTdXTFd6ZEcyVzBTWG1VNDRHVFFuc0xwdjN2a1AwY3JWbE5Jczg?oc=5",
-   "fonte": "vtvnews.com.br",
-   "quando": 1798810200.0,
-   "categoria": "regiao",
+   "titulo": "Férias em Jundiaí: programação cultural, centros esportivos e parques são opções de lazer - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0lKS0N1eUt6NXJSbnhSNWVQYlQ5akpkc19iWUlsZVAxV19Id0hxelloeFFPcEU3UWpodFJ1TFVscnN5QXh1SGVScUF2QW1QVXBMWWl3VUhzTy1aeERWN29kVzA2RllfRDhUM3ZpYXRYMF9GTWRSSGNaZFRWZ1NMaDZwd2dvWlltU0toR2hSbzVaZ3FjQXJWRGFVQ1dPeGloMzAtTzFLRkU1amRX?oc=5",
+   "fonte": "JORNAL DA REGIÃO",
+   "quando": 1798812100.0,
+   "categoria": "itupeva",
    "fontes": [
-    "vtvnews.com.br"
+    "JORNAL DA REGIÃO"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 5,
-   "hora": "01/01 10:30",
-   "foto": "26b4fa99df43.jpg",
-   "credito": "Foto: vtvnews.com.br",
+   "pontos": 7,
+   "hora": "01/01 11:01",
+   "foto": "24e685b61ebf.jpg",
+   "credito": "Foto: JORNAL DA REGIÃO",
    "foto_tipo": "materia",
-   "foto_tamanho": "1200x675",
+   "foto_tamanho": "1200x630",
    "foto_qualidade": "media",
-   "materia_url": "https://vtvnews.com.br/campinas-e-regiao/festas-figo-uva-2027-rs/"
+   "materia_url": "https://jr.jor.br/2027/01/01/ferias-em-jundiai-programacao-cultural-centros-esportivos-e-parques-sao-opcoes/"
   },
   {
-   "titulo": "Governo federal inaugura 2027 com novas diretrizes para o controle das contas públicas - www.plantaobrasil.net",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3FGY1lKNmV6TGtmbndwcHRQR2RTQUpPZ01PRElXQU50QV8tYVBEbHBwdFdqR25tQnF1bWFVa1FPanBVMlItZGtKQkJETVF3SWhsbmdSUmhKQkV3dWtvVC1PYXJiTW5IVzFKRlRPTXdWQ09YSGQ4TUpkMUtqZl9FZ3pVc3hKaTdMTXVMNXViUUJLV21pMkVTQk9EWUotQ1NIR3ROVFVzRmdnYWhvYXk0NzZ4a2preTI2OFh3WUN6UExMdGp0dGNYMG95MGg?oc=5",
-   "fonte": "www.plantaobrasil.net",
-   "quando": 1798810191.0,
-   "categoria": "brasil",
-   "fontes": [
-    "www.plantaobrasil.net"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 10:29",
-   "foto": "0beed2f6d558.jpg",
-   "credito": "Foto: www.plantaobrasil.net",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x799",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.plantaobrasil.net/noticias/172192-governo-federal-inaugura-2027-com-novas-diretrizes-para-o-controle-das-contas-publicas"
-  },
-  {
-   "titulo": "Fux propõe acabar com as Turmas do STF após embates com Flávio Dino e Gilmar Mendes - Revista Fórum",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2VvSVVCM18xUno5RzYyeG1LWG5xb2JSUUI2VjduZnVWRDZqTG5UMTFoSDBDRzVObEJ1U1ZBMUw4UlhlazNnRjZTTXhPU2FIZzVYcFI4eHZ5ZGtHcjN1Q3cxYzhOUHRhUlZuRXptMnpiX1pkb01ZUEZhVXFkY0RWVnFWcUhwRDEwS3RpMlJMNGpVSkE?oc=5",
-   "fonte": "Revista Fórum",
-   "quando": 1798810057.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Revista Fórum"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 10:27",
-   "foto": "58b917809c12.jpg",
-   "credito": "Foto: Revista Fórum",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1600x1066",
-   "foto_qualidade": "hd",
-   "materia_url": "https://revistaforum.com.br/politica/fux-acabar-turmas-embates-flavio-dino-gilmar-mendes/"
-  },
-  {
-   "titulo": "JCNET: SP: Free Flow com 11 novos pórticos na virada do ano no Interior - sampi.net.br",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTdHRkc0TTRPdldiX0hPQnViVllRQkFQbGhqQVZJREtfRGd2Ykp6VWN5aUNPLV83cVNhcTQzYnptbkw1c2FaVXdNYVRqa09fOEN3OVlMajBvcTRSaDFSZl9UYkNtbThqdUx1aTlCd0FmWVBuQ3ZvV3FiNUV4dHVrTHY4QUExSEFfS09ab1Z3eDNpaTRIMWJFdGdHdUdTeUxTZ3I3X1lNRE9zNEdxTzdrYzloRUFWUGNGbVViWk9UUlRjTGQ4VUVuQnF0Yw?oc=5",
+   "titulo": "JJ: Venda de uvas em bancas de rua mantém tradição de fim de ano - sampi.net.br",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEwyMWhvaUlFaVJfQkNSRVo1cTZMdER5UVZqOFJhdHRoMXNOVmNiLWk4UUl3MTlXSWVOTFBUWVlDcTVwdVlsUXBxOXVQaFBiR2VORXpKMXNOZm9pY0t0eVBVeEtQbHJIaDVKU0EyZWJlWXdGRTNDWDdGUDlmZmMxNjkxQ1FGblYzNjVweXVlRTR2b0RkUnowZG9BaFhkR1dTRWtBeEV6dllnVnN6ZjkyWWY1ZFBIQ3phbGFQUE9RUFZVQQ?oc=5",
    "fonte": "sampi.net.br",
-   "quando": 1798809923.0,
-   "categoria": "estado",
+   "quando": 1798811895.0,
+   "categoria": "itupeva",
    "fontes": [
     "sampi.net.br"
    ],
    "urgente": false,
-   "assuntos": [
-    "transito"
-   ],
-   "pontos": 5,
-   "hora": "01/01 10:25",
-   "foto": "441feb982fea.jpg",
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 10:58",
+   "foto": "fe30c0f35294.jpg",
    "credito": "Foto: sampi.net.br",
    "foto_tipo": "materia",
    "foto_tamanho": "1200x800",
    "foto_qualidade": "media",
-   "materia_url": "https://sampi.net.br/bauru/noticias/3028751/bauru-e-regiao/2026/12/sp-free-flow-com-11-novos-porticos-na-virada-do-ano-no-interior-"
+   "materia_url": "https://sampi.net.br/jundiai/noticias/3028859/jundiai/2027/01/-venda-de-uvas-em-bancas-de-rua-mantem-tradicao-de-fim-de-ano-"
   },
   {
-   "titulo": "Luiz Fux propõe extinção das turmas do STF e novo quórum para liminares - Portal VV8",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPXzRRdGx2VU43NjU5YWhnNThxRWNCa2hPdFhDQXhOZ2ZPWmhjTjFhdFlldUVoTVZmelB0NFR2bm4zRU0yMGM1Q0NyRnRnN2syMVBnbUlCdUpRRHl6V0plUExzUWJOaVJXcWlwVUd3OFRCWGZKMHVTcldQU3lQbFVjSkpPSXJid0JiX1BCczZoa2JmV1ZYN3kyRXUzVTJqdU85M2xhWUVjbVpXbjk4c2FN?oc=5",
+   "titulo": "ITUPEVA: PONTE ESTAIADA ATRAVESSA TRÊS GESTÕES, ULTRAPASSA R$ 9,5 MILHÕES EM ...",
+   "link": "https://www.instagram.com/p/Dhp7GfcFncM/",
+   "fonte": "instagram.com",
+   "quando": 1798811378.0,
+   "categoria": "itupeva",
+   "fontes": [
+    "instagram.com"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 7,
+   "hora": "01/01 10:49",
+   "foto": "9dd93dd218c7.jpg",
+   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1195"
+  },
+  {
+   "titulo": "Férias em São Paulo: veja opções de parques, praias, museus e passeios para crianças de todas as idades - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekhXalA0QW9uaml0Tl81QmRHd0lqSF9lbm1WcEFKbFFLTzluYWwyN1BUS1daVHdfaWtJYUV2MFlUNzY1NTY5cHR1TTRHbTZKelRDclllejVTQllZcE9UYjVtS0VydTd6WUdJMU1RUl9vNE9laTh5SENGN1M3SGhkSjk5ek5pUnpyY0lsbGxhUkEtMEh2NkVHWWVRVTZVY2tPU2x0aHpaX1dTSm13YVhCUDRObHBxemlBQzBnYWlEZlpYTW1HTGh0T3ZXeGJrVktCY0Flbkx3?oc=5",
    "fonte": "Portal VV8",
-   "quando": 1798809901.0,
+   "quando": 1798822624.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Portal VV8",
+    "agenciasp.sp.gov.br"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 6,
+   "hora": "01/01 13:57",
+   "foto": "bec25e0f1286.jpg",
+   "credito": "Imagem ilustrativa: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "foto_tipo": "ilustrativa",
+   "foto_tamanho": "1600x1200"
+  },
+  {
+   "titulo": "Lei prevê tributo de 20% da alíquota padrão para isenções federais atingidas por corte - PIRANOT",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkJBNWk2QWpzLUlWa0RmSEVRakkxTDlneHl1Tk54OFJMSmNjVHJGX0tDT0RJWTdmLXpHSGdGUmtXdEhfQTktWGZXNk1Sd1VFYWFZcGJfdC1iN19ELUVDclExb1pJd3JlOTlRWTJ1ZXN1WHZ1TmpJVFFmbU1Uc0c5emdOYWo5QkdEamZ1WFdrbVZxOVBiT2tMWg?oc=5",
+   "fonte": "PIRANOT",
+   "quando": 1798823238.0,
+   "categoria": "brasil",
+   "fontes": [
+    "PIRANOT"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 14:07",
+   "foto": "58275750b7b6.jpg",
+   "credito": "Foto: PIRANOT",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.piranot.com.br/2027/01/01/noticias/economia/lei-preve-tributo-20-aliquota-padrao/"
+  },
+  {
+   "titulo": "Pacote fiscal entra em vigor com cortes de gastos e aumento de impostos - Francês News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2RNY0VYWTVjSll3akxTVVVCZUYwaU1jYmttNjkyc0tlQU5hUUx6ZkVpQnlWVGRQV2h3U3FudlhZV2M5Yk41bTZveEw1SV9mR1hRaE44NTA1OUQtNnZKZzRCV3NyLUtPcFBsc1FMLUR0Y0ZjdkYyYVM0cHFkSk5ic0hzYnRMalMta1pIUlFEYzZHNEo5WjR3VGhGWE5UNEh2eHpLTDNqNFhMVkVnZk0xd0IyTy1SOFJhNkFTRg?oc=5",
+   "fonte": "Francês News",
+   "quando": 1798823100.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Francês News"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 14:05",
+   "foto": "930760057e11.jpg",
+   "credito": "Foto: Francês News",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://francesnews.com.br/post/2027/01/01/51577-pacote-fiscal-entra-em-vigor-com-cortes-de-gastos-e-aumento-de-impostos"
+  },
+  {
+   "titulo": "Moraes assume STF e 5 ministros deixam tribunais em 2027 - Poder360",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWElCTDFTSmE2Y0wxVHB5b185c1Jmd0x4T05jR2FnZ2JvZUdnTUZXN0JHdDZQdE1zTU9uUWhhTm80dWtHWnRwQkN4R2dwSEtOeU5TT2tfS1VBMlJkRWU4V0tjV29hZ2ZMQlJFcHpwX0pJTk1qaGJQVzlpdEFuY1ZBOGpLN3NWRXNRZkUzc0ZHNndZT1NLOTlqNUtqU2R1Y1hB?oc=5",
+   "fonte": "Poder360",
+   "quando": 1798822926.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Poder360"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 14:02",
+   "foto": "c5c613f15ef4.jpg",
+   "credito": "Foto: Poder360",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1600x900",
+   "foto_qualidade": "hd",
+   "materia_url": "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-5-ministros-deixam-tribunais-em-2027/"
+  },
+  {
+   "titulo": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas - Estadão",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqMUZVVmZ1WjJLQWhPcmY3dnBWSklIaE1uSkZiVE1KcFFzM05lc1BlTk1mSlZVcmxJb2RNemJVWm1GcWcyVVoyWWNsOFk0ZE9MRzRHalZjMU9DR0dxQTJRWlpSVDlDZ2RTSGtmOVlsaXdKd9IBd0FVX3lxTE03bEFyVmRUTS1IUjR5YVNWRU50TXgtRVNscVptenh4N1N4TG1PUmFOaWdxM0R1RjN3alhTR05nS0RVem1tUTQ2STI1UkJyY29GdGdyTHhfVXc0aHc0SHk1T0w1TkdFOEhsTTJqZDA0TnJaUUFGd3dR?oc=5",
+   "fonte": "Estadão",
+   "quando": 1798822440.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Estadão"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:54",
+   "foto": "046fac3cfe47.jpg",
+   "credito": "Foto: Estadão",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x630",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.estadao.com.br/economia/lula-vetos-dispositivos-ldo/"
+  },
+  {
+   "titulo": "Lula define rumos fiscais de 2027 e veta blindagem de gastos do Legislativo - Plantão Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUt5VDdRNkMyNVJWRldWNm5LdE9seVA2bU5GQmJLcVl0TTd5WktzQmx5R2hZdDJmRVgzRE41a3piSURvckN6Ny1TMmdDMlhkS3l5WXlkR3JINThBeVNURjg1NTd3SWdUQTlwN2R6MElxM05vRmJJR2lmNzM5MldqcEladHp6eldFVGVQcE9BaHhJd2VzN25mN2ZrNElPUW9PeVJtRldHNEZ2YUQ1ZWttWldFU01vbVhqSWU3WWtR?oc=5",
+   "fonte": "Plantão Brasil",
+   "quando": 1798821890.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Plantão Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:44",
+   "foto": "bac1197b701d.jpg",
+   "credito": "Foto: Plantão Brasil",
+   "foto_tipo": "materia",
+   "foto_tamanho": "1200x799",
+   "foto_qualidade": "media",
+   "materia_url": "https://www.plantaobrasil.net/noticias/172206-lula-define-rumos-fiscais-de-2027-e-veta-blindagem-de-gastos-do-legislativo"
+  },
+  {
+   "titulo": "Lula sanciona LDO e veta poupar Judiciário e Congresso de ajuste extra - UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDRDWUtleERtcDhIS1ZzVXhXX1lwUHFhRlBUS0JOWGhONFl0MXJfcjVCMkZfdlM2Z19OSkJQa05JM1lRN1JjWWZkcTVrUTdjVnIwNTZjY3BCdHROVS1TbzQ1OFE0bF82VjhWMy03bExPY2FwVUIzNUtoNnIxanA1SWk5NmJiSHdRdENfa0Q1RHpBT0ZNWGt6UHdrN0xwVUdFMWF2THVMQVZZSXZlNnMtQlFJRWh3QkdlUzNfZzBkZTZjUWo0UmZBMjNST1dYWk81SVhWeExYMA?oc=5",
+   "fonte": "UOL Notícias",
+   "quando": 1798821801.0,
+   "categoria": "brasil",
+   "fontes": [
+    "UOL Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:43"
+  },
+  {
+   "titulo": "Lula sanciona diretrizes do Orçamento de 2027 com meta de superávit primário de R$ 73,2 bilhões - Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVnU3b1JVT0hrSy1KZzJQNmVaR1ZDUXBvRzY3QnhhZ3RkQnp5U3ZLbDlRczRJSWQzblRQeG53WHA3VG13UUI4RjVWLWR0Mlh3TF9GTC1NT3F6TmE1ZEo4MmJKQmV5RnZHalJ4Y0QtSmlpYUZuNEI4QXIzR0Z2ZTlCaF8wOHViOWRlWklsZWs4ZW54akpqTVBwMXhFVFROWnVtTEdtczQ4d1I1YnZPM1BfVVI2RExBNjMxaExJb2J3M2VqaXE5OTA0Uw?oc=5",
+   "fonte": "Brasil 247",
+   "quando": 1798821594.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Brasil 247"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:39"
+  },
+  {
+   "titulo": "Presidente Lula veta proteção contra cortes em verbas de universidades e institutos federais - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdV95UllmNG91NVBvb1VEa2FwZU92UUFFRm5kUlBaeFhYaTZPMlowS0E2OE1aTjVRdWE0ZVEtSzNlZW1xOTN6Yk9oVmtDWjRqRnpqd3BNVVNEOXB5b2xncGhKUXBQMXAxbEVaSzZieTc1MElyNnRrRHVQLTlHNC0zZXBfVXFjTE5QVjMzcnluNGx4TTJPUmR5NGN0OEtuRDBnNDZSZnROYnRmMk9VVVh3ekp6VmtYUUQ4bFFXeVM1cEVhdEVTalV5eTZscw?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798821062.0,
    "categoria": "brasil",
    "fontes": [
     "Portal VV8"
@@ -206,59 +559,185 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "01/01 10:25",
-   "foto": "5a2641020980.jpg",
-   "credito": "Imagem ilustrativa: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "1600x1195"
+   "hora": "01/01 13:31"
   },
   {
-   "titulo": "Lula veta proteção a seguro rural e Defesa Civil na LDO de 2027 - Blog Edmar Lyra",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTJJNWdQQ2ZuR0VEVlhjVFdHOElWakpyR0ZyLTRNdzVFQ3ZtSV80S1J6emRtVUNub25aYm9GWVZ6N2N1bFlQSjRseWV5Q1J4MVJmVXhJMWlJdWxrUVhKU1QwRW12MDlwU2hRY25iYXBsc1RTOWdGQmVDTjNyRkZNMXkxbjhXb3ZLNk01anJpdm13ZGZu?oc=5",
-   "fonte": "Blog Edmar Lyra",
-   "quando": 1798808654.0,
+   "titulo": "Lula veta regra que deixava só ao Executivo bloqueios para atingir centro da meta fiscal - Terra Brasil Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjJKcWpRZHctemo0RVdLWDBCM2V0ejMtSEpMZ1BuN2tQOWJSanF4aExoNmVyeFVKRTg5Z1NwczFvelBnWm1KSnJSMHI3dXJjb0lmeUx6V2VLUlM1QTBTQ0JRY285cjh2Z1NqOGlBdXlLQ3BjTlZiSWVxOGJFTnZ2eEpJT3JlU2xSQUd0by0zYXo5ZGFienp5TWw5aXk3cUd4ODFOd1Q4ejdiLVBLQkdvWG8xQkpBOFJNd3YyREJuQ0JTY0ZERlJhWg?oc=5",
+   "fonte": "Terra Brasil Notícias",
+   "quando": 1798820916.0,
    "categoria": "brasil",
    "fontes": [
-    "Blog Edmar Lyra"
+    "Terra Brasil Notícias"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "01/01 10:04",
-   "foto": "b0bfbbe37c5a.jpg",
-   "credito": "Foto: Blog Edmar Lyra",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1000x667",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.edmarlyra.com/lula-veta-protecao-a-seguro-rural-e-defesa-civil-na-ldo-de-2027/"
+   "hora": "01/01 13:28"
   },
   {
-   "titulo": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG9YQ1c2eU5JM25xT1pYZ2tKblIwX2pTSGhUYmoxeTZpWU02TUpQNktPNUFjbF8tV215VjZ3d3NHYzhEa2ZzVkJtZXV2dzBudXNOck1vUmpfMjkzRGpMNmZlNzFYWm1oVzZLRldSTEVkOWpaT2wyMEFIQWw2QjNpYmw5NXlOTkYwVHg4?oc=5",
-   "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798808546.0,
+   "titulo": "Lula sanciona Orçamento de 2027 com vetos e mantém reajuste de auxílio-moradia de parlamentares - Rádio Metrópole",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNGtvNXBHVXhLaVRhR3ppSGhZbl9idmNSd2dmeC1nQVlHUHc4YWpWZ3RKQVlBUEI0RDBhVXVKR1EwVUxXUllMU214aUJWYXp5aldBUTBFd2hCSHFkc2JHT2Q4b3ZvMmpSTWpLNnNnbmZxaDRBVEFPYjhzSDF3ZV9hRkk1MFhMU05mQ19MRlE4MTlXVGVxajF4bGhaVHpndGxRWnlDdlFuOWRSWnhONFFaQ0FCcUFSQUgwZkNFVm8tYUV5bDQtTFpNOFJSdkp3Y2lvR2I5VGw4OFFpeEpSTGUw?oc=5",
+   "fonte": "Rádio Metrópole",
+   "quando": 1798820820.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Rádio Metrópole"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:27"
+  },
+  {
+   "titulo": "São Paulo oficializa a contratação de Rafael Guanaes - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUhRN1FleG9tR1c5eXNuWUJzbktUUFM4S3FNaC1vcVNkU0tLR25SZE9rRXo4S25PUnZHNTJCdW01MmF1S2h5MUlDelBYQTQ3RjRGSHNOZlYtQTItNkk3cDdadTRFbDdhdnBEOXlTTGxMdnNQRnM1UElmZXgxRU16Y0lLOHoxRl83TkNtekdhbGh2Yl9mRjVxUUdB?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1798820677.0,
    "categoria": "regiao",
    "fontes": [
-    "JORNAL DA REGIÃO"
+    "Tribuna de Jundiaí"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "01/01 10:02",
-   "foto": "e4bfe3ceaf60.jpg",
-   "credito": "Foto: JORNAL DA REGIÃO",
-   "foto_tipo": "materia",
-   "foto_tamanho": "800x450",
-   "foto_qualidade": "media",
-   "materia_url": "https://jr.jor.br/2027/01/01/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao/"
+   "hora": "01/01 13:24"
   },
   {
-   "titulo": "Lula veta brecha que manteria emendas de parlamentares após fim do mandato - SBT News",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUZHc012RnpacElkNHhsbjdUblQwMDVoWWJVMnB5RHUzeHQ4LWlXek9ER2VveVd4SGFic1ZkeDFlYmMwYnltVVVaTHhqeWU0UDB6b3l0ekRCNTRlUkhOOWVSdE1GT2hMbk9DRE5OQTQweGVwaUU1WFZwWjlRMHh1eml3dzE0YjBlX0hycXB3MnJfZGxmeEROcE9yV0VLYUFFOUg2RlFDZGd2d1NESVlveHprb3J6VDRuWkNZVlZDUGowMHM?oc=5",
+   "titulo": "Lula veta controle de emendas por não reeleitos em 2022 - Diário do Estado",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSXZkU0ZYNFFoUnU1U0pGZ3pSbGRPa1hOejV2MmpkSmpjS2UzU1d3NEhRMkdnQUpCcnhZV1FLN2xFX3NHdmEtcmdaamJDQTRKMmlRUVRkSGNpNDFEVGN1aUFGdzN2QTNqSjBZOTlhV29McGRjU3Q2VURxaHRFZW1yWF9UOUNRM19rWUNhbjF2S05sUQ?oc=5",
+   "fonte": "Diário do Estado",
+   "quando": 1798820058.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Diário do Estado"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:14"
+  },
+  {
+   "titulo": "Lula veta proteção contra cortes em verbas de universidades federais - Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPam1oQm5sVHBySktjS0N1MmZJUTFVMEdjZFhubnBtem5UZld3V0I2cHU5bmljQzVjakpfd3AteEJJYzNyVWtwVlU5RkFicGFHd04wblMwMnpvemZSOU9oUTduVUpSalpDR2k4ME5FZWV1LXdvZ2xUQzlKa0xKV2U4RnpXZ2dTY3g2RlhwVEtIell1VzkyMVFrdC1wbVMyaGV2YWJxMg?oc=5",
+   "fonte": "Metrópoles",
+   "quando": 1798819980.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Metrópoles"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:13"
+  },
+  {
+   "titulo": "Lula sanciona diretrizes do Orçamento de 2027 com meta de superávit primário - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRDJVUUx5WThDdXJ3eUFNbHgwZmg3Z24xa0E2WGFrY0FGcXpnalNVZzRtVV8taUNXVEFCZ0lPdVpyQWY3RlJTeUR0VmxnSVhIaDFaNTM3dHJrb1lFMGx1T3B5VXlncmJDUkRJZkNmQy1tb2x1RjZWUl9WYWJZT1BfWVFwcW9iSUFoNjJnTnN1bmNra1lWZXEtQXlDMVYwOTVWbGZ3dVRsUlYwalg2Zm8yZUEtQnk3QQ?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798819912.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Portal VV8"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:11"
+  },
+  {
+   "titulo": "Presidente Lula veta trechos sobre gestão de emendas parlamentares na LDO de 2027 - Portal VV8",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWnZDYWpNR1BWLXU1NlNCcDNjWG5LUnNVc3VnZ3BnNnJqc3ZpbFJBc0RlUGdlbGpGQTNlLUhramVKS3o4U1dwS2VVa0tRT3FZQ0o4bEtVRG1HaFNocXhQU1BiaE1WYnpxYnVKNXAzZkt6ek9SOHd5UDRNVkJReGZoTXRvQUFlenVpaGpkNEd6bnpQZkVlQ0VGNWRGeXZHaURVNlFUa1BPS1J1X1FVUFl4QXB6dGNtLXpUNUI0Qw?oc=5",
+   "fonte": "Portal VV8",
+   "quando": 1798819812.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Portal VV8"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:10"
+  },
+  {
+   "titulo": "Lula veta controle de emendas parlamentares por deputados e senadores não reeleitos - Brasil 247",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2VmclFYRWY2akg0Vnl2THlwRHY3dS05ODVtN1BNc0JjNmY4WnRJMWR1dnhqRkVCQ09yWjJzXzBXaVVWUE5BRnc3a2RUQTNMMXpWWTZSd1pMd05GZnpsR0FKaUstd3dJSk81bXk1WXp0eDRNQXM1UzZXVDNsZnBuUURHRjBkQ3BwdGFMY3JVYWM1QTlQazB3ZXRxM0p0N3dmUmYwbDFmQXQzNWdmRnRQVXp1NDVUWEE?oc=5",
+   "fonte": "Brasil 247",
+   "quando": 1798819586.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Brasil 247"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:06"
+  },
+  {
+   "titulo": "Fux propõe mudanças no STF em meio a \"guerra de liminares\" - Bnews",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXNWei1yUFhjZXRmelg5NnZGNVY3VkJNRFJCNUdZZkw0cFdyNkprT3NOM3o3NFdTdE1SSXdPam1RVDlFOGJfQWg3T3hPVWNDQzd2UEtROWViTnhUVXE0UjJHeE1BaE0wa0lVTnU2cXZlc1d3RktJSjdnVGJDSjF1Zjhlck5lUDZpbk1Zc0JJR3V4RGZ0amM3dElVeGNDY0VUMTdJaWlqd3nSAa4BQVVfeXFMUGVjYlNnV0I3QjE3NS03TFN2TFBidU1hcm1JdGdoZTNjTnI5QS1ZU3FZVlJvRnNaeEE3TFI5RkVwdDhaelpPUGdFZE04NnkzRDZqWWhDVkp4c1FQNFlEbzZKVDFCUnlJN1VhcjA2b09hTGhqNTdLQUhGVk5QbmNzYWk5MXNZOWllc3dYdllRMmdhTkVTTGRCNk53TmtqalJlcVhDUnNZS1NvaWdqN2hB?oc=5",
+   "fonte": "Bnews",
+   "quando": 1798819353.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Bnews"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:02"
+  },
+  {
+   "titulo": "Pacote fiscal entra em vigor em 2027 com corte de incentivos, tributação sobre bancos e investimentos e limites para gastos - Região Noroeste",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTWNwVW50X3lRTVE2TndjVkZNNDFMaDRTVHA3Z3NvNmZBUjlURm5kTjc4WHRyZUdXX2wzeGhqemtLdEo3Uy1HQzdFS3ZOQmZWQkhNa0FrR0tsdjBwc0JZQ0tpdWFlbHltZkxCWTcyWEdzVUxWVTVidm1id2NDWW1tUjVqWjMxd29HT21maUx5b0t2VWV4bG16OUo1OUd5bkJRZHNRLWZyeW1vaHN1RmpOcXNmek51NjlHWEJIQVN4QXRjWkpxVDdJT0hmb04td2I3MXJGQjBBOUdkQkdaOFFSM3BDQkE?oc=5",
+   "fonte": "Região Noroeste",
+   "quando": 1798819200.0,
+   "categoria": "brasil",
+   "fontes": [
+    "Região Noroeste"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "politica"
+   ],
+   "pontos": 5,
+   "hora": "01/01 13:00"
+  },
+  {
+   "titulo": "Mega da Virada: sete apostas de Jundiaí ganham R$ 264 mil na quina - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JpeEptYnVYd1hJSFd6OWZDTThpVmRUVzVEanJuamd4TDhyNkpXbkVXZERRSVQzdzVaSGhpMmp1SXZiYThlWDhaVVVyeENjeEM2c2wyWW96YXFmXzRMYWZWMnY2WUwyRE1SSTNLb3dkSXFhaWlhNlZvdmNuU0VCWFlMYmxGNDcwMlphZmd1bGZpVUcxRktyUUJn?oc=5",
+   "fonte": "Tribuna de Jundiaí",
+   "quando": 1798819149.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Tribuna de Jundiaí"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "01/01 12:59"
+  },
+  {
+   "titulo": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário - SBT News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMEZ2VnBocTg1S2ViLWRpM0VsN3htYWlkU1QxRzJmdVY1cWNYNmRZazBRdThPMFg3NEFuYjhlM2RNNXd0ZGlmSko2cFZORkpNbFlKTzJmVVBvLUZpMjRiNDl6SGUtNnZkenJEQ2FJRHpxb2dpc1JSME1BVDh0ekhFcG9QalFzZGZtdWhoNk5WMXFtQldiRkR3dmJ3SmlvUDE0VW1sQ1hrNDlLTnBaSHk2dXVuVUVqT01a?oc=5",
    "fonte": "SBT News",
-   "quando": 1798808441.0,
+   "quando": 1798818927.0,
    "categoria": "brasil",
    "fontes": [
     "SBT News"
@@ -268,41 +747,87 @@
     "politica"
    ],
    "pontos": 5,
-   "hora": "01/01 10:00",
-   "foto": "5fe1bcc2675a.jpg",
-   "credito": "Foto: SBT News",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x720",
-   "foto_qualidade": "hd",
-   "materia_url": "https://sbtnews.sbt.com.br/colunas/coluna-do-gayer/lula-veta-brecha-que-manteria-emendas-de-parlamentares-apos-fim-do-mandato"
+   "hora": "01/01 12:55"
   },
   {
-   "titulo": "Pacote fiscal começa a valer em 2027 e muda regras de impostos e gastos públicos - GuarulhosWeb",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFBZV0JTajI1SE8yV1NENDhoRVZ1WjZNZk9abzdFSjRtMTJEYjRxZGFtejFxVjR2dDNvWTg0TnVWYmRIZzFaS1VPM1FmbTRkazZWZXFxVDlzVFBFLV84LUVtbUpBeGoxVkE4TlZIUkdaTXBjMEE2cnpMRDljVzY4YUxITlhBNDRnR2tVS0M2VWlSckxxcWRqN2Q0a1dTSmZjazl5d0x2dTNsaDI3Z2c?oc=5",
-   "fonte": "GuarulhosWeb",
-   "quando": 1798807776.0,
+   "titulo": "Cesta básica terá imposto zero em 2027; veja os alimentos beneficiados e quando começa - Só Notícia Boa",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzB2RVh3TUV4WXM3VDY3am5kNWRkNWJWblZRLVo0UmhjUVpxOXQ5QXlMa2ZteEFmZ01aR1pSaDhTM3V1V2UyRVhGNEExMVJHYS1uamR6UjZiZThBTWtuUUdsT0UxekRoYnQ3bl8yUW9VemxFQkJsSTVfTEQyckRhOWNhMl81am9nR0lR?oc=5",
+   "fonte": "Só Notícia Boa",
+   "quando": 1798818900.0,
    "categoria": "brasil",
    "fontes": [
-    "GuarulhosWeb"
+    "Só Notícia Boa"
    ],
    "urgente": false,
    "assuntos": [
     "politica"
    ],
    "pontos": 5,
-   "hora": "01/01 09:49",
-   "foto": "81fc9106886b.jpg",
-   "credito": "Foto: GuarulhosWeb",
-   "foto_tipo": "materia",
-   "foto_tamanho": "600x358",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://guarulhosweb.com.br/pacote-fiscal-comeca-a-valer-em-2027-e-muda-regras-de-impostos-e-gastos-publicos/"
+   "hora": "01/01 12:55"
   },
   {
-   "titulo": "Com 39,8°C, Jundiaí registra o Réveillon mais quente em 33 anos - Tribuna de Jundiaí",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVldTOUR6TXlqanVVLUREUmxFaXF3TzZYZEZueWZ2UHFvaWxkbHVxdXVqUkJSbHAzV0N6emdXTm5veFZaU0MxeGZiRmJHaTZlMGZocXR4TFRweDVydTJWTnQyWTJidXZPT3lDX1lBSU1wVUd5N1R6TlNlS2JpTU1kU3FSaEpnZ2dDYnpwY2UydGM?oc=5",
+   "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste - Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnkzUHZfWFZoaVVMcUVrdzRaMVFmZ3ZOSkdhOEVlcmhCYXNsSlF1MzloUFZTOHI3d1FiNWZWR1lDVnptejBBU2NaU2k2NmZRVUplUUlkR2FsZUFCSS1peGFyNy1uQUZiMHJ5aU5aX0c2M3Qwb3FaLTVmU3A5NzlBY2U5TG9DODN3WHFXcTQxUTVtRzBuMXZrX0NCYUNIR3ZGMTkydFMxRnE0ZF9kcll2cTBtVWpyMmdiQ0s5anVZcWRNRzE4TXNHZFFXdw?oc=5",
+   "fonte": "Agência Brasil",
+   "quando": 1798817400.0,
+   "categoria": "estado",
+   "fontes": [
+    "Agência Brasil"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "clima"
+   ],
+   "pontos": 5,
+   "hora": "01/01 12:30"
+  },
+  {
+   "titulo": "Homem é levado à delegacia após ameaça contra irmã em Campo Limpo Paulista - TVS+ SBT",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEg3WjRyZ1VwZjQ1Q0xNZ25WUTJpeEwweDFxWERISmYwSHNEa2hYT3l5azdLTnJISm5KSlZ0OFM1TnpRNTBCU1ZGc1lrdmgxWDdaT3ZidjdUQ01hWFBGS2stZUI1RDJZSDdFcXdQUmQ2aDAydUNtVURiYl9lQnkxREtkbjdCYlZ2UFdYZzVFNW9rZDZJeWFHTHJKMEpEQ1hSLW9hbA?oc=5",
+   "fonte": "TVS+ SBT",
+   "quando": 1798815028.0,
+   "categoria": "regiao",
+   "fontes": [
+    "TVS+ SBT"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "01/01 11:50"
+  },
+  {
+   "titulo": "Cabreúva se despede do servidor público Messias Silva, aos 57 anos - Portal da Cidade - Cabreúva / SP",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFFkTldJREl0WTl0TGpUaDREVVVVZC1VSDdydGMzd0ZtOEctZV9oaGE0cGY0Yk1yVm9TVkphanJZaXpuaWprQmtHUnY4OGw1UjlwMkZiZmQtcFlqV0hMeTRteDFNMjM3YXpfOGc5eExQOUlRc2hnNkdNTkNGYV91blAyNjZGNkpBNzFpUkVkUTFMeVNORm1kdTZDbUtzQ2F2b2ZBY0ttaHc5eXZqY2ZITGlmaHBUMUVUZ0FEUkkyOA?oc=5",
+   "fonte": "Portal da Cidade - Cabreúva / SP",
+   "quando": 1798814940.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Portal da Cidade - Cabreúva / SP"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "01/01 11:49"
+  },
+  {
+   "titulo": "O turismo cultural e as aldeias de artesanato tradicional oferecem muitas experiências para os turistas. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEE2SVBHNXF1M2Nxa2kwZW5JbThyLWJwYWpmcVc3LTZKVzBNVnhqOW1WV2I2U3ZadS1hVW5wY2tTUVRDWXVqek13Wm5tVm5rc29KaWVYdjFZRTluNmhCLWJQeUVzdmkzcDhydk5oOXlHc2IzdjJ0T3IxS2hzbTk3QzMyR2E1bzlCM3BUT1REd1J2Z0NnQXc?oc=5",
+   "fonte": "Vietnam.vn",
+   "quando": 1798814016.0,
+   "categoria": "regiao",
+   "fontes": [
+    "Vietnam.vn"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 5,
+   "hora": "01/01 11:33"
+  },
+  {
+   "titulo": "Férias em Jundiaí: programação cultural, centros esportivos e parques são opções de lazer em janeiro - Tribuna de Jundiaí",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWMxRmZObUEzSG8xbVRaTDlCa3BKeXlqcnh0N0xzcnFpT0JydkhOZWxwMUhBZ3NtXzA5LTVjdnhHNzIzTlhvbjJ4TFN0M3JMQUhzVDExZGtDbGFXVFNvNDNZLUVCOU9LZFdoQnZoN0hSWjBodGZqZ1ZfV29xajJvcU1lN3lqUGVNWDRMTElqbFpxZWFQOWNGMHV3MzhjU2k5bkpEWkZMdUhCNVEtWFJLRTlPTS1qTU9SR2c2TW9WX2FkWWtsX2txRGhIMDR6T01ZUEt3dGNNUHJ0ak5pRENZbA?oc=5",
    "fonte": "Tribuna de Jundiaí",
-   "quando": 1798807525.0,
+   "quando": 1798813998.0,
    "categoria": "regiao",
    "fontes": [
     "Tribuna de Jundiaí"
@@ -310,295 +835,13 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "01/01 09:45",
-   "foto": "5d00ef958a79.jpg",
-   "credito": "Foto: Tribuna de Jundiaí",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1400x934",
-   "foto_qualidade": "hd",
-   "materia_url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-reveillon-mais-quente-historia/"
+   "hora": "01/01 11:33"
   },
   {
-   "titulo": "Lula veta previsão de uso da Cide dos combustíveis para subsidiar passagens de ônibus em 2027 - Fatos de Mato Grosso",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcTlmYUt3cDE1LXdLNE1pU2xpdG1nS1pNQTlrOGM1Ny1LNXZRZ3dRUTR6U0xZdUlWdnl5QWdVSUVHc3pWR0ZuNkN1Mm1ldnZDejdNd25RbXE2c0k4ejZwYzdTUnhGc1N4WDlja0pOUWFrSEtvREtzb2pIMkxEeFFxdGdjcC1tYjJJOXlrM1NJUzRTclJ0Y2lkUERrbzdZQ0Q2RGpoNDJaZWxVRjQ3eVY3V3pUNVhOTUR1OXpYakUzZEVwZlBaWHFMd2pQN0Z4UllZTmFfWEhwZDVHQzJuS2FPUA?oc=5",
-   "fonte": "Fatos de Mato Grosso",
-   "quando": 1798807380.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Fatos de Mato Grosso"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:43",
-   "foto": "d5df64cb94c5.jpg",
-   "credito": "Foto: Fatos de Mato Grosso",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x800",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.fatosdematogrosso.com.br/sem-rotulo/lula-veta-previsao-de-uso-da-cide-dos-combustiveis-para-subsidiar-passagens-de-onibus-em-2027/21982"
-  },
-  {
-   "titulo": "Gasolina tem mudança na tributação a partir desta sexta (1º) - dpontanews.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT2dDbmJXSXpjR0kwN21QYjdzUkVqTW9oYlJrcU9kQ3ppRExlSUxoZkxGRWw4M2xuX0hnZWFTQUlaem9jVzMtVURTcXh4bV9xd0plWUxKNkVVMG1OQm4tT3RyQWxVc0NsQlB0ZjRnMlp4U25wNFlEQjBJMlNMSU5xXzNGSlFhR2dkVm1rZ19kODlreG80YVNVXzhn?oc=5",
-   "fonte": "dpontanews.com.br",
-   "quando": 1798806846.0,
-   "categoria": "brasil",
-   "fontes": [
-    "dpontanews.com.br"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:34",
-   "foto": "2bd3c21625ce.jpg",
-   "credito": "Foto: dpontanews.com.br",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1280x640",
-   "foto_qualidade": "hd",
-   "materia_url": "https://dpontanews.com.br/economia/gasolina-tem-mudanca-na-tributacao-a-partir-desta-sexta-1o/"
-  },
-  {
-   "titulo": "Buser é proibida de vender passagens individuais em viagens de fretamento: turma do STJ decide por unanimidade em ação de empresas de ônibus do Rio - O Antagonista",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2NnckJKTFM1MU5QWjJwSVhZZWNob0d6Zzhkbi1tckx4dHpZLTRtNVIxOURDbno2c0NPdE1NbHh6N0d0N3ZiekJqLWozUUFkRlBZeGlLb085NmEwTThRblczbDBuSnYyZXNFYXZyWlVrMHBFUEp5eHE1cDcxeGgxc0l3LWdCek1sUU9MbS1uMjVjSjNnamtlWVVyS1kteVNvUlFrbXFtSlhLaVFxYk5QYjY5QVdITGYyT1hsZTE3azBkQQ?oc=5",
-   "fonte": "O Antagonista",
-   "quando": 1798806780.0,
-   "categoria": "brasil",
-   "fontes": [
-    "O Antagonista"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "seguranca"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:33",
-   "foto": "52ae45c1d7b1.jpg",
-   "credito": "Imagem ilustrativa: Mat Fascione / Wikimedia Commons (CC BY-SA 2.0)",
-   "foto_tipo": "ilustrativa",
-   "foto_tamanho": "800x539"
-  },
-  {
-   "titulo": "Lula veta regra que deixaria deputados eleitos de SC fora da definição das emendas de bancada de 2027 - Santa Catarina em Pauta",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM0Z0TWNackxsbHZzY0J5YTJOczZkNmRxVGdZTWJvTDJZcjJmcDZtQ2pNcm01bFc0Tmg2ck0yLXV2a09jLWdUS2R1ekVKZk81Ulc0eENNemZpTG1uRXFDYzFsOVg2SE43ZTgzZlNJR0h4b18wUlFvb3NvcHBkYzNxRlVjU2I5NHUyNEtyWjhQSGFVN3I1VmhyR2lmbEpPTDljU19FTTl0clMwZTFtXzIwMU5aMVFiTWR2UXFzWUtjZHVqVWZOMHp4Y213aEVGbWdTdHFhM2pzaWNpTUxHQmxuSTR3SzhIU3pt?oc=5",
-   "fonte": "Santa Catarina em Pauta",
-   "quando": 1798806600.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Santa Catarina em Pauta"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:30",
-   "foto": "cd5666b62983.jpg",
-   "credito": "Foto: Santa Catarina em Pauta",
-   "foto_tipo": "materia",
-   "foto_tamanho": "768x511",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.santacatarinaempauta.com.br/2027/01/01/lula-veta-regra-que-deixaria-deputados-eleitos-de-sc-fora-da-definicao-das-emendas-de-bancada-de-2027/"
-  },
-  {
-   "titulo": "O último leilão de 2026 da ANTT prevê mais de 300 km de duplicações na Bahia e abre caminho para o pedágio sem cancelas - Crusoé",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sS2FEejh2ZmtJOFVVbkdWWUwzazloUWhWOGRoQkRNNDNoYkdvTDdvSV9TN1RpV0tJNXhCUnJ6Xy1CampBRkNUNThSTXdhUWxCb012TXhNdVMzVjZ0cDJleThGTjd5QQ?oc=5",
-   "fonte": "Crusoé",
-   "quando": 1798806300.0,
-   "categoria": "estado",
-   "fontes": [
-    "Crusoé"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:25"
-  },
-  {
-   "titulo": "LCI, LCA, CRI, CRA e LIG passam a ter cobrança de 5% de Imposto de Renda; entenda as novas regras - MundoBA",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUVXaF9LWUN4ZFBtTlNwUjBSc29qMXpRQ1JhYV8xSi1rMjVpNHhOYXNWeFRJcjRIbW1jNW8zalhNcnRraXVaMlFKRW9Mc3dvMi0xVE1BdnJYSDNHbnVzb0FhbHZCNkFDM2JFT2VNSVNUbTVfTUlsZEQ1WkpJX1JFaEU2X2JpdUROc19LOTExSjBZT2hGV3BSeS1IVVdIVDhFRTNvVkFObzZ2WFNyZ2gxa1dnUmYwQU9oRkpkWkdlV054N3M?oc=5",
-   "fonte": "MundoBA",
-   "quando": 1798806120.0,
-   "categoria": "brasil",
-   "fontes": [
-    "MundoBA"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:22",
-   "foto": "c674bbc6753a.jpg",
-   "credito": "Foto: MundoBA",
-   "foto_tipo": "materia",
-   "foto_tamanho": "600x420",
-   "foto_qualidade": "baixa",
-   "materia_url": "https://mundoba.com.br/economia/lci-lca-cri-cra-e-lig-passam-a-ter-cobranca-de-5-de-imposto-de-renda-entenda-as-novas-regras/"
-  },
-  {
-   "titulo": "Lula veta dispensa mais ampla de exigências para repasses a cidades de até 65 mil habitantes - Fatos de Mato Grosso",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdG85WDEwU3BQTEtPV3ZWanhmV19nVzdBT3lRdEN4NjI4N2pLUlN5Sm1WbzdkbTU4Uno0TGh4VEpMVGt6S0lzcnRLZnZJam9telE3NHRzYVp0ZFBJS2dldjh0VUk2V0lOckVPM3V2ZnluMXFSWk0tS192QmV3M1Q2OFlxaEhmV1VVN1E5QTJGYzRuVmpQeTkxdXl1TGVXZW1Kekp1WHJ0WmVjSFZnNjZJNGVxZXN5Tm5TRC1YVkpiLXUzaG81Szd2Q3pLbTNBOXlaV2dOb20yUldLUlhy?oc=5",
-   "fonte": "Fatos de Mato Grosso",
-   "quando": 1798806000.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Fatos de Mato Grosso"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:20",
-   "foto": "a368225401c7.jpg",
-   "credito": "Foto: Fatos de Mato Grosso",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x675",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.fatosdematogrosso.com.br/politica/lula-veta-dispensa-mais-ampla-de-exigencias-para-repasses-a-cidades-de-ate-65-mil-habitantes/21981"
-  },
-  {
-   "titulo": "Lula veta proteção de verbas das universidades federais e do agro contra bloqueios em 2027 - Fatos de Mato Grosso",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2JGZmlZRDk4Z193Tlhiek5xV0MwRGhBTkdCYnBkT1FPSFFPUHZiNmFMRUNXTWRZMkN2Ni1JSGxta21aNThZNU1sa3pjcFE3VVlTVl9MQ2hGLVM4NTBwMFdhNUhzaUEzWS1qRXVwVzJrMDZQQzljcmo4SUZPWk1iUm5ISGp3VzFva0hLQTQ1ZHNVVHF2dXllMkhRclFFS1BpaEw0bUxzVzhRamFycGpYVnJjRWJxNE16bEg3ZVhqZVRXRGF0Q0g5WE9oOVBDU3A3eThmb1plZw?oc=5",
-   "fonte": "Fatos de Mato Grosso",
-   "quando": 1798805700.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Fatos de Mato Grosso"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:15",
-   "foto": "0cb1ce2bc0ae.jpg",
-   "credito": "Foto: Fatos de Mato Grosso",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1199x792",
-   "foto_qualidade": "media",
-   "materia_url": "https://www.fatosdematogrosso.com.br/brasil/lula-veta-protecao-de-verbas-das-universidades-federais-e-do-agro-contra-bloqueios-em-2027/21979"
-  },
-  {
-   "titulo": "Câmara dos Deputados avalia definir idade para comprar carro zero sem imposto - Portal 6",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3RWLVRZWUJNRy1scW5DeWRRcE5sX1pLWFVaRDBxd0IzaXZ1TDR4eFFqS1F0TGp6b1RZLXZ6cm5ydmJ5QjhzMkdmbjZXMjV4R0hBYi1JLW0za0pqS2tqSF9iQ1hMTkVrWHB1OXlHYlNNMk94SU5heXZDT19PNnRsc0VRbE5vczhLaE9DSVNZaDFiZVQzMWpIU3dPYmtuVVRGcFNBVzBnUFhBVGFoSlZuWDNB?oc=5",
-   "fonte": "Portal 6",
-   "quando": 1798805544.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Portal 6"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:12",
-   "foto": "c3b3ebdcc11b.jpg",
-   "credito": "Foto: Portal 6",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x800",
-   "foto_qualidade": "media",
-   "materia_url": "https://portal6.com.br/2027/01/01/camara-dos-deputados-avalia-definir-idade-para-comprar-carro-zero-sem-imposto/"
-  },
-  {
-   "titulo": "STF entra em 2027 decidindo se investiga três dos seus ministros - TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDNaMjFVXzAxOEpYZS13WUFSSGlPamdBWkxmTkRlZXVrNHVONE5IYUZTeHB4M0V1M2t6ajdHVVFuZ0o0NG9XLWR1QzI1YTVOcjdUZTUxYVRXeTM3bGtha21UTjl6V3hBMXZzYldMMkZtblpSUlJfNUswY3Zndm10TkxkRlB3SjN5UUlvdTBFTkNFV1VlT3plVno4VWZaQlhiSm5LVDBfSklEbDQxZmJtREUxeHY3UQ?oc=5",
-   "fonte": "TV Sim Brasil",
-   "quando": 1798805250.0,
-   "categoria": "brasil",
-   "fontes": [
-    "TV Sim Brasil"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:07",
-   "foto": "17b29fc7910a.jpg",
-   "credito": "Foto: TV Sim Brasil",
-   "foto_tipo": "materia",
-   "foto_tamanho": "1200x675",
-   "foto_qualidade": "media",
-   "materia_url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2027/01/01/stf-2027-decide-investigar-tres-ministros-caso-master"
-  },
-  {
-   "titulo": "Inmet emite alerta laranja de acumulado de chuva para 3 estados; veja as cidades - Jovem Pan",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUtTdWN3YkdaOW0xRjVEVXhZeW9CRFBiV3dNdUwwNHRmVkNfZXFGbWN0TXlsektrZzZ5ZUhPXy1laDVZYlVlNFVXcmlqajJxeUhmVEZjazlNcmt0R211RTRNYzBjQTFGYktWVFJ4NDFZX090R0htSW1VdWdRMmZfaG1fLWhaTlROSmc?oc=5",
-   "fonte": "Jovem Pan",
-   "quando": 1798804916.0,
-   "categoria": "estado",
-   "fontes": [
-    "Jovem Pan"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "clima"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:01"
-  },
-  {
-   "titulo": "Em 2026, réus de 8/1 tiveram redução de penas após embate político - Congresso em Foco",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdllBNHVvNEhrRVBKSnRHVjF2SU5YY0U4T0h3ZWRFekNpNFVfdWp6LUhXRDZFYnBRT3ZMUnlYQXQ2NW5vcDh1aHJFS1pBUkk3OHRKT3J4UUhpRzZIeGNfYURpNmtTaV9FM1p4a0xERWVpSXFMX2lXeFphRUdKVmhWbjY3T2JGaE54TDUwSmZZRmVLWWxNOUFpbjhVRGliUkhtYktPaG5lcHY1YUNld2tGaEUzQWZhZw?oc=5",
-   "fonte": "Congresso em Foco",
-   "quando": 1798804800.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Congresso em Foco"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 09:00"
-  },
-  {
-   "titulo": "STF decide que mulheres não podem ser impedidas de entrar em cursos da Aeronáutica por serem mulheres - Diário do Pará",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY0tnV3poNGZxRG5KVk5Ubmdaai1wemVSNk9ZT0piaXZ1STlXelhMNGo0bGdwOXppaVBmTXdhSUJPNkV3UzZwMnFNaDJBSXZNRXl3eFRfeVgzY2RlcktfMGNSZzBSdjFpeWt5by1xYlBJcXZLZmI4XzVOVWNTZ1ZrckpjNWZPNE53TURrdG1wYUpkOVhGVmpxOG9JdXlLT2FmcnJxQnhrdWRXYTlXTm1fSUZYMFZuSElNSmtPTEZ6TkVKbG9WRE1SMVJ6U2Z6SU1RZ1QyODRYMDdaT0M1M3pUUFhfVnJrdw?oc=5",
-   "fonte": "Diário do Pará",
-   "quando": 1798804680.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Diário do Pará"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 08:58"
-  },
-  {
-   "titulo": "Lula sanciona lei que cria alertas gratuitos por celular para desaparecidos - Jornal Hora Extra",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmlXbndtUnR1ZEFiMFJrZUZ1TDNXYmtJWE1uV1BNUmxzdHRzc2RxLWozNmRzWFhFWTNaSDlPQ09oZENuLXlIem5PUkpxa1JmSmxpVXVzR1pOZ2tHd0hwT01yN0t6aHdmaTlSV1NpdWZhdF9RbTJlTk44SlpJSzJadm1ndzhZbFNsUWJMTUlGclZfQ3Z5aHBxbldVckk0ZTRnWTFKMDctdEdZS25rT3VGb0tJQXlPaVA3R1BOcg?oc=5",
-   "fonte": "Jornal Hora Extra",
-   "quando": 1798804505.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Jornal Hora Extra"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 08:55"
-  },
-  {
-   "titulo": "DESPEDIDAS - 01.01.27 - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RaE5fVEVKeDZia2ZQT2dkRjFmN2tPeDhvRG5OT3VTZWwyNWgyVHFmNEFNVWt5WVhqbVNGTmlNNERMWUFnQU10NFJna1VPV0V1SnpRT0FLTEt3ZW5rMXc?oc=5",
+   "titulo": "Estado amplia reparação de danos ambientais com o SP+Verde - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjJSbFV3czhPM3E3TzdKTE8wU2RhbUtsTFlrOHBvbDFsaDlLbkNRQzNwRVhCalpmeDNGWlV5NnNEdU9xS1Y3YURPRVp3ckFJajFwV2RGcVlvbmVQZzZDUFF1YTBPVEJnSk95YV9IRkhSRDRZbTgzNDVzbHpic05YYUZGaDZGeXJmU3JiMHZCdDFMdw?oc=5",
    "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798803951.0,
+   "quando": 1798813933.0,
    "categoria": "regiao",
    "fontes": [
     "JORNAL DA REGIÃO"
@@ -606,13 +849,13 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "01/01 08:45"
+   "hora": "01/01 11:32"
   },
   {
-   "titulo": "Prisões por violência doméstica aumentam 40,4% na capital e feminicídios caem 17,8% - JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQemVZWXJaQ2k3UnFjdXZfVW5naWM5cVZNdlZKXzBmTy1aVGpCSjJOVTBONWJCUDE0T1VCWnZNSnVVTDdKMTEwV3dsZllyRjh1dWxmNzVtRUtTVG01bTVVT1g5cDZhS2tqMWdwYkxCSnlHdDhoS2dDeGhFX1RiOXk5d2VDcFllY0ppRXdZVTlHQ2J1QnNHVm1rYllkZ244U0dsUFAwMnVoa2JrN3RoWmc?oc=5",
+   "titulo": "Parque da Ciência do Instituto Butantan: confira programação da primeira semana de janeiro - JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcWlSTzVIVEM4SG8zWVFrcDZtalpvbVlxajFOd3pTS1BpbXd1Mm9mNkFlWnBvdGtBQWRqaHhFaEItV0FmS0RPYWVjd3VadFhQVDN6REdKX25NSTdLVnAtZmFiX2k4OHk4TU1MUFhKQzZLMjFOa2F3UUlZNzNMbDlUaTM2RlJFRHpIQ2YxWDhzRUNXWDBrSERncElmNWFZbmllSUdoTHVEM2hwbEg1?oc=5",
    "fonte": "JORNAL DA REGIÃO",
-   "quando": 1798803102.0,
+   "quando": 1798813924.0,
    "categoria": "regiao",
    "fontes": [
     "JORNAL DA REGIÃO"
@@ -620,172 +863,111 @@
    "urgente": false,
    "assuntos": [],
    "pontos": 5,
-   "hora": "01/01 08:31"
+   "hora": "01/01 11:32"
   },
   {
-   "titulo": "Quem ganhar na Mega da Virada precisará pagar Imposto de Renda sobre o prêmio? - Coluna do Meio",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDM5OUp3Z0dHM0c1dkNZeVZXUVV1aEpyY0lMWk03ZU1wSS1OOUtlSklqRTM1ZmJSV2dhQkdzZVdBbEhldE43TnFuQ2F1NUllaGdlRS0zZjUxRkxnU3p2WThpTVlmN24wVkpMZ2NiaFh0RklFazdrYkY4RmZvUWdJWTZyRnBrZUJNRHpUbmJfSEl3TlVCQmx2b1RRZUpaV1ZyMENFQnppWlFRSHhtY0g1R2p1d3pXOXAy?oc=5",
-   "fonte": "Coluna do Meio",
-   "quando": 1798802666.0,
-   "categoria": "brasil",
-   "fontes": [
-    "Coluna do Meio"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 08:24"
-  },
-  {
-   "titulo": "Lula anuncia mais 21 nomes e completa sua lista de futuros ministros - A Tribuna RJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbEpiYzhwdmdvSmhKdmNXaGdOWmw1VENyVVF0VHZ0cWoyWTV4VXF2dzJrcnZrbFJ5cjNSRE1OTXVBaURrTDFFM3FxUTZFWHotemt6bE1KQkdNeHNMU1VPLXpZWmpQaFJZbTltTkdLOEd4V3pGUHNuM0hDZWpnd1pFZngtYl9JOGI3S1dPUWZZUmR0bTg3RkhBWThzMVY0YnZZUngzTUNobzNVQQ?oc=5",
-   "fonte": "A Tribuna RJ",
-   "quando": 1798801933.0,
-   "categoria": "brasil",
-   "fontes": [
-    "A Tribuna RJ"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 08:12"
-  },
-  {
-   "titulo": "Ecovias implanta inteligência operacional em 2.459 km de rodovias - Portal Hortolândia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkR6Z3drTmRscVp6eGxOWWpLU1FvNGZMVWlFd0VTTy1YNDNjLUpNckNzOEpNb2tWakttSmh2cTIweHpUdFZGZTcyWVpQSFhrZnFod0N2QWJVODdqV3V3aU5VQVVRR3o2WGxwWkdMWkR4ZGZiZ3lyenVrbENJemlvSGNmNXFRdU1sNHVERXZDLWQyZ0dXbGY2aEkwaTZRQnZTSzJQMUZrRVBVOVZoOERGWVlJV0Fodk9BWTVnU1VubDczeG8?oc=5",
-   "fonte": "Portal Hortolândia",
-   "quando": 1798801769.0,
+   "titulo": "Calor em janeiro deve superar a média em até 1,5°C em grande parte do Sudeste - PIRANOT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1VHSXZXbVZnTFpYSjhUZzRRWmg1eVJHWmZtTlBIaWlWMUxBTm4zU0dMZFp4eWJGVWxRN3p5dGtxcGhqcVdDUE1FY2dwYkMyRDY0QlJ3UG44ak9BMnRlbEtmTWdncUlRV0MwS3FrdVk5RXFUQjJSa25rR1VuSkt0S1pDZTZTa0xrX0d6T3BRVU9OMTV2c3FwbUVib0RCUUE?oc=5",
+   "fonte": "PIRANOT",
+   "quando": 1798813816.0,
    "categoria": "estado",
    "fontes": [
-    "Portal Hortolândia"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "transito"
-   ],
-   "pontos": 5,
-   "hora": "01/01 08:09"
-  },
-  {
-   "titulo": "Governo de São Paulo investe R$ 1 bilhão no programa Vivaleite e atende 645 municípios - Fato Paulista",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYUVlSRXV0OERxdERTSEtvZHNfZ19SRDJPYWZRSjNNV0RCV1hOV2xTNjVoRklxU3lXRkRjanItMnoxZkhTTDhZd0pubHBjcXl3eUc2VlUtM0Z1T1p5MktlZmVuZlkwRXJtUEkzYlFBcG5ZZw?oc=5",
-   "fonte": "Fato Paulista",
-   "quando": 1798801448.0,
-   "categoria": "estado",
-   "fontes": [
-    "Fato Paulista"
-   ],
-   "urgente": false,
-   "assuntos": [
-    "politica"
-   ],
-   "pontos": 5,
-   "hora": "01/01 08:04"
-  },
-  {
-   "titulo": "PREVISÃO DO TEMPO | O primeiro fim de semana de 2027 deve ser marcado pelo aumento da possibilidade de chuvas em todo o Estado de São Paulo, segundo a Defesa Civil. ⁣ ⁣ A previsão indica precipitações mais generalizadas, com possibilidade de - Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0NDZJVXJFazJuLXVBMWpwMk1NcjJsN2ZxSG1jRmp5cTlYWDZ1eDliMFRNYjJvcktxRnI5ZUJBTGY1VVpaOWVScXRPUDVQblQ0bUhna1RR?oc=5",
-   "fonte": "Instagram",
-   "quando": 1798801306.0,
-   "categoria": "estado",
-   "fontes": [
-    "Instagram"
+    "PIRANOT"
    ],
    "urgente": false,
    "assuntos": [
     "clima"
    ],
    "pontos": 5,
-   "hora": "01/01 08:01"
+   "hora": "01/01 11:30"
   },
   {
-   "titulo": "Estado amplia reparação de danos ambientais com o SP+Verde - www.agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVm8tU3JVMU9mWjVHSHdhNFpFcmpVTFNpeWs5Q19hUnROZVdvTUpuVW9FUWxiUWpaaDl4MWxUMkQwdFljeGdyczVJU2NxWTQ4VUUxaU1hRVVHeTgweGdvdTFCNEJZeXlfcGc1YVc0bWtCNXY3eGx3OXNDTHc2RW5EU1U4UlR3emw2OWxGcVBBcWhSVEh1NUV1a2tjazNtLURwX1VsUDhLOA?oc=5",
-   "fonte": "www.agenciasp.sp.gov.br",
-   "quando": 1798803660.0,
+   "titulo": "ANTT e Transbrasiliana assinam aditivo e pedágio da BR-153 em SP sobe 19,8% - Giro Marília Notícias",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORjI0OVpUQTlLLXdMSTVIR252OEhoVGdmanZMTFZDZGV0WGNFV0NuTW5jRmgybHRZUDI5QjJVakhoSzliVUtIUUF4MEFXRDZ2RUZjdFR3c1AwbElrdVFwOUdsQ3NqSmo3N2VuYkM2bDFGU0hySXJUaE9jZXV1V2FSbFNsbEZKTTdrNVkwSERuLU85Qk95QXhUdEZuLTFKSTRQY3NRb0oxVklsRW41ZVFpQXBZb05TSUJDaW5SaWtIUQ?oc=5",
+   "fonte": "Giro Marília Notícias",
+   "quando": 1798812559.0,
    "categoria": "estado",
    "fontes": [
-    "BOM DIA SOROCABA",
-    "www.agenciasp.sp.gov.br"
+    "Giro Marília Notícias"
+   ],
+   "urgente": false,
+   "assuntos": [
+    "transito"
+   ],
+   "pontos": 5,
+   "hora": "01/01 11:09"
+  },
+  {
+   "titulo": "Faltam poucas horas para 2027: veja como está o Hospital de Campo Limpo Paulista Sala ...",
+   "link": "https://www.instagram.com/reel/DhpzXAWRXOA/",
+   "fonte": "instagram.com",
+   "quando": 1798811361.0,
+   "categoria": "regiao",
+   "fontes": [
+    "instagram.com"
    ],
    "urgente": false,
    "assuntos": [],
-   "pontos": 4,
-   "hora": "01/01 08:41"
+   "pontos": 5,
+   "hora": "01/01 10:49"
   },
   {
-   "titulo": "Volta do Réveillon exige atenção nas estradas de SP, com bloqueios na Anchieta e Imigrantes e mudanças na circulação nesta quinta-feira (1º) - Diário do Litoral",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUEZhczFaTlcwQkt5Y3Q0akhZTExaeGtoSEdLRjZUMHZ4MlhkZTRtRXBNZ2g2NDBuZ1NuWGJpckhDMVY4X0Y2eTJhS0R5eEprNTVFUjRKZWFzbWxsM2diM1VqblRTZnk4RjBsblBzUG5qY3pLYVdnMHFpU2huSDdLRnNTOFZJTC1iSl9TQVhGRTVqQk5taTNnSVVQQWF4UWVCcWxpXzloZFZ0bnM4RE44b2o5M09NdEVrUkMzLXQtR3JMQnRZcXVlalBUQktlVEtZODVhelZQOU1SZEdPSVlzdE1pT0xTblNqY09oWWdkWDNlQkRUVGkyMHN1blpvUmJzV3BkZlliWWxXV0JFX3ZoOA?oc=5",
-   "fonte": "Diário do Litoral",
-   "quando": 1798810260.0,
+   "titulo": "Previsão Fim de semana (02 e 03/01): Calor e chuva forte persistem em várias regiões - Climatempo",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa1hSeFV2RUdLdV9rT18yQjFBbmdnbzlLVlRxNkNrN25sU1Zad05pYVltNWxZUTRTLWo1VVJMcm5qbVRCUFExZ0J4X2k5N1JNMFFYb3FDRWFjZ0xVVjJPekFnQ3lrWTVJMG8tZzBVQkY4V3pYVU80b05xdG9HOTc4U0d2elhrS2RGMmVMQWxqckszSGJyN2hsYkgzRW9RVmpXNlExd0tjbWYySVROOEJVcXNHT1lUeVZjdlFyNE9fSy1oY3NKRmZwSGtpdEU5dw?oc=5",
+   "fonte": "Climatempo",
+   "quando": 1798810620.0,
    "categoria": "estado",
    "fontes": [
-    "Diário do Litoral"
+    "Climatempo"
    ],
    "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "01/01 10:31"
-  },
-  {
-   "titulo": "Rio-Santos terá 37 km de duplicação no litoral de SP; veja quando começam as obras - Terra",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX1ZlTGxiQnV4UUxLdW1DeVhNU0hVWmRpS3MwcW1jTzlWa0N4ZGJFUGN4czUxOEdBT2lmRXRUMWJrZjV5N3pyc0JTdDgyYzNNV1JtaVlVR0ZfWllFU2haYnI0cWtuSlBZRXdUejRraVBHMDZqLVk1cjlZM042ZVpoZWZBVFlvVHJQTm0wY2Z2MmVBdGo2YWRjS2RqWlpjSl9RcW5pa3NmaFp1WFlPWVVJeDRzMmdvcWpOQ3piWjd1cm8xSDdOZDhzM1RhYzRUU3lfZmZFSlNISUNuclpJeE16c3dDZ0cxN1BvZlpkQU0yeEhBS1k?oc=5",
-   "fonte": "Terra",
-   "quando": 1798809060.0,
-   "categoria": "estado",
-   "fontes": [
-    "Terra"
+   "assuntos": [
+    "clima"
    ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "01/01 10:11"
+   "pontos": 5,
+   "hora": "01/01 10:37"
   },
   {
-   "titulo": "Roubos caem 69,3% em quatro anos na antiga Cracolândia e atingem mínima histórica - www.agenciasp.sp.gov.br",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc0ZkdG9CcjlUM0RmeWlEVldhUVphRFVHU2dRc2Z6dWtLZnNrRll0aGw4M2EtUTFvaHBaV1hmaDBoRWVManlfbkNkeDJFVE83MGg5RGIybUlmLUg4eVVXT2RUNExhWlVGTEJPTWt6Wm8wQzdtN1lLYmZmM3dLdmR6UXdaSjMwTENRLXI3cW5ZajNNNzRDaEtMdmpjdjlvdVpuNEdwRkdWajl3RDE4c1BRMTI5d3VfU0ZqemdjbHB5VXpwUmNsbVFGcTJ3?oc=5",
-   "fonte": "www.agenciasp.sp.gov.br",
-   "quando": 1798806540.0,
+   "titulo": "Bem-vindos a gestão Marcelinho Portugal Gouvêa: promessas, o que já foi feito e primeiro desafio em campo - Blog São Paulo Sempre | Daniel Perrone",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmx4V01JVTh4TnQyaGw1R1F5NDdUUXBsUzNSZVdrbzFvVGMzc2xVa2tQUmhIM2c4eE1aTWQxWjhPbEJEbGpTbDE1NlR3WDNzclFRV3A2amhwQzFrQ2NDTWZPZVEtdEN1Nk4yOUY5RUlTZEk2cHdpVXNoc2lneGpSTmhnU3d3ZzJyVEY2aU1sa0JOM3d5UWxHZ3BfWlpfZ3VITFJmSUo4WVFrUG83TWdiYTh4Y3hZUlRYaHItN0kxSldfRXlfZTUxX19rX25xMElRWnlFdU1wa1p1YkFHLXc?oc=5",
+   "fonte": "Blog São Paulo Sempre | Daniel Perrone",
+   "quando": 1798815261.0,
    "categoria": "estado",
    "fontes": [
-    "www.agenciasp.sp.gov.br"
-   ],
-   "urgente": false,
-   "assuntos": [],
-   "pontos": 3,
-   "hora": "01/01 09:29"
-  },
-  {
-   "titulo": "Kassab recalcula rota e mira eleições de 2028 e 2030 - O Hoje",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWEtpdnRiTEZCXzlleGhzLTUtZHhadW56SjNUMUR4RmdhUGF5Z0NJbjJ3ZklJVnZwaHRabFZBR3dJZ0tDcEJXZkpFdnhPazlRby1tbTdTaU9veURkLS1SNlMwQnNZOVBPTzE2ZnFjLWRoWndTdGd6dE9QR29yOTUzZFVJdkNETkE4ZXc?oc=5",
-   "fonte": "O Hoje",
-   "quando": 1798804024.0,
-   "categoria": "estado",
-   "fontes": [
-    "O Hoje"
+    "Blog São Paulo Sempre | Daniel Perrone"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "01/01 08:47"
+   "hora": "01/01 11:54"
   },
   {
-   "titulo": "Crescem ações sobre insalubridade e saúde do trabalhador na Justiça do Trabalho - Consultor Jurídico",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPejJOMlJxeWJNMlJLUC1fQnc5MEFrbmthZkpDNG9sckV0eXhRdkgyMVpxdHVfWkJLeGFMSzRQSmNMVHhhc250SWdYb1BlbUxlLXJZU2M5ZDlEUXBlWDVJUWJaVE0xaGZRR19aVXRWU3ZUemtfQmFWR3A1Rkd4aGlGaHRRdjZzWXo5bnlTR3g4bTA5YnVCZ0tULWJwekNhazZYcmVQNmYyX0RWU21aMWVFa2xpbUU?oc=5",
-   "fonte": "Consultor Jurídico",
-   "quando": 1798801209.0,
+   "titulo": "Templo do atletismo brasileiro renasce: SP investe R$ 90 milhões e devolve ao país o histórico Estádio do Ibirapuera - BOM DIA GUARULHOS",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQXhUaTQtaHBmMW5laGd0cmNEVTV6SEdfT2pSdXVZS01pQzZvM2Fkc1A3Vk01dV9YSl9PMlpqbkY3WGhSb3VHQk1GUEdHcnIyZEpJTjNqMmVUX0s4clNfOVE4SmZDZ2dTM3JqY252YXk5UWVrdjM2MlBjMUlmWUV2ZXVRalFvVEh3VXJlcElTaFBnRlE3YWJCekh5ODVoc2h0UXVKVG5mQTdNTll6c0dlTFFwaENZRGhKcUJ1RWNXV29mQ1RPVF9UeTRsUjF6SXRQdXkwX1BrbC10TVNqV0gzeTFyLXIxMjNWZnM0cWthd2E?oc=5",
+   "fonte": "BOM DIA GUARULHOS",
+   "quando": 1798814520.0,
    "categoria": "estado",
    "fontes": [
-    "Consultor Jurídico"
+    "BOM DIA GUARULHOS"
    ],
    "urgente": false,
    "assuntos": [],
    "pontos": 3,
-   "hora": "01/01 08:00"
+   "hora": "01/01 11:42"
+  },
+  {
+   "titulo": "Governo Municipal lamenta morte do médico obstetra José Ferreira da Silva Filho - vamos adiante",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0lnbWU0RXBpR3I4d240TS02emFOeVpOUGhTREc5QWhjNHRVRU51R0FvNVRJNDhRYnctNWNhTmlpVVBlalhPYS1qSEdRbklrdHFZdHl4M3BZODhZMUU1MGk2SWtadDAtcklxTmttcHFyMXdKLVI1M1JLcDlXNkg1dXFkdUV4ZEQ2ZzhRSlFGWEExMWNBNkV4YVR1R1h2OFM3R09WWHB0YzBOTW1Fcnp2MG5ycm1ZV1JUY216eXdpUQ?oc=5",
+   "fonte": "vamos adiante",
+   "quando": 1798810927.0,
+   "categoria": "estado",
+   "fontes": [
+    "vamos adiante"
+   ],
+   "urgente": false,
+   "assuntos": [],
+   "pontos": 3,
+   "hora": "01/01 10:42"
   }
  ]
 }
