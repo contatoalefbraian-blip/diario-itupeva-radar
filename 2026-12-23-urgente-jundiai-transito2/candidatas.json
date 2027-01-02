@@ -1,0 +1,20 @@
+{
+ "pedido": {
+  "id": "2026-12-23-urgente-jundiai-transito2",
+  "termos": [
+   "Jundiaí cidade",
+   "rodovia Anhanguera",
+   "viatura Polícia Militar São Paulo",
+   "ambulância"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "crash",
+   "blood",
+   "sangue"
+  ]
+ },
+ "candidatas": []
+}

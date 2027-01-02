@@ -1,0 +1,75 @@
+{
+ "pedido": {
+  "id": "2026-12-20-9h",
+  "termos": [
+   "Defesa Civil vistoria chuva Brasil",
+   "rua alagada chuva Brasil",
+   "chuva forte rua cidade interior São Paulo",
+   "Defesa Civil de São Paulo"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "funeral",
+   "crianca",
+   "morto"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Solenidade Medalha da Defesa Civil de São Paulo (32538912397).jpg",
+   "descricao": "1ª Dama, Bia Doria e o Secretário de Comunicação, Cleber Mata, foram agraciados na oportunidade. Local: São Paulo/SP Data: 27/03/2019 Foto: Governo do Estado de São Paulo",
+   "tamanho": "1600x1067",
+   "termo": "Defesa Civil de São Paulo",
+   "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Solenidade_Medalha_da_Defesa_Civil_de_S%C3%A3o_Paulo_(32538912397).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Solenidade Medalha da Defesa Civil de São Paulo (47480929571).jpg",
+   "descricao": "1ª Dama, Bia Doria e o Secretário de Comunicação, Cleber Mata, foram agraciados na oportunidade. Local: São Paulo/SP Data: 27/03/2019 Foto: Governo do Estado de São Paulo",
+   "tamanho": "1600x1067",
+   "termo": "Defesa Civil de São Paulo",
+   "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Solenidade_Medalha_da_Defesa_Civil_de_S%C3%A3o_Paulo_(47480929571).jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Solenidade Medalha da Defesa Civil de São Paulo (47480957751).jpg",
+   "descricao": "1ª Dama, Bia Doria e o Secretário de Comunicação, Cleber Mata, foram agraciados na oportunidade. Local: São Paulo/SP Data: 27/03/2019 Foto: Governo do Estado de São Paulo",
+   "tamanho": "1600x1067",
+   "termo": "Defesa Civil de São Paulo",
+   "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Solenidade_Medalha_da_Defesa_Civil_de_S%C3%A3o_Paulo_(47480957751).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Solenidade Medalha da Defesa Civil de São Paulo (46565628175).jpg",
+   "descricao": "1ª Dama, Bia Doria e o Secretário de Comunicação, Cleber Mata, foram agraciados na oportunidade. Local: São Paulo/SP Data: 27/03/2019 Foto: Governo do Estado de São Paulo",
+   "tamanho": "1600x1067",
+   "termo": "Defesa Civil de São Paulo",
+   "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Solenidade_Medalha_da_Defesa_Civil_de_S%C3%A3o_Paulo_(46565628175).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Solenidade Medalha da Defesa Civil de São Paulo (33604271518).jpg",
+   "descricao": "1ª Dama, Bia Doria e o Secretário de Comunicação, Cleber Mata, foram agraciados na oportunidade. Local: São Paulo/SP Data: 27/03/2019 Foto: Governo do Estado de São Paulo",
+   "tamanho": "1600x1067",
+   "termo": "Defesa Civil de São Paulo",
+   "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Solenidade_Medalha_da_Defesa_Civil_de_S%C3%A3o_Paulo_(33604271518).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Solenidade Medalha da Defesa Civil de São Paulo (40514782623).jpg",
+   "descricao": "1ª Dama, Bia Doria e o Secretário de Comunicação, Cleber Mata, foram agraciados na oportunidade. Local: São Paulo/SP Data: 27/03/2019 Foto: Governo do Estado de São Paulo",
+   "tamanho": "1600x1067",
+   "termo": "Defesa Civil de São Paulo",
+   "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Solenidade_Medalha_da_Defesa_Civil_de_S%C3%A3o_Paulo_(40514782623).jpg"
+  }
+ ]
+}

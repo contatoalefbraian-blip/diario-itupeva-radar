@@ -1,0 +1,29 @@
+{
+ "pedido": {
+  "id": "2026-12-23-9h",
+  "termos": [
+   "Prefeitura de Itupeva",
+   "Paço Municipal de Itupeva",
+   "Itupeva prefeitura fachada",
+   "Itupeva São Paulo centro"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "mapa",
+   "bandeira"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Brasao itupeva.jpg",
+   "descricao": "Este é o brasão de Itupeva/sp",
+   "tamanho": "1600x1652",
+   "termo": "Prefeitura de Itupeva",
+   "credito": "Foto: Guiadeitupeva Prefeitura de Itupeva / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Brasao_itupeva.jpg"
+  }
+ ]
+}

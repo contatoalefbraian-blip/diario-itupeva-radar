@@ -1,0 +1,19 @@
+{
+ "pedido": {
+  "id": "2026-12-14-tce-tribunal",
+  "termos": [
+   "Tribunal de Contas do Estado de São Paulo",
+   "TCE-SP sede",
+   "Palácio Anchieta TCE"
+  ],
+  "evitar": [
+   "Cavalin",
+   "Marchi",
+   "vereador",
+   "prefeito",
+   "criança",
+   "child"
+  ]
+ },
+ "candidatas": []
+}

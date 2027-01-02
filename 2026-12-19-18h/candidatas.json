@@ -1,0 +1,48 @@
+{
+ "pedido": {
+  "id": "2026-12-19-18h",
+  "termos": [
+   "cão e gato veterinário castração",
+   "cachorro e gato abrigo",
+   "dog and cat veterinary clinic",
+   "castração de cães e gatos"
+  ],
+  "evitar": [
+   "cirurgia",
+   "sangue",
+   "surgery",
+   "blood",
+   "abuse",
+   "maus tratos"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Veterinary office sign, 54 Dobó Ferenc Road, 2020 Sárospatak.jpg",
+   "descricao": ": Veterinary office signboard, dog and cat iron sculpture - 54 Dobó Ferenc Road, Végardó neighborhood, Sárospatak, Borsod-Abaúj-Zemplén County, Hungary.",
+   "tamanho": "1600x1200",
+   "termo": "dog and cat veterinary clinic",
+   "credito": "Foto: Globetrotter19 / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Veterinary_office_sign,_54_Dob%C3%B3_Ferenc_Road,_2020_S%C3%A1rospatak.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "170217-N-HX127-016 170217-N-HX127-016.jpg",
+   "descricao": "CAMP LEMONNIER, Djibouti - Installation Executive Officer Cmdr. William Moynahan and Installation Veterinary Officer Army Capt. Kelly Mallette cut the ribbon at the grand opening of Camp Lemonnier's n",
+   "tamanho": "1600x1065",
+   "termo": "dog and cat veterinary clinic",
+   "credito": "Foto: Timothy M Ahearn / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:170217-N-HX127-016_170217-N-HX127-016.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Mississippi State University Shelter Medicine Program Prof (20120628-OC-LSC-9001).jpg",
+   "descricao": "Mississippi State University Shelter Medicine Program Prof. Philip Bushby, D.V.M., M.S., A.C.V.S talks about how the Mobile Veterinary Clinic fulfills two of the goals of the Land-Grant colleges allow",
+   "tamanho": "1280x720",
+   "termo": "dog and cat veterinary clinic",
+   "credito": "Foto: USDAgov / Wikimedia Commons (Public domain)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Mississippi_State_University_Shelter_Medicine_Program_Prof_(20120628-OC-LSC-9001).jpg"
+  }
+ ]
+}

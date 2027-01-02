@@ -1,0 +1,75 @@
+{
+ "pedido": {
+  "id": "2026-12-26-ips",
+  "termos": [
+   "Itupeva São Paulo vista da cidade",
+   "Itupeva panoramio",
+   "Itupeva Serra do Japi",
+   "Itupeva centro"
+  ],
+  "evitar": [
+   "vitima",
+   "corpo",
+   "acidente",
+   "brasao",
+   "bandeira",
+   "mapa"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Itupeva - panoramio (91).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x2142",
+   "termo": "Itupeva panoramio",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(91).jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Itupeva - panoramio (483).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva panoramio",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(483).jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Itupeva - panoramio (541).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva panoramio",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(541).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Itupeva - panoramio (485).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva panoramio",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(485).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Itupeva - panoramio (529).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva panoramio",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(529).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Itupeva - panoramio (597).jpg",
+   "descricao": "Itupeva",
+   "tamanho": "1600x1195",
+   "termo": "Itupeva panoramio",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_panoramio_(597).jpg"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "pedido": {
+  "id": "2026-12-14-tce-prefeitura",
+  "termos": [
+   "Prefeitura Municipal de Itupeva",
+   "Paço Municipal Itupeva",
+   "Itupeva São Paulo"
+  ],
+  "evitar": [
+   "Cavalin",
+   "Marchi",
+   "vereador",
+   "prefeito",
+   "criança",
+   "child"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Itupeva - São Paulo, Brasil - panoramio.jpg",
+   "descricao": "Itupeva - São Paulo, Brasil",
+   "tamanho": "1600x1200",
+   "termo": "Itupeva São Paulo",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_S%C3%A3o_Paulo,_Brasil_-_panoramio.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Itupeva - São Paulo, Brasil - panoramio (1).jpg",
+   "descricao": "Itupeva - São Paulo, Brasil",
+   "tamanho": "1600x1200",
+   "termo": "Itupeva São Paulo",
+   "credito": "Foto: FernandoSantos / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_S%C3%A3o_Paulo,_Brasil_-_panoramio_(1).jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Itupeva - State of São Paulo, Brazil - panoramio.jpg",
+   "descricao": "Itupeva - State of São Paulo, Brazil",
+   "tamanho": "1600x900",
+   "termo": "Itupeva São Paulo",
+   "credito": "Foto: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_State_of_S%C3%A3o_Paulo,_Brazil_-_panoramio.jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Itupeva - State of São Paulo, Brazil - panoramio (1).jpg",
+   "descricao": "Itupeva - State of São Paulo, Brazil",
+   "tamanho": "1280x1707",
+   "termo": "Itupeva São Paulo",
+   "credito": "Foto: Fabiano Linhares / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_State_of_S%C3%A3o_Paulo,_Brazil_-_panoramio_(1).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Itupeva - State of São Paulo, Brazil - panoramio - joao batista Shimoto (29).jpg",
+   "descricao": "Itupeva - State of São Paulo, Brazil",
+   "tamanho": "1600x900",
+   "termo": "Itupeva São Paulo",
+   "credito": "Foto: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_State_of_S%C3%A3o_Paulo,_Brazil_-_panoramio_-_joao_batista_Shimoto_(29).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Itupeva - State of São Paulo, Brazil - panoramio - joao batista Shimoto.jpg",
+   "descricao": "Itupeva - State of São Paulo, Brazil",
+   "tamanho": "1600x900",
+   "termo": "Itupeva São Paulo",
+   "credito": "Foto: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Itupeva_-_State_of_S%C3%A3o_Paulo,_Brazil_-_panoramio_-_joao_batista_Shimoto.jpg"
+  }
+ ]
+}

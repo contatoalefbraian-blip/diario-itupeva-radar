@@ -1,0 +1,21 @@
+{
+ "pedido": {
+  "id": "2026-12-27-japi",
+  "termos": [
+   "Serra do Japi Jundiaí",
+   "Serra do Japi trilha",
+   "Cachoeira Morangaba Serra do Japi",
+   "Serra do Japi mata"
+  ],
+  "evitar": [
+   "vitima",
+   "incendio",
+   "fogo",
+   "queimada",
+   "menino",
+   "criança",
+   "mapa"
+  ]
+ },
+ "candidatas": []
+}

@@ -1,0 +1,26 @@
+{
+ "pedido": {
+  "id": "2026-12-14-tce-dinheiro",
+  "termos": [
+   "Cédulas do real",
+   "Brazilian real banknotes",
+   "Real moeda brasileira notas"
+  ],
+  "evitar": [
+   "criança",
+   "child",
+   "pessoa"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "20 Brazilian Real banknote featuring a Golden Lion Tamarin monkey.jpg",
+   "descricao": "20 Brazilian real banknotes",
+   "tamanho": "1600x787",
+   "termo": "Brazilian real banknotes",
+   "credito": "Foto: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg"
+  }
+ ]
+}

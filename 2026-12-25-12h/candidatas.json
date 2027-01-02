@@ -1,0 +1,75 @@
+{
+ "pedido": {
+  "id": "2026-12-25-12h",
+  "termos": [
+   "sol forte calor céu azul",
+   "termômetro calor verão",
+   "Sol verão São Paulo calor",
+   "Pôr do sol Jundiaí"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "incendio",
+   "queimada",
+   "fogo"
+  ]
+ },
+ "candidatas": [
+  {
+   "arquivo": "c1.jpg",
+   "titulo": "Por-do-sol ...Volta de Itatiba, para Jundiai - panoramio.jpg",
+   "descricao": "Por-do-sol ...Volta de Itatiba, para Jundiai",
+   "tamanho": "1253x663",
+   "termo": "Pôr do sol Jundiaí",
+   "credito": "Foto: Gui Macintosh / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Por-do-sol_...Volta_de_Itatiba,_para_Jundiai_-_panoramio.jpg"
+  },
+  {
+   "arquivo": "c2.jpg",
+   "titulo": "Reflêxo do por do sôl, Represa do Parque. - panoramio.jpg",
+   "descricao": "Reflêxo do por do sôl, Represa do Parque.",
+   "tamanho": "1600x1200",
+   "termo": "Pôr do sol Jundiaí",
+   "credito": "Foto: joao batista Shimoto / Wikimedia Commons (CC BY-SA 3.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Refl%C3%AAxo_do_por_do_s%C3%B4l,_Represa_do_Parque._-_panoramio.jpg"
+  },
+  {
+   "arquivo": "c3.jpg",
+   "titulo": "Sunset at the Ocean - Por do sol no Oceano (14950636242).jpg",
+   "descricao": "Val Paraiso - Chile",
+   "tamanho": "1600x1067",
+   "termo": "Pôr do sol Jundiaí",
+   "credito": "Foto: Cesar I. Martins from Jundiai, Brazil / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Sunset_at_the_Ocean_-_Por_do_sol_no_Oceano_(14950636242).jpg"
+  },
+  {
+   "arquivo": "c4.jpg",
+   "titulo": "Por do sol em kobe - Sunset at Kobe (6995163967).jpg",
+   "descricao": "Kobe - Japan",
+   "tamanho": "1600x1067",
+   "termo": "Pôr do sol Jundiaí",
+   "credito": "Foto: Cesar I. Martins from Jundiai, Brazil / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Por_do_sol_em_kobe_-_Sunset_at_Kobe_(6995163967).jpg"
+  },
+  {
+   "arquivo": "c5.jpg",
+   "titulo": "Sunset - Por do sol no lago Itaipu - Foz do Iguacu - Brasil (24195221141).jpg",
+   "descricao": "Foz do Iguaçu / Parana / Brasil Janeiro de 2016",
+   "tamanho": "1600x1067",
+   "termo": "Pôr do sol Jundiaí",
+   "credito": "Foto: Cesar I. Martins from Jundiai, Brazil / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Sunset_-_Por_do_sol_no_lago_Itaipu_-_Foz_do_Iguacu_-_Brasil_(24195221141).jpg"
+  },
+  {
+   "arquivo": "c6.jpg",
+   "titulo": "Por do sol no deserto - Sunset at the desert of Abu Dhabi (16738635054).jpg",
+   "descricao": "Abu Dhabi - Emirados Arabes / Emirates",
+   "tamanho": "1600x1067",
+   "termo": "Pôr do sol Jundiaí",
+   "credito": "Foto: Cesar I. Martins from Jundiai, Brazil / Wikimedia Commons (CC BY 2.0)",
+   "origem": "https://commons.wikimedia.org/wiki/File:Por_do_sol_no_deserto_-_Sunset_at_the_desert_of_Abu_Dhabi_(16738635054).jpg"
+  }
+ ]
+}

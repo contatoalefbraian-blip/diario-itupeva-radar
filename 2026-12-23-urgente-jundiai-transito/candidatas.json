@@ -1,0 +1,22 @@
+{
+ "pedido": {
+  "id": "2026-12-23-urgente-jundiai-transito",
+  "termos": [
+   "viatura polícia militar noite Jundiaí",
+   "sinalização trânsito rodovia noite Brasil",
+   "bafômetro blitz Lei Seca Brasil",
+   "ambulância SAMU Brasil"
+  ],
+  "evitar": [
+   "vitima",
+   "victim",
+   "corpo",
+   "acidente",
+   "crash",
+   "blood",
+   "sangue",
+   "pessoa"
+  ]
+ },
+ "candidatas": []
+}
